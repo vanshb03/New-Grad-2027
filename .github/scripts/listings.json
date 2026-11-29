@@ -37448,13 +37448,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795450932,
+        "date_updated": 1795944091,
         "url": "https://go.vansh.nyc/1GT",
         "locations": [
             "Yorba Linda, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Associate, Software Engineering",
         "source": "vanshb03",
@@ -38466,6 +38466,38 @@
         "source": "vanshb03",
         "id": "6f8a082c-5b5a-459e-b467-1440e2daf4fa",
         "date_posted": 1795737600,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1795943920,
+        "url": "https://go.vansh.nyc/1M6",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Booz Allen Hamilton",
+        "title": "New Grad 2027: ML Engineer",
+        "source": "vanshb03",
+        "id": "6e0e4180-4e27-4e7d-a114-88265a7db46e",
+        "date_posted": 1794873600,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1795943920,
+        "url": "https://go.vansh.nyc/1M7",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Booz Allen Hamilton",
+        "title": "New Grad 2027: Data Scientist",
+        "source": "vanshb03",
+        "id": "52627d45-b945-49b9-8528-afc79a2cf85e",
+        "date_posted": 1794873600,
         "company_url": "",
         "is_visible": true
     }
