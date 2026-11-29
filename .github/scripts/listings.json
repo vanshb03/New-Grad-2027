@@ -38438,13 +38438,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795832968,
+        "date_updated": 1795929682,
         "url": "https://go.vansh.nyc/1LY",
         "locations": [
             "Berkeley Heights, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bank of Montreal",
         "title": "New Grad: Software Developer",
         "source": "vanshb03",
