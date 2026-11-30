@@ -38533,5 +38533,21 @@
         "date_posted": 1796026399,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796080597,
+        "url": "https://go.vansh.nyc/1MM",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Jabil",
+        "title": "Junior Firmware Development Engineer",
+        "source": "vanshb03",
+        "id": "4381a707-6e03-4b57-bd7c-5bd6960ace3b",
+        "date_posted": 1796080434,
+        "company_url": "",
+        "is_visible": true
     }
 ]
