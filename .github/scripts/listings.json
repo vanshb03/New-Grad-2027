@@ -38002,13 +38002,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795650886,
+        "date_updated": 1796050141,
         "url": "https://go.vansh.nyc/1JG",
         "locations": [
             "Ashburn, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "ManTech",
         "title": "Junior Data Analyst",
         "source": "vanshb03",
