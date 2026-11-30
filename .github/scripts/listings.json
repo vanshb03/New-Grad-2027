@@ -27362,13 +27362,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793299643,
+        "date_updated": 1796023084,
         "url": "https://go.vansh.nyc/Zp",
         "locations": [
             "Richardson, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cisco",
         "title": "Software QA Engineer I",
         "source": "vanshb03",
@@ -37648,13 +37648,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795529939,
+        "date_updated": 1796023084,
         "url": "https://go.vansh.nyc/1I7",
         "locations": [
             "Denver, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pismo",
         "title": "Software Engineer, Agentic Developer",
         "source": "vanshb03",
