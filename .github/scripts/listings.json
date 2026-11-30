@@ -30024,13 +30024,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796068332,
         "url": "https://go.vansh.nyc/16v",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Machine Learning Engineer, TikTok-Data-Search-Recommendation",
         "source": "vanshb03",
@@ -30568,13 +30568,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796068332,
         "url": "https://go.vansh.nyc/173",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Testing Engineer, Social-User and Relation",
         "source": "vanshb03",
