@@ -24489,7 +24489,7 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793027000,
+        "date_updated": 1796052015,
         "url": "https://go.vansh.nyc/PA",
         "locations": [
             "Andover, MA",
@@ -24504,7 +24504,7 @@
             "Roseville, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hewlett Packard Enterprise",
         "title": "Data Science",
         "source": "vanshb03",
@@ -26918,13 +26918,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793209162,
+        "date_updated": 1796052015,
         "url": "https://go.vansh.nyc/XG",
         "locations": [
             "Crane, IN"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "SAIC",
         "title": "Software Engineer Associate",
         "source": "vanshb03",
