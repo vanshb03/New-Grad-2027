@@ -523,9 +523,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **SpaceX** | New Grad 2027: Engineer, Software Security, Starlink | Palo Alto, CA | <a href="https://go.vansh.nyc/Ur?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Roblox** | New Grad 2027: Software Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/Uu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Pylon** | New Grad: Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/Tx?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
-| **Palantir** | New Grad: Forward Deployed Infrastructure Engineer, US Government | Palo Alto, CA | <a href="https://go.vansh.nyc/U1?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
-| **Palantir** | New Grad: Forward Deployed Infrastructure Engineer, US Government | Washington, DC | <a href="https://go.vansh.nyc/U2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
-| **Palantir** | New Grad: Forward Deployed Infrastructure Engineer, US Government | New York, NY | <a href="https://go.vansh.nyc/U3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Palantir** | New Grad: Forward Deployed Software Engineer, Commercial | Chicago, IL | <a href="https://go.vansh.nyc/U4?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Palantir** | New Grad: Forward Deployed Software Engineer, Intel, US Government | Washington, DC | <a href="https://go.vansh.nyc/U5?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Palantir** | New Grad: Privacy & Civil Liberties Engineer | New York, NY | <a href="https://go.vansh.nyc/U6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
@@ -1145,6 +1142,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **SpaceX** | New Grad 2027: Engineer, GNC | Bastrop, TX | 🔒 | Oct 19 |
 | **Seagate** | Embedded Software Engineer I | Longmont, CO | 🔒 | Oct 19 |
 | **Relativity Space** | Software Engineer I, Factory Platform | Long Beach, CA | 🔒 | Oct 19 |
+| **Palantir** | New Grad: Forward Deployed Infrastructure Engineer, US Government | Palo Alto, CA | 🔒 | Oct 19 |
+| **Palantir** | New Grad: Forward Deployed Infrastructure Engineer, US Government | Washington, DC | 🔒 | Oct 19 |
+| **Palantir** | New Grad: Forward Deployed Infrastructure Engineer, US Government | New York, NY | 🔒 | Oct 19 |
 | **Old Mission** | New Grad 2027: Quantitative Trader (August Start) | Chicago, IL</br>New York, NY | 🔒 | Oct 19 |
 | **Old Mission** | New Grad 2027: Software Engineer (August Start) | Chicago, IL | 🔒 | Oct 19 |
 | **Netic** | New Grad 2027: Full-Stack Software Engineer, Product | San Francisco, CA | 🔒 | Oct 19 |
