@@ -30216,13 +30216,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796026709,
         "url": "https://go.vansh.nyc/16H",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Software Development Engineer (Global E-Commerce-Quality Platform & AI Test Automation)",
         "source": "vanshb03",
@@ -30440,13 +30440,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796026709,
         "url": "https://go.vansh.nyc/16V",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Data Scientist (Multimedia)",
         "source": "vanshb03",
@@ -38498,6 +38498,39 @@
         "source": "vanshb03",
         "id": "52627d45-b945-49b9-8528-afc79a2cf85e",
         "date_posted": 1794873600,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796026539,
+        "url": "https://go.vansh.nyc/1Md",
+        "locations": [
+            "Washington, DC",
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Perplexity AI",
+        "title": "Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives",
+        "source": "vanshb03",
+        "id": "2e69bd9b-3758-468c-a759-ed1a47b34e66",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796026539,
+        "url": "https://go.vansh.nyc/1Me",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Shield",
+        "title": "New Grad 2027: Engineer I, Software Test and Automation",
+        "source": "vanshb03",
+        "id": "5819c2a9-9bf9-44fc-ade2-e99403466274",
+        "date_posted": 1796026399,
         "company_url": "",
         "is_visible": true
     }
