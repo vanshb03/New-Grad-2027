@@ -25471,13 +25471,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063869,
+        "date_updated": 1796001485,
         "url": "https://go.vansh.nyc/U1",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Palantir",
         "title": "New Grad: Forward Deployed Infrastructure Engineer, US Government",
         "source": "vanshb03",
@@ -25487,13 +25487,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063869,
+        "date_updated": 1796001485,
         "url": "https://go.vansh.nyc/U2",
         "locations": [
             "Washington, DC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Palantir",
         "title": "New Grad: Forward Deployed Infrastructure Engineer, US Government",
         "source": "vanshb03",
@@ -25503,13 +25503,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063869,
+        "date_updated": 1796001485,
         "url": "https://go.vansh.nyc/U3",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Palantir",
         "title": "New Grad: Forward Deployed Infrastructure Engineer, US Government",
         "source": "vanshb03",
