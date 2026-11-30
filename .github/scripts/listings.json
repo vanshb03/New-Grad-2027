@@ -35694,13 +35694,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794705468,
+        "date_updated": 1796030356,
         "url": "https://go.vansh.nyc/1zO",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NVIDIA",
         "title": "Deep Learning Framework Communications Engineer",
         "source": "vanshb03",
