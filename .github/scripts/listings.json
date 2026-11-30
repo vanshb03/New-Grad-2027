@@ -36352,13 +36352,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795038734,
+        "date_updated": 1796055731,
         "url": "https://go.vansh.nyc/1Cs",
         "locations": [
             "El Segundo, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Raytheon Technologies",
         "title": "Embedded Software Developer I",
         "source": "vanshb03",
