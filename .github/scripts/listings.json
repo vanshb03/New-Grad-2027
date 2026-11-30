@@ -22867,13 +22867,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793025545,
+        "date_updated": 1796082093,
         "url": "https://go.vansh.nyc/Nn",
         "locations": [
             "Indianapolis, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Meyer Distributing",
         "title": "Junior Full Stack Developer",
         "source": "vanshb03",
@@ -38547,6 +38547,54 @@
         "source": "vanshb03",
         "id": "4381a707-6e03-4b57-bd7c-5bd6960ace3b",
         "date_posted": 1796080434,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796081922,
+        "url": "https://go.vansh.nyc/1MN",
+        "locations": [
+            "Roy, UT"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Northrop Grumman",
+        "title": "Associate Embedded Software Engineer",
+        "source": "vanshb03",
+        "id": "e04c39ef-fb1b-4bf3-a13a-1aa115c63924",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796081922,
+        "url": "https://go.vansh.nyc/1MO",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "New Grad: Mission Modeling Analyst",
+        "source": "vanshb03",
+        "id": "de0edccb-59a3-4b0f-beef-ea4b76f93f9b",
+        "date_posted": 1796075340,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796081922,
+        "url": "https://go.vansh.nyc/1MP",
+        "locations": [
+            "Rome, NY"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Booz Allen",
+        "title": "New Grad 2027: Software Engineer",
+        "source": "vanshb03",
+        "id": "9d11cc7b-57d7-4bca-83e0-76d4033e5232",
+        "date_posted": 1795996800,
         "company_url": "",
         "is_visible": true
     }
