@@ -38725,5 +38725,21 @@
         "date_posted": 1796116571,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796138291,
+        "url": "https://go.vansh.nyc/1Nz",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sparksoft",
+        "title": "Junior Software Engineer",
+        "source": "vanshb03",
+        "id": "02aea57e-2c6b-46df-a40e-55fd4e43e154",
+        "date_posted": 1796138148,
+        "company_url": "",
+        "is_visible": true
     }
 ]
