@@ -38599,13 +38599,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796084290,
+        "date_updated": 1796095991,
         "url": "https://go.vansh.nyc/1MW",
         "locations": [
             "Uk, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hastings Direct",
         "title": "New Grad 2027: Data Engineering",
         "source": "vanshb03",
@@ -38615,13 +38615,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796084290,
+        "date_updated": 1796095991,
         "url": "https://go.vansh.nyc/1MX",
         "locations": [
             "Uk, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hastings Direct",
         "title": "New Grad 2027: Data Science",
         "source": "vanshb03",
@@ -38631,13 +38631,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796084290,
+        "date_updated": 1796095991,
         "url": "https://go.vansh.nyc/1MY",
         "locations": [
             "Uk, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hastings Direct",
         "title": "New Grad 2027: Data Engineer",
         "source": "vanshb03",
