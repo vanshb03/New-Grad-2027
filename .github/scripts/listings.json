@@ -38679,13 +38679,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796091611,
+        "date_updated": 1796116901,
         "url": "https://go.vansh.nyc/1Nh",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Raytheon Technologies",
         "title": "Full Stack Software Engineer I",
         "source": "vanshb03",
@@ -38707,6 +38707,22 @@
         "source": "vanshb03",
         "id": "0d542d24-d551-4f85-8958-8f2fd675af36",
         "date_posted": 1796092240,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796116724,
+        "url": "https://go.vansh.nyc/1Nq",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "New Grad 2027: Software Engineer, CIS",
+        "source": "vanshb03",
+        "id": "41ef9a42-381a-4d02-b729-22922056319c",
+        "date_posted": 1796116571,
         "company_url": "",
         "is_visible": true
     }
