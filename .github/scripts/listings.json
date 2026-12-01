@@ -36208,13 +36208,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794961651,
+        "date_updated": 1796160327,
         "url": "https://go.vansh.nyc/1BY",
         "locations": [
             "Los Angeles, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "General Matter",
         "title": "New Grad: Automation & Controls Engineer",
         "source": "vanshb03",
