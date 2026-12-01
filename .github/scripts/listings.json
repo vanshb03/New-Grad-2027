@@ -34068,13 +34068,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796127572,
         "url": "https://go.vansh.nyc/1tV",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cerebras",
         "title": "Software Engineer - Kernel Reliability",
         "source": "vanshb03",
