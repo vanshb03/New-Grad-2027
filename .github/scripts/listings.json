@@ -19888,13 +19888,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793014740,
+        "date_updated": 1796156621,
         "url": "https://go.vansh.nyc/Dg",
         "locations": [
             "Mequon, WI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Charter Manufacturing",
         "title": "New Grad 2027: Digital Rotational Analyst",
         "source": "vanshb03",
