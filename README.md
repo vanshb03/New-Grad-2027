@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Perplexity AI** | Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives | Washington, DC</br>San Francisco, CA | <a href="https://go.vansh.nyc/1Md?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **Northrop Grumman** | Associate Embedded Software Engineer 🇺🇸 | Roy, UT | <a href="https://go.vansh.nyc/1MN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad: Mission Modeling Analyst | Laurel, MD | <a href="https://go.vansh.nyc/1MO?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| **DriveTime** | Data Scientist | Tempe, AZ | <a href="https://go.vansh.nyc/1MZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **Booz Allen** | New Grad 2027: Software Engineer 🇺🇸 | Rome, NY | <a href="https://go.vansh.nyc/1MP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **CHEP** | Software Developer - Applications | Santa Clara, CA | <a href="https://go.vansh.nyc/1LZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | **Scout AI** | New Grad 2027: AI Engineer, AI/ML and Agent Harnessing | Sunnyvale, CA | <a href="https://go.vansh.nyc/1K3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
@@ -349,7 +350,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **TikTok** | New Grad 2027: Backend Software Engineer (Global E-commerce) | Seattle, WA | <a href="https://go.vansh.nyc/17b?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Software Engineer, Media Engine (Master's) | San Jose, CA | <a href="https://go.vansh.nyc/17c?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Backend Engineer, TikTok Vertical Recommendation Architecture | San Jose, CA | <a href="https://go.vansh.nyc/17d?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
-| **TikTok** | New Grad 2027: Testing Engineer, Intelligent Creation | San Jose, CA | <a href="https://go.vansh.nyc/17e?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Software Engineer, Business Integrity | San Jose, CA | <a href="https://go.vansh.nyc/17g?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Machine Learning Engineer, TikTok Vertical Recommendation | San Jose, CA | <a href="https://go.vansh.nyc/17h?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Backend Software Engineer, Data Lifecycle Management | San Jose, CA | <a href="https://go.vansh.nyc/17i?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
@@ -996,6 +996,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Boeing** | ASIC / FPGA Digital Design Engineer (Master's) 🇺🇸 | El Segundo, CA | 🔒 | Nov 02 |
 | **Boeing** | ASIC / FPGA Design Verification Engineer (Master's) 🇺🇸 | El Segundo, CA | 🔒 | Nov 02 |
 | **Aprio** | AI & Automation Associate | Atlanta, GA | 🔒 | Nov 02 |
+| **TikTok** | New Grad 2027: Testing Engineer, Intelligent Creation | San Jose, CA | 🔒 | Nov 01 |
 | **TikTok** | New Grad 2027: AI Engineer (Client Arch) | San Jose, CA | 🔒 | Nov 01 |
 | **TikTok** | New Grad 2027: Machine Learning Engineer, TikTok-Data-Search-Recommendation 🛂 | San Jose, CA | 🔒 | Nov 01 |
 | **TikTok** | New Grad 2027: Testing Engineer, Social-User and Relation | San Jose, CA | 🔒 | Nov 01 |

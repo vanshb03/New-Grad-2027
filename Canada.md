@@ -45,6 +45,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Jabil** | Junior Firmware Development Engineer | Ottawa, Canada | <a href="https://go.vansh.nyc/1MM?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| **Hastings Direct** | New Grad 2027: Data Engineering | Uk, Canada | <a href="https://go.vansh.nyc/1MW?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| **Hastings Direct** | New Grad 2027: Data Science | Uk, Canada | <a href="https://go.vansh.nyc/1MX?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| **Hastings Direct** | New Grad 2027: Data Engineer | Uk, Canada | <a href="https://go.vansh.nyc/1MY?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **neurohire.ai** | Data Engineer (Master's) | Remote, Canada | <a href="https://go.vansh.nyc/1Lz?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | **Wonderbrands** | New Grad: Growth Intelligence Analyst | Etobicoke, Canada | <a href="https://go.vansh.nyc/1Je?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | **WELLSTAR Technologies** | Junior Software Developer | Remote, Canada | <a href="https://go.vansh.nyc/1JT?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
