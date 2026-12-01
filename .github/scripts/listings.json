@@ -38823,5 +38823,37 @@
         "date_posted": 1796152602,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796169271,
+        "url": "https://go.vansh.nyc/1Oo",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CAE",
+        "title": "Avionics Software Engineer",
+        "source": "vanshb03",
+        "id": "c1a92647-64d7-417b-9445-7235d38c7ab0",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796169271,
+        "url": "https://go.vansh.nyc/1Op",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Scout AI",
+        "title": "New Grad 2027: Software Engineer, Agent Harnessing",
+        "source": "vanshb03",
+        "id": "91c85700-d32f-476e-bb3d-74696fed77d2",
+        "date_posted": 1796168977,
+        "company_url": "",
+        "is_visible": true
     }
 ]
