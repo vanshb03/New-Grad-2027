@@ -34955,13 +34955,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794463935,
+        "date_updated": 1796140336,
         "url": "https://go.vansh.nyc/1w3",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "GlobalFoundries",
         "title": "New Grad 2027: Tapeout Biz Products & Engineering",
         "source": "vanshb03",
@@ -36336,13 +36336,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795022372,
+        "date_updated": 1796140336,
         "url": "https://go.vansh.nyc/1Cf",
         "locations": [
             "Cedar Rapids, IA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "RTX",
         "title": "Software Engineer I",
         "source": "vanshb03",
