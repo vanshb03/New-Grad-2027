@@ -36256,13 +36256,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794975644,
+        "date_updated": 1796147529,
         "url": "https://go.vansh.nyc/1C5",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cisco",
         "title": "Technical Product Management Specialist I (Master's)",
         "source": "vanshb03",
