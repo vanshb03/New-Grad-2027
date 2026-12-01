@@ -38693,5 +38693,21 @@
         "date_posted": 1796005036,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796095159,
+        "url": "https://go.vansh.nyc/1Nk",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Meyer Distributing",
+        "title": "Junior Full Stack Developer",
+        "source": "vanshb03",
+        "id": "0d542d24-d551-4f85-8958-8f2fd675af36",
+        "date_posted": 1796092240,
+        "company_url": "",
+        "is_visible": true
     }
 ]
