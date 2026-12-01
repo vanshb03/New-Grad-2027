@@ -30744,13 +30744,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796084465,
         "url": "https://go.vansh.nyc/17e",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Testing Engineer, Intelligent Creation",
         "source": "vanshb03",
@@ -38594,6 +38594,70 @@
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
         "id": "9d11cc7b-57d7-4bca-83e0-76d4033e5232",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796084290,
+        "url": "https://go.vansh.nyc/1MW",
+        "locations": [
+            "Uk, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hastings Direct",
+        "title": "New Grad 2027: Data Engineering",
+        "source": "vanshb03",
+        "id": "77381dc8-a5fa-4615-a40e-84819f930324",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796084290,
+        "url": "https://go.vansh.nyc/1MX",
+        "locations": [
+            "Uk, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hastings Direct",
+        "title": "New Grad 2027: Data Science",
+        "source": "vanshb03",
+        "id": "6fc389c6-1ffc-4174-9948-4b04df439336",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796084290,
+        "url": "https://go.vansh.nyc/1MY",
+        "locations": [
+            "Uk, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hastings Direct",
+        "title": "New Grad 2027: Data Engineer",
+        "source": "vanshb03",
+        "id": "ab219174-cb6e-4525-82bf-88ea732f3c13",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796084290,
+        "url": "https://go.vansh.nyc/1MZ",
+        "locations": [
+            "Tempe, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DriveTime",
+        "title": "Data Scientist",
+        "source": "vanshb03",
+        "id": "80d15d56-3150-495d-87b0-5b71eb73f30a",
         "date_posted": 1795996800,
         "company_url": "",
         "is_visible": true
