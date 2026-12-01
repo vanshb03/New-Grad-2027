@@ -38741,5 +38741,23 @@
         "date_posted": 1796138148,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796142083,
+        "url": "https://go.vansh.nyc/1ND",
+        "locations": [
+            "Palo Alto, CA",
+            "San Francisco, CA",
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Coco Robotics",
+        "title": "System Software Engineer",
+        "source": "vanshb03",
+        "id": "b370f508-a401-4ddd-ad34-c60b6bbdd46d",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true
     }
 ]
