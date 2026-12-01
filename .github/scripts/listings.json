@@ -36964,13 +36964,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795207991,
+        "date_updated": 1796109604,
         "url": "https://go.vansh.nyc/1EZ",
         "locations": [
             "Tinker AFB, OK"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Boeing",
         "title": "Software Engineer \u2013 Test & Verification",
         "source": "vanshb03",
