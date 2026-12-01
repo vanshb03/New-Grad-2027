@@ -18630,13 +18630,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792698816,
+        "date_updated": 1796158452,
         "url": "https://go.vansh.nyc/As",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Brain Co.",
         "title": "New Grad 2027: AI/ML Engineer",
         "source": "vanshb03",
@@ -18662,13 +18662,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792698816,
+        "date_updated": 1796158452,
         "url": "https://go.vansh.nyc/Au",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Brain Co.",
         "title": "New Grad 2027: AI Product Engineer",
         "source": "vanshb03",
