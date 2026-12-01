@@ -38661,5 +38661,37 @@
         "date_posted": 1795996800,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796091611,
+        "url": "https://go.vansh.nyc/1Ng",
+        "locations": [
+            "Dulles, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Northrop Grumman",
+        "title": "New Grad 2027: Software Engineer",
+        "source": "vanshb03",
+        "id": "48e8168b-7e6c-4ca6-8ad9-db092de378b5",
+        "date_posted": 1796005036,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796091611,
+        "url": "https://go.vansh.nyc/1Nh",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Raytheon Technologies",
+        "title": "Full Stack Software Engineer I",
+        "source": "vanshb03",
+        "id": "99a79f93-1bb2-40e0-8e9f-72667e28ed49",
+        "date_posted": 1796005036,
+        "company_url": "",
+        "is_visible": true
     }
 ]
