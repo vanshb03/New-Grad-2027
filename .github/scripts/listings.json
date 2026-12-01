@@ -31276,13 +31276,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793675587,
+        "date_updated": 1796149367,
         "url": "https://go.vansh.nyc/1bP",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Shield",
         "title": "New Grad: Software Engineer I",
         "source": "vanshb03",
@@ -34498,13 +34498,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796149367,
         "url": "https://go.vansh.nyc/1ul",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nuro",
         "title": "New Grad: Software Engineer, AI Platform",
         "source": "vanshb03",
