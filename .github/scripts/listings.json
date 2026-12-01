@@ -38759,5 +38759,21 @@
         "date_posted": 1796083200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796151096,
+        "url": "https://go.vansh.nyc/1NL",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Verkada",
+        "title": "New Grad 2027: Embedded Software Engineer",
+        "source": "vanshb03",
+        "id": "ffa1b91f-8c46-415a-b951-69fa8bfbe8a4",
+        "date_posted": 1796148747,
+        "company_url": "",
+        "is_visible": true
     }
 ]
