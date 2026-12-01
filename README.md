@@ -42,7 +42,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Shield** | New Grad 2027: Engineer I, Software Test and Automation | San Diego, CA | <a href="https://go.vansh.nyc/1Me?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| **Raytheon Technologies** | Full Stack Software Engineer I 🇺🇸 | San Diego, CA | <a href="https://go.vansh.nyc/1Nh?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **Perplexity AI** | Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives | Washington, DC</br>San Francisco, CA | <a href="https://go.vansh.nyc/1Md?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| **Northrop Grumman** | New Grad 2027: Software Engineer 🇺🇸 | Dulles, VA | <a href="https://go.vansh.nyc/1Ng?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **Northrop Grumman** | Associate Embedded Software Engineer 🇺🇸 | Roy, UT | <a href="https://go.vansh.nyc/1MN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad: Mission Modeling Analyst | Laurel, MD | <a href="https://go.vansh.nyc/1MO?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **DriveTime** | Data Scientist | Tempe, AZ | <a href="https://go.vansh.nyc/1MZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
