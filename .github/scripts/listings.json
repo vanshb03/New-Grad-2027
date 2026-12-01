@@ -38775,5 +38775,53 @@
         "date_posted": 1796148747,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796152855,
+        "url": "https://go.vansh.nyc/1NP",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Coreintels",
+        "title": "New Grad: Software Engineer",
+        "source": "vanshb03",
+        "id": "0f626393-aee7-4d3f-a525-a6dad1ef37f7",
+        "date_posted": 1796152602,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796152855,
+        "url": "https://go.vansh.nyc/1NQ",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kepler Labs",
+        "title": "Junior Member of Technical Staff, Pilots & Data Quality",
+        "source": "vanshb03",
+        "id": "72b6e553-83d3-4d0d-8381-3ac015289419",
+        "date_posted": 1796152602,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796152855,
+        "url": "https://go.vansh.nyc/1NR",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "New Grad 2027: Software Engineer (Infrastructure Distributed Storage)",
+        "source": "vanshb03",
+        "id": "ce027515-69ee-4a4e-997f-bd4fbc9f8fba",
+        "date_posted": 1796152602,
+        "company_url": "",
+        "is_visible": true
     }
 ]
