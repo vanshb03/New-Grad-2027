@@ -35774,13 +35774,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794854697,
+        "date_updated": 1796145753,
         "url": "https://go.vansh.nyc/1Ak",
         "locations": [
             "Dallas, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Momentum",
         "title": "New Grad 2027: Associate Cybersecurity Analyst",
         "source": "vanshb03",
