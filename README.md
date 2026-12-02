@@ -44,6 +44,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Verkada** | New Grad 2027: Embedded Software Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/1NL?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Sparksoft** | Junior Software Engineer | Columbia, MD | <a href="https://go.vansh.nyc/1Nz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Scout AI** | New Grad 2027: Software Engineer, Agent Harnessing | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Op?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| **PowerSchool Group** | Associate Software Engineer | Plano, TX | <a href="https://go.vansh.nyc/1Ov?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Meyer Distributing** | Junior Full Stack Developer | Indianapolis, IN | <a href="https://go.vansh.nyc/1Nk?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Kepler Labs** | Junior Member of Technical Staff, Pilots & Data Quality | San Francisco, CA | <a href="https://go.vansh.nyc/1NQ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Coreintels** | New Grad: Software Engineer | Remote | <a href="https://go.vansh.nyc/1NP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
