@@ -20530,13 +20530,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793018233,
+        "date_updated": 1796240577,
         "url": "https://go.vansh.nyc/Ht",
         "locations": [
             "Hawthorne, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SpaceX",
         "title": "New Grad 2027: Engineer, Software (Starfall)",
         "source": "vanshb03",
@@ -35179,13 +35179,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794510863,
+        "date_updated": 1796240577,
         "url": "https://go.vansh.nyc/1wR",
         "locations": [
             "Hawthorne, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SpaceX",
         "title": "New Grad 2027: Engineer, Aerospace Software (Starfall)",
         "source": "vanshb03",
