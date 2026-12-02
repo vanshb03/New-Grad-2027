@@ -38855,5 +38855,21 @@
         "date_posted": 1796168977,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796170323,
+        "url": "https://go.vansh.nyc/1Ov",
+        "locations": [
+            "Plano, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PowerSchool Group",
+        "title": "Associate Software Engineer",
+        "source": "vanshb03",
+        "id": "beee93fc-f4be-4e7b-9117-ab0f537ac1d4",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true
     }
 ]
