@@ -35790,13 +35790,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794859940,
+        "date_updated": 1796255055,
         "url": "https://go.vansh.nyc/1Aq",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nuro",
         "title": "New Grad 2027: Systems Engineering",
         "source": "vanshb03",
@@ -38982,6 +38982,22 @@
         "source": "vanshb03",
         "id": "263b7861-473e-459b-a237-0a87f9a0b3f3",
         "date_posted": 1796247619,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796255034,
+        "url": "https://go.vansh.nyc/1Px",
+        "locations": [
+            "Needham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HPR (Hyannis Port Research)",
+        "title": "New Grad 2027: FPGA Design & Verification Engineer 1",
+        "source": "vanshb03",
+        "id": "d3dd5c1b-3638-47c4-aab0-b657d8f7af21",
+        "date_posted": 1796233726,
         "company_url": "",
         "is_visible": true
     }
