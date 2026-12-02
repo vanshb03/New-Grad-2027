@@ -38871,5 +38871,21 @@
         "date_posted": 1796083200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796173979,
+        "url": "https://go.vansh.nyc/1OG",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Persimmons.ai",
+        "title": "New Grad: Silicon Design Engineer (AI-Driven)",
+        "source": "vanshb03",
+        "id": "9fce50db-0add-4516-b27f-373e87c0a314",
+        "date_posted": 1796173864,
+        "company_url": "",
+        "is_visible": true
     }
 ]
