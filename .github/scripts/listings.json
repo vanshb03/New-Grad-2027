@@ -37094,14 +37094,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795221005,
+        "date_updated": 1796242361,
         "url": "https://go.vansh.nyc/1FL",
         "locations": [
             "Toronto, Canada",
             "Waterloo, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keplar",
         "title": "New Grad: Software Engineer",
         "source": "vanshb03",
