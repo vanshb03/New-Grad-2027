@@ -38919,5 +38919,54 @@
         "date_posted": 1796180614,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796195648,
+        "url": "https://go.vansh.nyc/1P7",
+        "locations": [
+            "Nashville, TN",
+            "Richmond, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Udig",
+        "title": "Associate Consultant, Software Engineering",
+        "source": "vanshb03",
+        "id": "48e9bac2-0592-46f9-9abc-26e47a6f833f",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796195648,
+        "url": "https://go.vansh.nyc/1P8",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "Machine Learning Engineer",
+        "source": "vanshb03",
+        "id": "f84d4e14-04b7-442a-b4be-f95cca38027a",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796195648,
+        "url": "https://go.vansh.nyc/1P9",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Honeywell Aerospace",
+        "title": "New Grad 2027: Information Systems, Cyber Engineer & Data Science",
+        "source": "vanshb03",
+        "id": "a15f1c3a-d25e-4b64-8c8b-554e276e83ba",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true
     }
 ]
