@@ -55,7 +55,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **ServiceRocket** | Associate Service Delivery Engineer | Toronto, Canada | <a href="https://go.vansh.nyc/1Ic?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | **Gradient MSP** | Junior Full Stack Developer | Remote, Canada | <a href="https://go.vansh.nyc/1Gb?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | **Trend Micro** | Software Developer 🛂 | Ottawa, Canada | <a href="https://go.vansh.nyc/1Gc?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
-| **Keplar** | New Grad: Software Engineer | Toronto, Canada</br>Waterloo, Canada | <a href="https://go.vansh.nyc/1FL?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | **Ciena** | New Grad: Embedded Software Developer | Ottawa, Canada | <a href="https://go.vansh.nyc/1Gr?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | **Senstar** | Machine Learning Developer | Waterloo, Canada | <a href="https://go.vansh.nyc/1B2?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | **Kraun Electric** | Junior Software Developer | St. Catharines, Canada | <a href="https://go.vansh.nyc/1B4?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
@@ -106,6 +105,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Hitachi** | Software Analyst | Toronto, Canada | 🔒 | Nov 25 |
 | **Ciena** | New Grad: Software Engineering | Ottawa, Canada | 🔒 | Nov 24 |
 | **Trend Micro** | Software Developer 🛂 | Ottawa, Canada | 🔒 | Nov 21 |
+| **Keplar** | New Grad: Software Engineer | Toronto, Canada</br>Waterloo, Canada | 🔒 | Nov 20 |
 | **American Express** | New Grad 2027: Software Engineer I, Enterprise Technology Services | Toronto, Canada | 🔒 | Nov 16 |
 | **Blackberry** | Systems Software Developer, Sensor Framework | Ottawa, Canada | 🔒 | Nov 11 |
 | **Sur La Table** | Junior Software Engineer | Toronto, Canada</br>Remote | 🔒 | Nov 09 |
