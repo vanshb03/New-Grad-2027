@@ -24971,14 +24971,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063868,
+        "date_updated": 1796226208,
         "url": "https://go.vansh.nyc/Tt",
         "locations": [
             "Chicago, IL",
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Old Mission",
         "title": "New Grad 2027: Quantitative Trader (February Start)",
         "source": "vanshb03",
@@ -28136,13 +28136,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793477605,
+        "date_updated": 1796226208,
         "url": "https://go.vansh.nyc/12x",
         "locations": [
             "Neptune, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "United Methodist Communities",
         "title": "Applied AI Developer, BEAM",
         "source": "vanshb03",
