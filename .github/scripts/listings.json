@@ -37367,14 +37367,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795422046,
+        "date_updated": 1796177632,
         "url": "https://go.vansh.nyc/1GK",
         "locations": [
             "Chicago, IL",
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aon",
         "title": "New Grad 2027: Health Analytics Specialist",
         "source": "vanshb03",
