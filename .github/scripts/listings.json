@@ -38887,5 +38887,37 @@
         "date_posted": 1796173864,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796184734,
+        "url": "https://go.vansh.nyc/1OO",
+        "locations": [
+            "Palm Bay, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "L3Harris Technologies",
+        "title": "Associate, Software Engineer",
+        "source": "vanshb03",
+        "id": "b9449023-a17d-478f-b4b5-ff119bc7ebe9",
+        "date_posted": 1796177903,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796184734,
+        "url": "https://go.vansh.nyc/1OP",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "94513058-0cac-4b4a-8822-8401fc8fb519",
+        "date_posted": 1796180614,
+        "company_url": "",
+        "is_visible": true
     }
 ]
