@@ -38968,5 +38968,21 @@
         "date_posted": 1796169600,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796247755,
+        "url": "https://go.vansh.nyc/1Ps",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Backend Compiler Engineer",
+        "source": "vanshb03",
+        "id": "263b7861-473e-459b-a237-0a87f9a0b3f3",
+        "date_posted": 1796247619,
+        "company_url": "",
+        "is_visible": true
     }
 ]
