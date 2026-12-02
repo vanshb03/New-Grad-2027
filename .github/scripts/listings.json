@@ -37938,13 +37938,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795612772,
+        "date_updated": 1796238754,
         "url": "https://go.vansh.nyc/1J7",
         "locations": [
             "Spring, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nimble Storage",
         "title": "Embedded Software Developer",
         "source": "vanshb03",
