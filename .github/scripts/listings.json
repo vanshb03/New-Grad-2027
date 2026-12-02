@@ -33683,13 +33683,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794329325,
+        "date_updated": 1796235191,
         "url": "https://go.vansh.nyc/1rr",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Coreintels",
         "title": "New Grad: Data Analyst",
         "source": "vanshb03",
@@ -38777,13 +38777,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796152855,
+        "date_updated": 1796235191,
         "url": "https://go.vansh.nyc/1NP",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Coreintels",
         "title": "New Grad: Software Engineer",
         "source": "vanshb03",
