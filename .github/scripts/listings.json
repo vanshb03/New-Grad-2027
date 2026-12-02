@@ -23493,13 +23493,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793025546,
+        "date_updated": 1796231560,
         "url": "https://go.vansh.nyc/O0",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "New Grad 2027: Electrical or Computer Engineer, Miniature Device Technologies",
         "source": "vanshb03",
