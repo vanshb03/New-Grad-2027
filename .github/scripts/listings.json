@@ -38793,13 +38793,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796152855,
+        "date_updated": 1796312563,
         "url": "https://go.vansh.nyc/1NQ",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kepler Labs",
         "title": "Junior Member of Technical Staff, Pilots & Data Quality",
         "source": "vanshb03",
