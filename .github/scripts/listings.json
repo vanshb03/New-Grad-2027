@@ -39032,5 +39032,85 @@
         "date_posted": 1796255715,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796282003,
+        "url": "https://go.vansh.nyc/1PT",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Applied Intuition",
+        "title": "New Grad 2027: Software Integration Engineer",
+        "source": "vanshb03",
+        "id": "b2a17de0-337d-42ea-be00-54a26ea150b4",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796282003,
+        "url": "https://go.vansh.nyc/1PU",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Composio",
+        "title": "New Grad: Forward Deployed Engineer",
+        "source": "vanshb03",
+        "id": "82df0c5b-2d06-43bc-be39-68534c7a5278",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796282003,
+        "url": "https://go.vansh.nyc/1PV",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Quora",
+        "title": "New Grad: Full Stack Software Engineer",
+        "source": "vanshb03",
+        "id": "c9e2bbca-e54b-4f09-bbb5-92d27f08891c",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796282003,
+        "url": "https://go.vansh.nyc/1PW",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Honeywell Aerospace",
+        "title": "New Grad 2027: Cyber Security Full Time Employee",
+        "source": "vanshb03",
+        "id": "79d53a88-a5e3-404f-9438-634a6716e5b5",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796282003,
+        "url": "https://go.vansh.nyc/1PX",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Honeywell Aerospace",
+        "title": "New Grad 2027: Cyber Security Full Time Employee",
+        "source": "vanshb03",
+        "id": "ad3514b7-853d-4090-8b1b-1e2d68cd709a",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
