@@ -39112,5 +39112,37 @@
         "date_posted": 1796256000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796305471,
+        "url": "https://go.vansh.nyc/1Re",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ID.me",
+        "title": "Product Security Engineer",
+        "source": "vanshb03",
+        "id": "c77e73f2-a5af-42a9-b210-5b070dd53581",
+        "date_posted": 1796238683,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796305471,
+        "url": "https://go.vansh.nyc/1Rf",
+        "locations": [
+            "Troutman, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "L3Harris Technologies",
+        "title": "Associate, Software Engineer",
+        "source": "vanshb03",
+        "id": "309e6b66-9be7-48c7-b284-39335711db75",
+        "date_posted": 1796210726,
+        "company_url": "",
+        "is_visible": true
     }
 ]
