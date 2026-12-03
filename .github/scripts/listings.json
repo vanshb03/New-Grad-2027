@@ -39144,5 +39144,21 @@
         "date_posted": 1796210726,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796310782,
+        "url": "https://go.vansh.nyc/1Rn",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cotiviti",
+        "title": "Associate Software Engineer",
+        "source": "vanshb03",
+        "id": "8c96fc77-de0d-48eb-9641-4d0e6bcef326",
+        "date_posted": 1796224232,
+        "company_url": "",
+        "is_visible": true
     }
 ]
