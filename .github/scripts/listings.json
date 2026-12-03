@@ -27166,13 +27166,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793240018,
+        "date_updated": 1796264072,
         "url": "https://go.vansh.nyc/YH",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clark",
         "title": "New Grad 2027: Engineering Talent",
         "source": "vanshb03",
