@@ -20611,13 +20611,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793018234,
+        "date_updated": 1796332078,
         "url": "https://go.vansh.nyc/Hy",
         "locations": [
             "Nashville, TN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Oracle",
         "title": "New Grad 2027: Software Engineer, Oracle Cloud Infrastructure",
         "source": "vanshb03",
@@ -39158,6 +39158,22 @@
         "source": "vanshb03",
         "id": "8c96fc77-de0d-48eb-9641-4d0e6bcef326",
         "date_posted": 1796224232,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796332059,
+        "url": "https://go.vansh.nyc/1RD",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "neurohire.ai",
+        "title": "Data Analyst (Master's)",
+        "source": "vanshb03",
+        "id": "dba04afa-cfa5-4f4c-9dbb-7cc8730cc8ab",
+        "date_posted": 1796325622,
         "company_url": "",
         "is_visible": true
     }
