@@ -39000,5 +39000,37 @@
         "date_posted": 1796233726,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796256761,
+        "url": "https://go.vansh.nyc/1PC",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capgemini",
+        "title": "Junior Data & AI Engineer",
+        "source": "vanshb03",
+        "id": "8659090b-c082-49d6-a904-1b8736a0f095",
+        "date_posted": 1796255707,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796256761,
+        "url": "https://go.vansh.nyc/1PD",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capgemini",
+        "title": "Associate Application Consultant",
+        "source": "vanshb03",
+        "id": "00ede290-6b27-4e7b-8c24-c37696ba43d7",
+        "date_posted": 1796255715,
+        "company_url": "",
+        "is_visible": true
     }
 ]
