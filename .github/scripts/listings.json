@@ -23477,13 +23477,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793025545,
+        "date_updated": 1796323487,
         "url": "https://go.vansh.nyc/NZ",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "New Grad 2027: Robotics & Autonomous Systems Engineer, Tailored Autonomous Systems",
         "source": "vanshb03",
