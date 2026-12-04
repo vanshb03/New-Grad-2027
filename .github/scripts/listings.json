@@ -34713,13 +34713,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794424402,
+        "date_updated": 1796357594,
         "url": "https://go.vansh.nyc/1v5",
         "locations": [
             "Cupertino, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Annapurna Labs (U.S.) Inc.",
         "title": "Software Development Engineer I, Inference models optimization, AWS Neuron Inference",
         "source": "vanshb03",
@@ -39222,6 +39222,55 @@
         "source": "vanshb03",
         "id": "07c1ccf2-8fe1-4ec8-be66-4f6bf44fc4a2",
         "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796357566,
+        "url": "https://go.vansh.nyc/1S6",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: Applied AI Engineer, Hardware Infrastructure",
+        "source": "vanshb03",
+        "id": "9fa602bb-4228-4be5-aed6-558dc7fd883a",
+        "date_posted": 1796357430,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796357566,
+        "url": "https://go.vansh.nyc/1S7",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: C++ Software Engineer, Chip Design Tools",
+        "source": "vanshb03",
+        "id": "62e49970-36a4-44ab-93a6-4b26096900fd",
+        "date_posted": 1796357430,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796357566,
+        "url": "https://go.vansh.nyc/1S8",
+        "locations": [
+            "Santa Clara, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: AI and Quant DevTech Engineer (Master's)",
+        "source": "vanshb03",
+        "id": "8425abd6-ae09-4081-95f8-2324ddebf586",
+        "date_posted": 1796357430,
         "company_url": "",
         "is_visible": true
     }
