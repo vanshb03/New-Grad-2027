@@ -39018,13 +39018,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796256761,
+        "date_updated": 1796400854,
         "url": "https://go.vansh.nyc/1PD",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capgemini",
         "title": "Associate Application Consultant",
         "source": "vanshb03",
