@@ -38246,13 +38246,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795722907,
+        "date_updated": 1796427890,
         "url": "https://go.vansh.nyc/1Kr",
         "locations": [
             "Santa Rosa, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keysight Technologies",
         "title": "Machine Learning Engineer, RL & Optimization (Master's)",
         "source": "vanshb03",
@@ -39303,6 +39303,38 @@
         "source": "vanshb03",
         "id": "db3fba2d-022d-428f-afcc-058b8a882fb8",
         "date_posted": 1796334848,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796427873,
+        "url": "https://go.vansh.nyc/1SF",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Global Lending Services",
+        "title": "Data Developer",
+        "source": "vanshb03",
+        "id": "b515dba3-5f6e-4281-afe0-0e6e731f4a62",
+        "date_posted": 1796426797,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796427873,
+        "url": "https://go.vansh.nyc/1SG",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+        "source": "vanshb03",
+        "id": "332e9711-bc9d-4656-b204-8e3e2f92dbe5",
+        "date_posted": 1796425818,
         "company_url": "",
         "is_visible": true
     }
