@@ -39273,5 +39273,21 @@
         "date_posted": 1796357430,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796395383,
+        "url": "https://go.vansh.nyc/1Sd",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
+        "source": "vanshb03",
+        "id": "7b35cad9-e4f4-4e0b-9bff-05fe69a5192e",
+        "date_posted": 1796395239,
+        "company_url": "",
+        "is_visible": true
     }
 ]
