@@ -39289,5 +39289,21 @@
         "date_posted": 1796395239,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796415212,
+        "url": "https://go.vansh.nyc/1Sn",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SoFi",
+        "title": "Software Engineer, Data Platform (Master's)",
+        "source": "vanshb03",
+        "id": "db3fba2d-022d-428f-afcc-058b8a882fb8",
+        "date_posted": 1796334848,
+        "company_url": "",
+        "is_visible": true
     }
 ]
