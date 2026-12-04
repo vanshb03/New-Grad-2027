@@ -35067,13 +35067,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794485612,
+        "date_updated": 1796404379,
         "url": "https://go.vansh.nyc/1wo",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Planview",
         "title": "Software Engineer I",
         "source": "vanshb03",
