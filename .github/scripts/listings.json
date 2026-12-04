@@ -34409,13 +34409,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796408013,
         "url": "https://go.vansh.nyc/1ug",
         "locations": [
             "Alexandria, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Kearney and Co.",
         "title": "Data Analyst",
         "source": "vanshb03",
