@@ -6424,13 +6424,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1754558790,
+        "date_updated": 1796440486,
         "url": "https://go.vansh.nyc/oo",
         "locations": [
             "Hamilton, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mathtech",
         "title": "Associate Software Developer",
         "source": "vanshb03",
@@ -11219,13 +11219,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1757579220,
+        "date_updated": 1796440486,
         "url": "https://go.vansh.nyc/t8",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SpiderRock",
         "title": "New Grad 2026: Software Engineer",
         "source": "vanshb03",
