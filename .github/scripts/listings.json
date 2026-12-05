@@ -39353,5 +39353,37 @@
         "date_posted": 1796410260,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796505343,
+        "url": "https://go.vansh.nyc/1Th",
+        "locations": [
+            "Louisville, KY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Churchill Downs",
+        "title": "Junior Data Analyst",
+        "source": "vanshb03",
+        "id": "6fbe5055-f3d0-4b32-8de4-d0899866ce57",
+        "date_posted": 1796397040,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796505343,
+        "url": "https://go.vansh.nyc/1Ti",
+        "locations": [
+            "\u2013 Westford, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "10 NetScout",
+        "title": "Software Development Engineer (Master's)",
+        "source": "vanshb03",
+        "id": "ec25440e-8e31-41ca-8c52-90becd34c299",
+        "date_posted": 1796361368,
+        "company_url": "",
+        "is_visible": true
     }
 ]
