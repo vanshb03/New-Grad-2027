@@ -793,7 +793,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Plaid** | Software Engineer 🛂 | San Francisco, CA</br>New York, NY | <a href="https://go.vansh.nyc/u9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 25 |
 | **Duolingo** | New Grad: Software Engineer | Pittsburgh, PA | <a href="https://go.vansh.nyc/tE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 15 |
 | **Duolingo** | New Grad: Data Scientist | Pittsburgh, PA | <a href="https://go.vansh.nyc/tD?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 15 |
-| **SpiderRock** | New Grad 2026: Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/t8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 11 |
 | **D3 Global Inc** | New Grad: Backend Engineer | Los Angeles, CA | <a href="https://go.vansh.nyc/t9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 11 |
 | **DeepGrove** | ML Technical Staff | San Francisco, CA | <a href="https://go.vansh.nyc/sy?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
 | **MetroStar** | Associate Software Developer 🛂 | Reston, VA | <a href="https://go.vansh.nyc/rI?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 05 |
@@ -817,7 +816,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Boston Scientific** | Software Engineer I - Engineering - Development | Roseville, MN | <a href="https://go.vansh.nyc/pe?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 13 |
 | **Anduril Industries** | Air Dominance & Strike - Flight Software Engineer, Embedded C/C++ 🛂 | Costa Mesa, CA | <a href="https://go.vansh.nyc/oW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 13 |
 | **Tesla** | Machine Learning Engineer, Model Optimization & Deployment, Optimus | Palo Alto, CA | <a href="https://go.vansh.nyc/o8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 07 |
-| **Mathtech** | Associate Software Developer | Hamilton, NJ | <a href="https://go.vansh.nyc/oo?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 07 |
 | **Jacobs** | Software Engineer, Entry | Kennedy Space Center, FL | <a href="https://go.vansh.nyc/op?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 07 |
 | **Meta** | New Grad 2026: Product Security Engineer | Bellevue, WA</br>Menlo Park, CA | <a href="https://go.vansh.nyc/nu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 31 |
 | **Shopify** | Infrastructure Engineers | Remote | <a href="https://go.vansh.nyc/nn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 30 |
@@ -1739,6 +1737,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Adobe** | New Grad: Junior Product Manager | San Francisco, CA</br>San Jose, CA | 🔒 | Sep 12 |
 | **Tesla** | Backend Software Engineer, Residential Energy Experience | Palo Alto, CA | 🔒 | Sep 11 |
 | **Tesla** | Software QA Engineer, Insurance | Fremont, CA | 🔒 | Sep 11 |
+| **SpiderRock** | New Grad 2026: Software Engineer | Chicago, IL | 🔒 | Sep 11 |
 | **RTX Corporation** | Software Engineer I, C/C++ Linux 🇺🇸 | Middletown, RI | 🔒 | Sep 11 |
 | **Nordstrom** | Engineer 1, Full Stack, Store POS+ Team | Seattle, WA | 🔒 | Sep 11 |
 | **McDonald's Corporation** | Software Engineer I, iOS | Chicago, IL | 🔒 | Sep 11 |
@@ -2024,6 +2023,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Oracle** | Undergrad Software Engineer | Seattle, WA | 🔒 | Aug 07 |
 | **Niantic** | Software Engineer, Client | San Francisco, CA | 🔒 | Aug 07 |
 | **Microsoft** | Software Engineer | Redmond, WA | 🔒 | Aug 07 |
+| **Mathtech** | Associate Software Developer | Hamilton, NJ | 🔒 | Aug 07 |
 | **Lumafield** | Embedded Software Engineer | Boston, MA</br>Everett, MA | 🔒 | Aug 07 |
 | **Emerson** | Embedded Software Engineer 🛂 | Shakopee, MN | 🔒 | Aug 07 |
 | **Detroit Defense** | Software Test Engineer 🇺🇸 | Troy, MI | 🔒 | Aug 07 |
