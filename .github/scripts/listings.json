@@ -36836,13 +36836,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795193534,
+        "date_updated": 1796462205,
         "url": "https://go.vansh.nyc/1EI",
         "locations": [
             "Fort Wayne, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Associate, FPGA Firmware Electrical Engineering",
         "source": "vanshb03",
@@ -36852,13 +36852,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795193534,
+        "date_updated": 1796462205,
         "url": "https://go.vansh.nyc/1EJ",
         "locations": [
             "Fort Wayne, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Associate, FPGA Firmware Electrical Engineering",
         "source": "vanshb03",
@@ -36868,13 +36868,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795193534,
+        "date_updated": 1796462205,
         "url": "https://go.vansh.nyc/1EK",
         "locations": [
             "Fort Wayne, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Associate, Embedded Software Engineer",
         "source": "vanshb03",
