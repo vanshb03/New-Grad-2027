@@ -39449,5 +39449,21 @@
         "date_posted": 1796515200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796591736,
+        "url": "https://go.vansh.nyc/1TG",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Oracle",
+        "title": "Site Reliability Engineer 1",
+        "source": "vanshb03",
+        "id": "c444fec8-28b4-40f4-aa85-41ad15263332",
+        "date_posted": 1796307871,
+        "company_url": "",
+        "is_visible": true
     }
 ]
