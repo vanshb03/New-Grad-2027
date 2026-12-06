@@ -39401,5 +39401,21 @@
         "date_posted": 1796417185,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796548441,
+        "url": "https://go.vansh.nyc/1Tv",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Applied Materials",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "7f695f2a-f8c9-46fc-bc75-a5195548d497",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true
     }
 ]
