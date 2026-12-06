@@ -39385,5 +39385,21 @@
         "date_posted": 1796361368,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796519785,
+        "url": "https://go.vansh.nyc/1Tq",
+        "locations": [
+            "Carlsbad, NM"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Waste Isolation Pilot Plant",
+        "title": "Junior Application Developer",
+        "source": "vanshb03",
+        "id": "c7d0867d-94f3-4687-9634-0b151dde1b6f",
+        "date_posted": 1796417185,
+        "company_url": "",
+        "is_visible": true
     }
 ]
