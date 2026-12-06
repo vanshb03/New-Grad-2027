@@ -39417,5 +39417,37 @@
         "date_posted": 1796342400,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796562888,
+        "url": "https://go.vansh.nyc/1Tz",
+        "locations": [
+            "Research Triangle Park, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NetApp",
+        "title": "Software Engineer, Systems",
+        "source": "vanshb03",
+        "id": "57ae70ca-55a5-4f0e-bd8c-3e963eff841d",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796562888,
+        "url": "https://go.vansh.nyc/1TA",
+        "locations": [
+            "Research Triangle Park, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NetApp",
+        "title": "Software Engineer, Cloud",
+        "source": "vanshb03",
+        "id": "f5f04170-ad0a-45c8-b4c8-1d400dad324a",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true
     }
 ]
