@@ -79,7 +79,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **ID.me** | Product Security Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1Re?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **HPR (Hyannis Port Research)** | New Grad 2027: FPGA Design & Verification Engineer 1 | Needham, MA | <a href="https://go.vansh.nyc/1Px?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Honeywell Aerospace** | New Grad 2027: Information Systems, Cyber Engineer & Data Science 🛂 | Remote | <a href="https://go.vansh.nyc/1P9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
-| **Capgemini** | Junior Data & AI Engineer | New York, NY | <a href="https://go.vansh.nyc/1PC?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Verkada** | New Grad 2027: Embedded Software Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/1NL?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Sparksoft** | Junior Software Engineer | Columbia, MD | <a href="https://go.vansh.nyc/1Nz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | **Scout AI** | New Grad 2027: Software Engineer, Agent Harnessing | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Op?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -876,6 +875,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
+| **Capgemini** | Junior Data & AI Engineer | New York, NY | 🔒 | Dec 02 |
 | **Capgemini** | Associate Application Consultant | New York, NY | 🔒 | Dec 02 |
 | **Kepler Labs** | Junior Member of Technical Staff, Pilots & Data Quality | San Francisco, CA | 🔒 | Dec 01 |
 | **Coreintels** | New Grad: Software Engineer | Remote | 🔒 | Dec 01 |
