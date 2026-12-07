@@ -26122,13 +26122,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793090819,
+        "date_updated": 1796661854,
         "url": "https://go.vansh.nyc/UO",
         "locations": [
             "Bala Cynwyd, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Susquehanna International Group (SIG)",
         "title": "New Grad: Associate Linux/Windows Engineer",
         "source": "vanshb03",
@@ -33811,13 +33811,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794338038,
+        "date_updated": 1796661854,
         "url": "https://go.vansh.nyc/1rV",
         "locations": [
             "Phoenix, AZ"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Aerospace",
         "title": "Software Engineer I, Web Applications",
         "source": "vanshb03",
@@ -39511,6 +39511,22 @@
         "source": "vanshb03",
         "id": "6063debf-854b-4e69-a816-6366a33fcccc",
         "date_posted": 1796638609,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796661834,
+        "url": "https://go.vansh.nyc/1U2",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WSP",
+        "title": "Data Science",
+        "source": "vanshb03",
+        "id": "763049f3-73ff-4dba-b627-52c0136b95a7",
+        "date_posted": 1796604175,
         "company_url": "",
         "is_visible": true
     }
