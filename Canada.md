@@ -63,7 +63,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **AMD** | Silicon Design Engineer | Markham, Canada | <a href="https://go.vansh.nyc/1AU?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | **Miraterra** | Associate Software Developer | Toronto, Canada | <a href="https://go.vansh.nyc/1At?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
 | **DataVisor** | New Grad: Infrastructure Engineer | Toronto, Canada | <a href="https://go.vansh.nyc/1zv?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
-| **Planview** | Software Engineer I | Vancouver, Canada | <a href="https://go.vansh.nyc/1wp?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 12 |
 | **Affirm** | Software Engineer 1, Backend, Continuous Delivery | Remote, Canada | <a href="https://go.vansh.nyc/1yc?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 12 |
 | **Ciena** | New Grad 2027: Embedded Software Engineer | Ottawa, Canada | <a href="https://go.vansh.nyc/1vL?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | **Valsoft** | AI Engineer 1 | Montreal, Canada | <a href="https://go.vansh.nyc/1lL?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 06 |
@@ -106,6 +105,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Trend Micro** | Software Developer 🛂 | Ottawa, Canada | 🔒 | Nov 21 |
 | **Keplar** | New Grad: Software Engineer | Toronto, Canada</br>Waterloo, Canada | 🔒 | Nov 20 |
 | **American Express** | New Grad 2027: Software Engineer I, Enterprise Technology Services | Toronto, Canada | 🔒 | Nov 16 |
+| **Planview** | Software Engineer I | Vancouver, Canada | 🔒 | Nov 12 |
 | **Planview** | Software Engineer I | Vancouver, Canada | 🔒 | Nov 12 |
 | **Blackberry** | Systems Software Developer, Sensor Framework | Ottawa, Canada | 🔒 | Nov 11 |
 | **Sur La Table** | Junior Software Engineer | Toronto, Canada</br>Remote | 🔒 | Nov 09 |
