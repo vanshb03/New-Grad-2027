@@ -38519,13 +38519,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796026539,
+        "date_updated": 1796624021,
         "url": "https://go.vansh.nyc/1Me",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Shield",
         "title": "New Grad 2027: Engineer I, Software Test and Automation",
         "source": "vanshb03",
@@ -39463,6 +39463,38 @@
         "source": "vanshb03",
         "id": "c444fec8-28b4-40f4-aa85-41ad15263332",
         "date_posted": 1796307871,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796624002,
+        "url": "https://go.vansh.nyc/1TQ",
+        "locations": [
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Shield AI",
+        "title": "New Grad 2027: Engineer I, Software Integration",
+        "source": "vanshb03",
+        "id": "55664f52-415a-45f1-a02a-e03da3e47fc3",
+        "date_posted": 1796621007,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796624002,
+        "url": "https://go.vansh.nyc/1TR",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Vals AI",
+        "title": "Platform Engineer",
+        "source": "vanshb03",
+        "id": "516c4ff1-5a86-40aa-8fb5-6c6f6921ac73",
+        "date_posted": 1796623854,
         "company_url": "",
         "is_visible": true
     }
