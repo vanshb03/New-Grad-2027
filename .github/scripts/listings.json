@@ -39002,13 +39002,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796256761,
+        "date_updated": 1796674314,
         "url": "https://go.vansh.nyc/1PC",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capgemini",
         "title": "Junior Data & AI Engineer",
         "source": "vanshb03",
