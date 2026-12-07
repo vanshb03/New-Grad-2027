@@ -39529,5 +39529,37 @@
         "date_posted": 1796604175,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796679748,
+        "url": "https://go.vansh.nyc/1Uc",
+        "locations": [
+            "Tulsa, OK"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CCT",
+        "title": "Systems Consultant",
+        "source": "vanshb03",
+        "id": "21bf19d6-7a55-44f0-8219-26825c26f6f7",
+        "date_posted": 1796679608,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796679748,
+        "url": "https://go.vansh.nyc/1Ud",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nebo",
+        "title": "Full Stack Engineering",
+        "source": "vanshb03",
+        "id": "06a61c71-b25c-4ad6-bf4c-d1b320940c37",
+        "date_posted": 1796679608,
+        "company_url": "",
+        "is_visible": true
     }
 ]
