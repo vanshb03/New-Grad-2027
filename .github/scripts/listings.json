@@ -24907,13 +24907,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063868,
+        "date_updated": 1796676135,
         "url": "https://go.vansh.nyc/Tp",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Applied Intuition",
         "title": "New Grad 2027: Research Engineer (Master's)",
         "source": "vanshb03",
