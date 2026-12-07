@@ -34216,13 +34216,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796665404,
         "url": "https://go.vansh.nyc/1u4",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Planview",
         "title": "Software Engineer 1",
         "source": "vanshb03",
@@ -35083,13 +35083,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794485612,
+        "date_updated": 1796665404,
         "url": "https://go.vansh.nyc/1wp",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Planview",
         "title": "Software Engineer I",
         "source": "vanshb03",
