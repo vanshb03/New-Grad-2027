@@ -31420,13 +31420,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793735085,
+        "date_updated": 1796683408,
         "url": "https://go.vansh.nyc/1e2",
         "locations": [
             "Mississauga, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PRI Engineering",
         "title": "Junior Software Developer",
         "source": "vanshb03",
@@ -31436,13 +31436,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793735085,
+        "date_updated": 1796683408,
         "url": "https://go.vansh.nyc/1e3",
         "locations": [
             "Calgary, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PRI Engineering",
         "title": "Junior Software Developer",
         "source": "vanshb03",
@@ -36592,13 +36592,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795124292,
+        "date_updated": 1796683408,
         "url": "https://go.vansh.nyc/1D9",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bitdeer",
         "title": "New Grad 2027: AI Engineering",
         "source": "vanshb03",
