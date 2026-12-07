@@ -70,8 +70,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Lyft** | Software Engineer, Backend | Toronto, Canada | <a href="https://go.vansh.nyc/1h1?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
 | **Infoblox** | Associate Software Engineer | Burnaby, Canada | <a href="https://go.vansh.nyc/1gv?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
 | **Nexthop.ai** | New Grad 2027: Software Engineer | Burnaby, Canada | <a href="https://go.vansh.nyc/1f6?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 03 |
-| **PRI Engineering** | Junior Software Developer | Mississauga, Canada | <a href="https://go.vansh.nyc/1e2?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
-| **PRI Engineering** | Junior Software Developer | Calgary, Canada | <a href="https://go.vansh.nyc/1e3?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
 | **Ciena** | New Grad: Photonic Card Software Developer | Ottawa, Canada | <a href="https://go.vansh.nyc/10O?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 29 |
 | **Ciena** | New Grad: Routing/IP Software Engineer | Ottawa, Canada | <a href="https://go.vansh.nyc/Ym?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
 | **Charles River Associates (CRA)** | New Grad 2027: Cyber & Forensic Technology Consulting Analyst/Associate | Toronto, Canada | <a href="https://go.vansh.nyc/WY?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
@@ -113,6 +111,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Ciena** | New Grad: Software Design/Engineer | Ottawa, Canada | 🔒 | Nov 05 |
 | **Capital Automotive Group** | AI & Data Systems Specialist | Regina, Canada | 🔒 | Nov 05 |
 | **Capgemini** | Associate Application Consultant | Mississauga, Canada | 🔒 | Nov 03 |
+| **PRI Engineering** | Junior Software Developer | Mississauga, Canada | 🔒 | Nov 02 |
+| **PRI Engineering** | Junior Software Developer | Calgary, Canada | 🔒 | Nov 02 |
 | **Genesys** | Associate Software Developer in Test | Toronto, Canada | 🔒 | Oct 30 |
 | **Thoughtworks** | Associate Developer | Toronto, Canada | 🔒 | Oct 29 |
 | **NAV CANADA** | Business Automation Developer | Ottawa, Canada | 🔒 | Oct 29 |
