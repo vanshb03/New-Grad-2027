@@ -39561,5 +39561,22 @@
         "date_posted": 1796679608,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796685174,
+        "url": "https://go.vansh.nyc/1Ui",
+        "locations": [
+            "San Jose, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Simility, a Paypal Service",
+        "title": "Software Engineer - Android",
+        "source": "vanshb03",
+        "id": "6fc1c407-3ae9-43e8-adca-f76699ef0f32",
+        "date_posted": 1796683374,
+        "company_url": "",
+        "is_visible": true
     }
 ]
