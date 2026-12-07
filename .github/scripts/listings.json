@@ -39497,5 +39497,21 @@
         "date_posted": 1796623854,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796641940,
+        "url": "https://go.vansh.nyc/1TU",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Microsoft",
+        "title": "New Grad 2027: Software Engineering, CoreAI",
+        "source": "vanshb03",
+        "id": "6063debf-854b-4e69-a816-6366a33fcccc",
+        "date_posted": 1796638609,
+        "company_url": "",
+        "is_visible": true
     }
 ]
