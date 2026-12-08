@@ -668,7 +668,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **SingleStore** | Software Engineer | Remote | <a href="https://go.vansh.nyc/Ko?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **RELX** | Software Engineer | Alpharetta, GA | <a href="https://go.vansh.nyc/Km?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **RELX** | New Grad 2027: Software Engineer | Boca Raton, FL | <a href="https://go.vansh.nyc/Kn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
-| **PMG** | AI & Software Engineering 🛂 | Dallas, TX | <a href="https://go.vansh.nyc/Kj?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **NOV** | New Grad 2027: Associate Software Engineer, Pathway | Houston, TX | <a href="https://go.vansh.nyc/Ki?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **Meow** | Software Engineer 🛂 | New York, NY | <a href="https://go.vansh.nyc/Kh?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **Mechanize** | Junior Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/Kg?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
@@ -708,7 +707,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Scale AI** | Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/Ni?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
 | **Rovisys** | New Grad 2027: Engineer/Developer | Aurora, OH | <a href="https://go.vansh.nyc/Ii?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
 | **Rovisys** | New Grad 2027: Engineer/Developer | Carlsbad, CA | <a href="https://go.vansh.nyc/Ij?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
-| **Makai Labs** | Forward Deployed AI Analyst 🛂 | New York, NY | <a href="https://go.vansh.nyc/NR?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Systems & Software Engineer, Multi-Domain Mission Planning Development 🇺🇸 | Laurel, MD | <a href="https://go.vansh.nyc/NQ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
 | **DoorDash** | New Grad 2027: Software Engineer I | <details><summary>**5 locations**</summary>Los Angeles, CA</br>New York, NY</br>San Francisco, CA</br>Sunnyvale, CA</br>Seattle, WA</details> | <a href="https://go.vansh.nyc/Nh?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
 | **Applied Intuition** | New Grad 2027: Cybersecurity Software Engineer | Sunnyvale, CA | <a href="https://go.vansh.nyc/O8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 04 |
@@ -1281,6 +1279,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Renesas Electronics** | Electrical Engineer | Austin, TX | 🔒 | Sep 22 |
 | **Kearney and Co.** | Data Analyst 🇺🇸 | Alexandria, VA | 🔒 | Sep 22 |
 | **Capgemini** | Associate Application Consultant | <details><summary>**5 locations**</summary>Nashville, TN</br>Chicago, IL</br>Bridgewater, NJ</br>New York, NY</br>Atlanta, GA</details> | 🔒 | Sep 21 |
+| **PMG** | AI & Software Engineering 🛂 | Dallas, TX | 🔒 | Sep 20 |
 | **PMG** | Data Analytics 🛂 | Dallas, TX | 🔒 | Sep 20 |
 | **PMG** | New Grad 2027: Data Analytics 🛂 | Dallas, TX | 🔒 | Sep 20 |
 | **JPMorganChase** | New Grad 2027: Data & AI Program, Analyst | New York, NY | 🔒 | Sep 20 |
@@ -1311,6 +1310,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Emerson Electric** | Embedded Firmware Development Engineer | Eden Prairie, MN | 🔒 | Sep 10 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Software Engineer, Multiple Teams | Laurel, MD | 🔒 | Sep 09 |
 | **General Dynamics Mission Systems** | New Grad 2027: Engineering Leadership Program Engineer (EE, SW, Firmware, Sys) 🇺🇸 | Bloomington, MN | 🔒 | Sep 09 |
+| **Makai Labs** | Forward Deployed AI Analyst 🛂 | New York, NY | 🔒 | Sep 04 |
 | **Terra Norbital Corporation** | Associate Flight Software Test & Tools Engineer 🇺🇸 | Irvine, CA | 🔒 | Sep 03 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Graduate - Multiple Teams | Laurel, MD | 🔒 | Sep 03 |
 | **Demiurge Studios** | New Grad 2027: Associate Software Engineer | Remote | 🔒 | Sep 03 |
