@@ -27633,13 +27633,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793322559,
+        "date_updated": 1796764507,
         "url": "https://go.vansh.nyc/10j",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins APL",
         "title": "New Grad 2027: Software Systems Engineer",
         "source": "vanshb03",
