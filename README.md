@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Dell Technologies** | New Grad 2027: ISG Software Engineer 1 | Hopkinton, MA | <a href="https://go.vansh.nyc/1UM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **WSP** | Data Science | San Francisco, CA | <a href="https://go.vansh.nyc/1U2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **Vals AI** | Platform Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1TR?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **Simility, a Paypal Service** | Software Engineer - Android | San Jose, CA</br>New York, NY | <a href="https://go.vansh.nyc/1Ui?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
