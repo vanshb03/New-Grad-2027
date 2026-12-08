@@ -19040,13 +19040,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792698816,
+        "date_updated": 1796692432,
         "url": "https://go.vansh.nyc/AR",
         "locations": [
             "South San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Xaira Therapeutics",
         "title": "Robotics Systems & Simulation Engineer",
         "source": "vanshb03",
