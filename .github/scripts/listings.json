@@ -39674,5 +39674,21 @@
         "date_posted": 1796688000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796758989,
+        "url": "https://go.vansh.nyc/1V6",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pathward",
+        "title": "Software Engineer I",
+        "source": "vanshb03",
+        "id": "eee6960d-b6cc-4729-95bf-e3967560d725",
+        "date_posted": 1796758824,
+        "company_url": "",
+        "is_visible": true
     }
 ]
