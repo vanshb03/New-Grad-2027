@@ -48,6 +48,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Nebo** | Full Stack Engineering | Atlanta, GA | <a href="https://go.vansh.nyc/1Ud?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **Microsoft** | New Grad 2027: Software Engineering, CoreAI | Remote | <a href="https://go.vansh.nyc/1TU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **CCT** | Systems Consultant | Tulsa, OK | <a href="https://go.vansh.nyc/1Uc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| **Armstrong World Industries** | Junior Data Analyst | Lancaster, PA | <a href="https://go.vansh.nyc/1Us?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **NetApp** | Software Engineer, Systems | Research Triangle Park, NC | <a href="https://go.vansh.nyc/1Tz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | **NetApp** | Software Engineer, Cloud | Research Triangle Park, NC | <a href="https://go.vansh.nyc/1TA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | **Waste Isolation Pilot Plant** | Junior Application Developer | Carlsbad, NM | <a href="https://go.vansh.nyc/1Tq?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
@@ -394,7 +395,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **TikTok** | New Grad 2027: Software Engineer, Foundation Platform (Master's) | San Jose, CA | <a href="https://go.vansh.nyc/175?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Software Engineer (Video-on-Demand Algorithm) | San Jose, CA | <a href="https://go.vansh.nyc/176?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Software Engineer, Foundation Platform | San Jose, CA | <a href="https://go.vansh.nyc/177?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
-| **TikTok** | New Grad 2027: Software Development Engineer (TikTok - Testing - Growth) | San Jose, CA | <a href="https://go.vansh.nyc/178?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Backend Software Engineer, Privacy and Security - Product | San Jose, CA | <a href="https://go.vansh.nyc/17a?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Backend Software Engineer (Global E-commerce) | Seattle, WA | <a href="https://go.vansh.nyc/17b?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | **TikTok** | New Grad 2027: Software Engineer, Media Engine (Master's) | San Jose, CA | <a href="https://go.vansh.nyc/17c?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
@@ -1055,6 +1055,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Boeing** | ASIC / FPGA Digital Design Engineer (Master's) 🇺🇸 | El Segundo, CA | 🔒 | Nov 02 |
 | **Boeing** | ASIC / FPGA Design Verification Engineer (Master's) 🇺🇸 | El Segundo, CA | 🔒 | Nov 02 |
 | **Aprio** | AI & Automation Associate | Atlanta, GA | 🔒 | Nov 02 |
+| **TikTok** | New Grad 2027: Software Development Engineer (TikTok - Testing - Growth) | San Jose, CA | 🔒 | Nov 01 |
 | **TikTok** | New Grad 2027: Testing Engineer, Intelligent Creation | San Jose, CA | 🔒 | Nov 01 |
 | **TikTok** | New Grad 2027: AI Engineer (Client Arch) | San Jose, CA | 🔒 | Nov 01 |
 | **TikTok** | New Grad 2027: Machine Learning Engineer, E-Commerce Supply Chain & Logistics | Seattle, WA | 🔒 | Nov 01 |
