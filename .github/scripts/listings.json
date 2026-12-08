@@ -30568,13 +30568,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796169499,
+        "date_updated": 1796696051,
         "url": "https://go.vansh.nyc/173",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Testing Engineer, Social-User and Relation",
         "source": "vanshb03",
@@ -30680,13 +30680,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796696051,
         "url": "https://go.vansh.nyc/17a",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Backend Software Engineer, Privacy and Security - Product",
         "source": "vanshb03",
