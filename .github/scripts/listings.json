@@ -30648,13 +30648,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796688810,
         "url": "https://go.vansh.nyc/178",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: Software Development Engineer (TikTok - Testing - Growth)",
         "source": "vanshb03",
@@ -39576,6 +39576,22 @@
         "source": "vanshb03",
         "id": "6fc1c407-3ae9-43e8-adca-f76699ef0f32",
         "date_posted": 1796683374,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796688790,
+        "url": "https://go.vansh.nyc/1Us",
+        "locations": [
+            "Lancaster, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Armstrong World Industries",
+        "title": "Junior Data Analyst",
+        "source": "vanshb03",
+        "id": "87bf698b-6623-4b16-8058-71c795af951b",
+        "date_posted": 1796687463,
         "company_url": "",
         "is_visible": true
     }
