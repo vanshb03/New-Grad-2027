@@ -39658,5 +39658,21 @@
         "date_posted": 1796688000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796748172,
+        "url": "https://go.vansh.nyc/1V1",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "Design Verification Engineer",
+        "source": "vanshb03",
+        "id": "fa9f95ed-ac98-4b92-8580-33e51c647d1a",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
