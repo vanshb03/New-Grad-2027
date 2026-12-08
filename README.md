@@ -68,7 +68,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Applied Materials** | Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1Tv?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **Amazon** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | <a href="https://go.vansh.nyc/1SG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **10 NetScout** | Software Development Engineer (Master's) | – Westford, MA | <a href="https://go.vansh.nyc/1Ti?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
-| **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | <a href="https://go.vansh.nyc/1Sn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Relativity Space** | Software Engineer I | Long Beach, CA | <a href="https://go.vansh.nyc/1RN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Quora** | New Grad: Full Stack Software Engineer | Remote | <a href="https://go.vansh.nyc/1PV?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **PayPal** | New Grad 2027: Machine Learning Engineer | San Jose, CA | <a href="https://go.vansh.nyc/1RZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
@@ -872,6 +871,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
 | **Capgemini** | Junior Data & AI Engineer | New York, NY | 🔒 | Dec 02 |
 | **Capgemini** | Associate Application Consultant | New York, NY | 🔒 | Dec 02 |
