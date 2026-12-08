@@ -78,7 +78,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Amazon** | Data Engineer | Toronto, Canada | <a href="https://go.vansh.nyc/Bh?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 23 |
 | **Amazon** | New Grad 2027: Software Development Engineer | Vancouver, Canada | <a href="https://go.vansh.nyc/B2?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Wonderbrands** | New Grad: Fullstack Software Developer | Etobicoke, Canada | <a href="https://go.vansh.nyc/1ue?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
-| **Quora** | Machine Learning Engineer | Remote</br>Remote, Canada | <a href="https://go.vansh.nyc/Dx?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 15 |
 | **Fellow Insights** | New Grad 2027: Software Engineer | Ottawa, Canada | <a href="https://go.vansh.nyc/If?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 04 |
 | **Harbor** | Junior Developer, Finance Systems | Remote</br>Remote, Canada | <a href="https://go.vansh.nyc/I7?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | **AMD** | Silicon Design Engineer | Markham, Canada</br>Ottawa, Canada | <a href="https://go.vansh.nyc/1ud?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
@@ -129,6 +128,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Bell Canada** | New Grad 2027: Technology Services, Emerging AI and Data Solutions | Verdun, Canada | 🔒 | Oct 19 |
 | **Bell Canada** | New Grad 2027: Technology Services, Product and Initiative Management | Verdun, Canada | 🔒 | Oct 19 |
 | **AMD** | New Grad: Systems Design Engineer | Markham, Canada | 🔒 | Oct 19 |
+| **Quora** | Machine Learning Engineer | Remote</br>Remote, Canada | 🔒 | Oct 15 |
 | **BDO Canada** | New Grad 2027: DevOps Engineer | Toronto, Canada | 🔒 | Oct 09 |
 | **Motorola** | Junior Software Engineer, AI Agent Platform | Remote, Canada | 🔒 | Oct 05 |
 | **AMD** | RTL/Firmware Design Engineer | Markham, Canada | 🔒 | Sep 28 |
