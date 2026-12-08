@@ -37794,13 +37794,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795564379,
+        "date_updated": 1796706791,
         "url": "https://go.vansh.nyc/1IB",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Consolidated Edison",
         "title": "Associate, Research & Development",
         "source": "vanshb03",
