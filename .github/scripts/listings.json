@@ -39626,5 +39626,21 @@
         "date_posted": 1796702968,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796739118,
+        "url": "https://go.vansh.nyc/1US",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hpe Simplivity",
+        "title": "Cloud Engineer",
+        "source": "vanshb03",
+        "id": "b08fb8b7-e5da-4d76-ac52-9c635c303e2a",
+        "date_posted": 1796736795,
+        "company_url": "",
+        "is_visible": true
     }
 ]
