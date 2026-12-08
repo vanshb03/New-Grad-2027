@@ -39610,5 +39610,21 @@
         "date_posted": 1796679257,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796703116,
+        "url": "https://go.vansh.nyc/1UM",
+        "locations": [
+            "Hopkinton, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dell Technologies",
+        "title": "New Grad 2027: ISG Software Engineer 1",
+        "source": "vanshb03",
+        "id": "877fa3c9-93b1-4c4c-8474-3d4fa1157360",
+        "date_posted": 1796702968,
+        "company_url": "",
+        "is_visible": true
     }
 ]
