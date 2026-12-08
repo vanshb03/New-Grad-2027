@@ -34393,13 +34393,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796766182,
         "url": "https://go.vansh.nyc/1uf",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Didero",
         "title": "Forward Deployed Engineer",
         "source": "vanshb03",
