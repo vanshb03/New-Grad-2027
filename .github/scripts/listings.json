@@ -29992,13 +29992,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1796690732,
         "url": "https://go.vansh.nyc/16t",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: AI Systems Engineer (AI Code Infrastructure-Agentic Ops US)",
         "source": "vanshb03",
@@ -39592,6 +39592,22 @@
         "source": "vanshb03",
         "id": "87bf698b-6623-4b16-8058-71c795af951b",
         "date_posted": 1796687463,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796690712,
+        "url": "https://go.vansh.nyc/1UA",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pure Storage",
+        "title": "Software Engineer - Hyperscale CI and Testfleet Support",
+        "source": "vanshb03",
+        "id": "4271ce2b-e117-4fc0-a45a-b44ad5eb17b8",
+        "date_posted": 1796679257,
         "company_url": "",
         "is_visible": true
     }
