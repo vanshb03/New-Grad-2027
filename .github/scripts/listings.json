@@ -20160,14 +20160,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793014740,
+        "date_updated": 1796762563,
         "url": "https://go.vansh.nyc/Dx",
         "locations": [
             "Remote",
             "Remote, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Quora",
         "title": "Machine Learning Engineer",
         "source": "vanshb03",
