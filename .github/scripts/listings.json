@@ -35854,13 +35854,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794874931,
+        "date_updated": 1796737388,
         "url": "https://go.vansh.nyc/1AG",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Silna Health",
         "title": "AI Deployment Analyst",
         "source": "vanshb03",
