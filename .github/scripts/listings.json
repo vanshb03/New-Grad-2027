@@ -21633,13 +21633,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023323,
+        "date_updated": 1796751762,
         "url": "https://go.vansh.nyc/Kj",
         "locations": [
             "Dallas, TX"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "PMG",
         "title": "AI & Software Engineering",
         "source": "vanshb03",
@@ -23349,13 +23349,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793025545,
+        "date_updated": 1796751762,
         "url": "https://go.vansh.nyc/NR",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Makai Labs",
         "title": "Forward Deployed AI Analyst",
         "source": "vanshb03",
