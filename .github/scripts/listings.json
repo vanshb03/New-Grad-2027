@@ -39754,5 +39754,37 @@
         "date_posted": 1796779926,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796793262,
+        "url": "https://go.vansh.nyc/1VE",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+        "source": "vanshb03",
+        "id": "899f2d24-8832-4cd6-9005-dd9ba9a1f8ff",
+        "date_posted": 1796793102,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796793262,
+        "url": "https://go.vansh.nyc/1VF",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+        "source": "vanshb03",
+        "id": "c72aa0c5-0e52-4716-8013-c9498f289555",
+        "date_posted": 1796793102,
+        "company_url": "",
+        "is_visible": true
     }
 ]
