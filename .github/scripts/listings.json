@@ -39738,5 +39738,21 @@
         "date_posted": 1796781110,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796785949,
+        "url": "https://go.vansh.nyc/1VB",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NewsBreak",
+        "title": "New Grad: Data Infrastructure Engineer",
+        "source": "vanshb03",
+        "id": "c68cb181-f995-447e-839a-a356b1d2e537",
+        "date_posted": 1796779926,
+        "company_url": "",
+        "is_visible": true
     }
 ]
