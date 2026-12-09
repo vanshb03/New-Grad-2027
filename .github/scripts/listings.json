@@ -34100,13 +34100,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796831009,
         "url": "https://go.vansh.nyc/1tX",
         "locations": [
             "McLean, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Infinitive",
         "title": "Technology Consultant",
         "source": "vanshb03",
@@ -39866,6 +39866,22 @@
         "source": "vanshb03",
         "id": "86122dcb-3d9c-4bb1-a0e7-4f838d937770",
         "date_posted": 1796828404,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796830991,
+        "url": "https://go.vansh.nyc/1VS",
+        "locations": [
+            "Sterling, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "ManTech",
+        "title": "Junior Data Analyst",
+        "source": "vanshb03",
+        "id": "92cb7f3c-1ade-4f29-8024-2f2ee4ea54d2",
+        "date_posted": 1796829960,
         "company_url": "",
         "is_visible": true
     }
