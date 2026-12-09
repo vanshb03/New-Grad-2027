@@ -39916,5 +39916,21 @@
         "date_posted": 1796847056,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796859906,
+        "url": "https://go.vansh.nyc/1Wi",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Global Lending Services",
+        "title": "New Grad 2027: Software Developer",
+        "source": "vanshb03",
+        "id": "efd6046b-fbd7-4d20-bed1-6ece2eb38f40",
+        "date_posted": 1796858764,
+        "company_url": "",
+        "is_visible": true
     }
 ]
