@@ -60,6 +60,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Nebo** | Full Stack Engineering | Atlanta, GA | <a href="https://go.vansh.nyc/1Ud?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **Microsoft** | New Grad 2027: Software Engineering, CoreAI | Remote | <a href="https://go.vansh.nyc/1TU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **CCT** | Systems Consultant | Tulsa, OK | <a href="https://go.vansh.nyc/1Uc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| **Astera Labs** | New Grad 2027: Platform Software Diagnostics Engineer | San Jose, CA | <a href="https://go.vansh.nyc/1VI?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **Armstrong World Industries** | Junior Data Analyst | Lancaster, PA | <a href="https://go.vansh.nyc/1Us?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **NetApp** | Software Engineer, Systems | Research Triangle Park, NC | <a href="https://go.vansh.nyc/1Tz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | **NetApp** | Software Engineer, Cloud | Research Triangle Park, NC | <a href="https://go.vansh.nyc/1TA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
