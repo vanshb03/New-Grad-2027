@@ -39850,5 +39850,23 @@
         "date_posted": 1796774400,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796829310,
+        "url": "https://go.vansh.nyc/1VP",
+        "locations": [
+            "San Francisco, CA",
+            "Chicago, IL",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Salesforce",
+        "title": "New Grad 2027: AI Builder",
+        "source": "vanshb03",
+        "id": "86122dcb-3d9c-4bb1-a0e7-4f838d937770",
+        "date_posted": 1796828404,
+        "company_url": "",
+        "is_visible": true
     }
 ]
