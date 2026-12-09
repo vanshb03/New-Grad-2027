@@ -39706,5 +39706,21 @@
         "date_posted": 1796688000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796775237,
+        "url": "https://go.vansh.nyc/1Vy",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Renesas Electronics",
+        "title": "Digital Design Engineer",
+        "source": "vanshb03",
+        "id": "331f4fdb-d6fa-4193-a8ac-eafcb723a425",
+        "date_posted": 1796761000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
