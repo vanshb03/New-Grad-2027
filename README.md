@@ -46,10 +46,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Rivian** | New Grad 2027: AI Platform, Autonomy | Palo Alto, CA | <a href="https://go.vansh.nyc/1VO?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **NewsBreak** | New Grad: Data Infrastructure Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1VB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **NewsBreak** | New Grad: Data Infra Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1VA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
-| **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | <a href="https://go.vansh.nyc/1VS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **HireHawk** | Junior Backend Software Engineer | Remote | <a href="https://go.vansh.nyc/1VN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | <a href="https://go.vansh.nyc/1VE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | <a href="https://go.vansh.nyc/1VF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| **Amazon** | New Grad 2027: Forward Deployed Engineer, AWS SDE 🇺🇸 | Arlington, VA | <a href="https://go.vansh.nyc/1W8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| **Amazon** | New Grad 2027: Forward Deployed Engineer, AWS SDE | New York, NY | <a href="https://go.vansh.nyc/1W9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Silna Health** | AI Deployment Analyst | New York, NY | <a href="https://go.vansh.nyc/1UW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **Peraton** | New Grad 2027: Software Engineer Associate | Herndon, VA | <a href="https://go.vansh.nyc/1Vo?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **Pathward** | Software Engineer I | Remote | <a href="https://go.vansh.nyc/1V6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
@@ -881,6 +882,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
