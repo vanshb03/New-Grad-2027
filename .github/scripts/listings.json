@@ -39802,5 +39802,21 @@
         "date_posted": 1796667020,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796823745,
+        "url": "https://go.vansh.nyc/1VM",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SpaceX",
+        "title": "Software Engineer, Thermal & Fluid Analysis",
+        "source": "vanshb03",
+        "id": "73ff1d0d-5076-453b-81ab-f65c0681a2b2",
+        "date_posted": 1796821948,
+        "company_url": "",
+        "is_visible": true
     }
 ]
