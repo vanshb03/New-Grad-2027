@@ -39818,5 +39818,37 @@
         "date_posted": 1796821948,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796825644,
+        "url": "https://go.vansh.nyc/1VN",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HireHawk",
+        "title": "Junior Backend Software Engineer",
+        "source": "vanshb03",
+        "id": "eb1550e2-c9b8-4d81-84d2-7bc6c9738efb",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796825644,
+        "url": "https://go.vansh.nyc/1VO",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rivian",
+        "title": "New Grad 2027: AI Platform, Autonomy",
+        "source": "vanshb03",
+        "id": "b4e57fde-d274-4321-95b9-988dbb3643b8",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true
     }
 ]
