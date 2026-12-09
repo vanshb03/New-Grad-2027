@@ -39870,18 +39870,50 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796830991,
+        "date_updated": 1796847252,
         "url": "https://go.vansh.nyc/1VS",
         "locations": [
             "Sterling, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "ManTech",
         "title": "Junior Data Analyst",
         "source": "vanshb03",
         "id": "92cb7f3c-1ade-4f29-8024-2f2ee4ea54d2",
         "date_posted": 1796829960,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796847227,
+        "url": "https://go.vansh.nyc/1W8",
+        "locations": [
+            "Arlington, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+        "source": "vanshb03",
+        "id": "a148052c-f82b-4bd9-97d1-7a8ea4d751ca",
+        "date_posted": 1796847056,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796847227,
+        "url": "https://go.vansh.nyc/1W9",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+        "source": "vanshb03",
+        "id": "b208c245-7f9a-4326-a4c6-148cbc76b2f3",
+        "date_posted": 1796847056,
         "company_url": "",
         "is_visible": true
     }
