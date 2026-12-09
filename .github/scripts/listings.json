@@ -39786,5 +39786,21 @@
         "date_posted": 1796793102,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796814798,
+        "url": "https://go.vansh.nyc/1VI",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Astera Labs",
+        "title": "New Grad 2027: Platform Software Diagnostics Engineer",
+        "source": "vanshb03",
+        "id": "2280eb22-7dda-4bf0-8e67-81e58e60179f",
+        "date_posted": 1796667020,
+        "company_url": "",
+        "is_visible": true
     }
 ]
