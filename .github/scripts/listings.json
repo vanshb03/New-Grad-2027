@@ -39964,5 +39964,69 @@
         "date_posted": 1796860171,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796868900,
+        "url": "https://go.vansh.nyc/1WB",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pelico",
+        "title": "Fullstack Software Engineer, ADK",
+        "source": "vanshb03",
+        "id": "c7c7c932-835b-44a9-948f-a833ff23ce91",
+        "date_posted": 1796329397,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796868900,
+        "url": "https://go.vansh.nyc/1WC",
+        "locations": [
+            "Starbase, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SpaceX",
+        "title": "AI Software Engineer (Starship Launch Engineering)",
+        "source": "vanshb03",
+        "id": "4e5a7592-9be7-4603-83aa-23fd76a5e613",
+        "date_posted": 1796853516,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796868900,
+        "url": "https://go.vansh.nyc/1WD",
+        "locations": [
+            "Miamisburg, OH"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "United Wheels",
+        "title": "Junior Data Engineer",
+        "source": "vanshb03",
+        "id": "a1460e17-4172-4f2b-b146-ebbd25b9174e",
+        "date_posted": 1796752573,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796868900,
+        "url": "https://go.vansh.nyc/1WE",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Parasail",
+        "title": "New Grad 2027: Forward Deploy Engineer, Model Inference",
+        "source": "vanshb03",
+        "id": "95d0a10b-909c-4c75-9f77-ee8b540af796",
+        "date_posted": 1796868708,
+        "company_url": "",
+        "is_visible": true
     }
 ]
