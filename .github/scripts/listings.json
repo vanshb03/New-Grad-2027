@@ -38889,13 +38889,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796184734,
+        "date_updated": 1796883242,
         "url": "https://go.vansh.nyc/1OO",
         "locations": [
             "Palm Bay, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Associate, Software Engineer",
         "source": "vanshb03",
@@ -40042,6 +40042,22 @@
         "source": "vanshb03",
         "id": "12dc1c6b-f8a9-4943-8ff9-a48b2fd5c2c4",
         "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796883222,
+        "url": "https://go.vansh.nyc/1WO",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Infinitive",
+        "title": "New Grad 2027: Consultant, Technology",
+        "source": "vanshb03",
+        "id": "2382f44f-ac0c-4521-9979-3d0c84fcefad",
+        "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true
     }
