@@ -40076,5 +40076,21 @@
         "date_posted": 1796915406,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796928255,
+        "url": "https://go.vansh.nyc/1X2",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation",
+        "source": "vanshb03",
+        "id": "5eeab467-3f85-419b-aadd-86f3b5eae017",
+        "date_posted": 1796922643,
+        "company_url": "",
+        "is_visible": true
     }
 ]
