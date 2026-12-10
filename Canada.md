@@ -44,6 +44,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **neurohire.ai** | AI Application Developer (Master's) | Toronto, Canada | <a href="https://go.vansh.nyc/1X7?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Deloitte** | New Grad 2027: Tech & Transformation, Engineering | M5H, Canada | <a href="https://go.vansh.nyc/1WT?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Jabil** | Junior Firmware Development Engineer | Ottawa, Canada | <a href="https://go.vansh.nyc/1MM?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | **neurohire.ai** | Data Engineer (Master's) | Remote, Canada | <a href="https://go.vansh.nyc/1Lz?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
