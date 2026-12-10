@@ -82,7 +82,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **NVIDIA** | New Grad 2027: Applied AI Engineer, Hardware Infrastructure | Santa Clara, CA | <a href="https://go.vansh.nyc/1S6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **NVIDIA** | New Grad 2027: C++ Software Engineer, Chip Design Tools | Santa Clara, CA | <a href="https://go.vansh.nyc/1S7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **NVIDIA** | New Grad 2027: AI and Quant DevTech Engineer (Master's) | Santa Clara, CA</br>New York, NY | <a href="https://go.vansh.nyc/1S8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
-| **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | <a href="https://go.vansh.nyc/1SS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **Global Lending Services** | Data Developer | Greenville, SC | <a href="https://go.vansh.nyc/1SF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **Churchill Downs** | Junior Data Analyst | Louisville, KY | <a href="https://go.vansh.nyc/1Th?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **Applied Materials** | Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1Tv?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
@@ -891,6 +890,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
+| **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
 | **L3Harris Technologies** | Associate, Software Engineer | Palm Bay, FL | 🔒 | Dec 02 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
