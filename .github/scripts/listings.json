@@ -40108,5 +40108,37 @@
         "date_posted": 1796934829,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796940823,
+        "url": "https://go.vansh.nyc/1Xc",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Susquehanna International Group",
+        "title": "New Grad: Associate Linux/Windows Engineer",
+        "source": "vanshb03",
+        "id": "472a36df-90e8-4aaa-9e0a-4319cf280e4f",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796940823,
+        "url": "https://go.vansh.nyc/1Xd",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "ManTech",
+        "title": "Junior Data Analyst",
+        "source": "vanshb03",
+        "id": "9dd127f9-acc8-4ed0-abdf-8d933b746e87",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true
     }
 ]
