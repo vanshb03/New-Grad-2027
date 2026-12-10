@@ -39339,13 +39339,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796429641,
+        "date_updated": 1796913815,
         "url": "https://go.vansh.nyc/1SS",
         "locations": [
             "Milwaukee, WI"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Mead & Hunt",
         "title": "Junior Automation & AI Solutions Developer",
         "source": "vanshb03",
