@@ -40028,5 +40028,21 @@
         "date_posted": 1796868708,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796872471,
+        "url": "https://go.vansh.nyc/1WH",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Tandem Diabetes Care",
+        "title": "Analytics Engineer 1",
+        "source": "vanshb03",
+        "id": "12dc1c6b-f8a9-4943-8ff9-a48b2fd5c2c4",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true
     }
 ]
