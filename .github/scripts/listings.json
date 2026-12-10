@@ -39932,5 +39932,37 @@
         "date_posted": 1796858764,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796861616,
+        "url": "https://go.vansh.nyc/1Wm",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "Software Application Development Engineer",
+        "source": "vanshb03",
+        "id": "d0595d92-d4f8-4064-b965-374db50079e1",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796861616,
+        "url": "https://go.vansh.nyc/1Wn",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sinclair",
+        "title": "Associate Engineer - Software Development",
+        "source": "vanshb03",
+        "id": "8e723467-097e-447a-993f-a203c4d0566c",
+        "date_posted": 1796860171,
+        "company_url": "",
+        "is_visible": true
     }
 ]
