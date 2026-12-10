@@ -42,6 +42,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Parasail** | New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | <a href="https://go.vansh.nyc/1WE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
+| **Tandem Diabetes Care** | Analytics Engineer 1 🛂 | Remote | <a href="https://go.vansh.nyc/1WH?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **SpaceX** | AI Software Engineer (Starship Launch Engineering) | Starbase, TX | <a href="https://go.vansh.nyc/1WC?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **SpaceX** | Software Engineer, Thermal & Fluid Analysis | Remote | <a href="https://go.vansh.nyc/1VM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Sinclair** | Associate Engineer - Software Development | Seattle, WA | <a href="https://go.vansh.nyc/1Wn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
