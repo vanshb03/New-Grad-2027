@@ -40060,5 +40060,21 @@
         "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796915586,
+        "url": "https://go.vansh.nyc/1WT",
+        "locations": [
+            "M5H, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "New Grad 2027: Tech & Transformation, Engineering",
+        "source": "vanshb03",
+        "id": "39c2c411-51da-440a-bedf-1d7200c316b9",
+        "date_posted": 1796915406,
+        "company_url": "",
+        "is_visible": true
     }
 ]
