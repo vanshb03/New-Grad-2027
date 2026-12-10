@@ -40092,5 +40092,21 @@
         "date_posted": 1796922643,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796937211,
+        "url": "https://go.vansh.nyc/1X7",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "neurohire.ai",
+        "title": "AI Application Developer (Master's)",
+        "source": "vanshb03",
+        "id": "eb39f501-36ce-479c-8b28-8edd0a7e8c9a",
+        "date_posted": 1796934829,
+        "company_url": "",
+        "is_visible": true
     }
 ]
