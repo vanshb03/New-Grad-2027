@@ -42,10 +42,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **SpaceX** | Software Engineer, Thermal & Fluid Analysis | Remote | <a href="https://go.vansh.nyc/1VM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| **Sinclair** | Associate Engineer - Software Development | Seattle, WA | <a href="https://go.vansh.nyc/1Wn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Salesforce** | New Grad 2027: AI Builder | San Francisco, CA</br>Chicago, IL</br>New York, NY | <a href="https://go.vansh.nyc/1VP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Rivian** | New Grad 2027: AI Platform, Autonomy | Palo Alto, CA | <a href="https://go.vansh.nyc/1VO?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **NewsBreak** | New Grad: Data Infrastructure Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1VB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **NewsBreak** | New Grad: Data Infra Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1VA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| **Intel** | Software Application Development Engineer | Hillsboro, OR | <a href="https://go.vansh.nyc/1Wm?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **HireHawk** | Junior Backend Software Engineer | Remote | <a href="https://go.vansh.nyc/1VN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Global Lending Services** | New Grad 2027: Software Developer | Greenville, SC | <a href="https://go.vansh.nyc/1Wi?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | <a href="https://go.vansh.nyc/1VE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
