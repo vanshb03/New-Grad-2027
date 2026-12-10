@@ -34377,13 +34377,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1796922841,
         "url": "https://go.vansh.nyc/1ue",
         "locations": [
             "Etobicoke, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wonderbrands",
         "title": "New Grad: Fullstack Software Developer",
         "source": "vanshb03",
