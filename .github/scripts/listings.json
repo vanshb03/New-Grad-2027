@@ -40268,5 +40268,21 @@
         "date_posted": 1796985796,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797027191,
+        "url": "https://go.vansh.nyc/1Ys",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad 2027: Systems Development Engineer",
+        "source": "vanshb03",
+        "id": "d0f210cb-8df9-446c-ab19-1339314cda64",
+        "date_posted": 1797027023,
+        "company_url": "",
+        "is_visible": true
     }
 ]
