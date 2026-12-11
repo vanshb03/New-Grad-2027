@@ -42,6 +42,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Susquehanna International Group (SIG)** | New Grad: Associate Linux/Windows Engineer | Bala Cynwyd, PA | <a href="https://go.vansh.nyc/1Xz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **Cybernetic Labs** | New Grad 2027: Forward Deployed Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1XF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **Cybernetic Labs** | New Grad: Software Engineer, Product | San Francisco, CA | <a href="https://go.vansh.nyc/1XG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Susquehanna International Group** | New Grad: Associate Linux/Windows Engineer | Remote | <a href="https://go.vansh.nyc/1Xc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Parasail** | New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | <a href="https://go.vansh.nyc/1WE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Remote | <a href="https://go.vansh.nyc/1Xd?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
