@@ -19136,13 +19136,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792698816,
+        "date_updated": 1797032677,
         "url": "https://go.vansh.nyc/AX",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Scopely",
         "title": "Software Engineer, Machine Learning (Master's)",
         "source": "vanshb03",
@@ -40298,6 +40298,39 @@
         "source": "vanshb03",
         "id": "1a307590-031f-4870-87a9-9fd13aa8b1be",
         "date_posted": 1797027602,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797032656,
+        "url": "https://go.vansh.nyc/1Yv",
+        "locations": [
+            "San Francisco, CA",
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atoms",
+        "title": "New Grad: AI Researcher",
+        "source": "vanshb03",
+        "id": "18aea5c4-ae90-4187-88ed-3b8c2f34b0ca",
+        "date_posted": 1797026958,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797032656,
+        "url": "https://go.vansh.nyc/1Yw",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "Physical Design Engineer (Master's)",
+        "source": "vanshb03",
+        "id": "88fa5813-d921-405b-afc3-b00dec060de4",
+        "date_posted": 1796947200,
         "company_url": "",
         "is_visible": true
     }
