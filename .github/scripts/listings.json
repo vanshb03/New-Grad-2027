@@ -40188,5 +40188,37 @@
         "date_posted": 1796947200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796966158,
+        "url": "https://go.vansh.nyc/1XK",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Aurex",
+        "title": "Software Engineer I, Game UI and Backend Development",
+        "source": "vanshb03",
+        "id": "0334a29f-70e8-462f-ba9e-bb02d285e788",
+        "date_posted": 1796782195,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796966158,
+        "url": "https://go.vansh.nyc/1XL",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Spatial Front",
+        "title": "Associate Software Developer",
+        "source": "vanshb03",
+        "id": "2d8f841a-62ca-4df9-8323-8c581bd26c7d",
+        "date_posted": 1796833036,
+        "company_url": "",
+        "is_visible": true
     }
 ]
