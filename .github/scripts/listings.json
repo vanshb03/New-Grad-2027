@@ -40252,5 +40252,21 @@
         "date_posted": 1796976153,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796987769,
+        "url": "https://go.vansh.nyc/1Y1",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Allianz",
+        "title": "New Grad 2027: TechSTART Associate",
+        "source": "vanshb03",
+        "id": "67365e03-3b25-4061-b0a9-ac11b62f6ac1",
+        "date_posted": 1796985796,
+        "company_url": "",
+        "is_visible": true
     }
 ]
