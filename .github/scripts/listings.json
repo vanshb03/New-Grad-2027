@@ -40156,5 +40156,37 @@
         "date_posted": 1796951480,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796958946,
+        "url": "https://go.vansh.nyc/1XF",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cybernetic Labs",
+        "title": "New Grad 2027: Forward Deployed Engineer",
+        "source": "vanshb03",
+        "id": "5dd531bd-65b1-45b3-8b4b-89f072f87d7f",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1796958946,
+        "url": "https://go.vansh.nyc/1XG",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cybernetic Labs",
+        "title": "New Grad: Software Engineer, Product",
+        "source": "vanshb03",
+        "id": "ec26fa80-3419-4e45-9ea2-d0aad3a51b7d",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true
     }
 ]
