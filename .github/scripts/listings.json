@@ -40140,5 +40140,21 @@
         "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796951663,
+        "url": "https://go.vansh.nyc/1Xz",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Susquehanna International Group (SIG)",
+        "title": "New Grad: Associate Linux/Windows Engineer",
+        "source": "vanshb03",
+        "id": "62059753-f62f-4d36-a4cd-c119133a2ffd",
+        "date_posted": 1796951480,
+        "company_url": "",
+        "is_visible": true
     }
 ]
