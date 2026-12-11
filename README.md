@@ -50,6 +50,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Infinitive** | New Grad 2027: Consultant, Technology | Remote | <a href="https://go.vansh.nyc/1WO?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Amazon** | New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation | North Reading, MA | <a href="https://go.vansh.nyc/1X2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Tandem Diabetes Care** | Analytics Engineer 1 🛂 | Remote | <a href="https://go.vansh.nyc/1WH?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| **Spatial Front** | Associate Software Developer 🇺🇸 | Washington, DC | <a href="https://go.vansh.nyc/1XL?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **SpaceX** | AI Software Engineer (Starship Launch Engineering) | Starbase, TX | <a href="https://go.vansh.nyc/1WC?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **SpaceX** | Software Engineer, Thermal & Fluid Analysis | Remote | <a href="https://go.vansh.nyc/1VM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Sinclair** | Associate Engineer - Software Development | Seattle, WA | <a href="https://go.vansh.nyc/1Wn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -62,6 +63,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Global Lending Services** | New Grad 2027: Software Developer | Greenville, SC | <a href="https://go.vansh.nyc/1Wi?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | <a href="https://go.vansh.nyc/1VE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **ByteDance** | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | <a href="https://go.vansh.nyc/1VF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| **Aurex** | Software Engineer I, Game UI and Backend Development | Huntsville, AL | <a href="https://go.vansh.nyc/1XK?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Amazon** | New Grad 2027: Forward Deployed Engineer, AWS SDE 🇺🇸 | Arlington, VA | <a href="https://go.vansh.nyc/1W8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Amazon** | New Grad 2027: Forward Deployed Engineer, AWS SDE | New York, NY | <a href="https://go.vansh.nyc/1W9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **United Wheels** | Junior Data Engineer 🛂 | Miamisburg, OH | <a href="https://go.vansh.nyc/1WD?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
