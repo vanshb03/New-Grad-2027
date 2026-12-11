@@ -40236,5 +40236,21 @@
         "date_posted": 1796886741,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796980506,
+        "url": "https://go.vansh.nyc/1XV",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BNSF Railway",
+        "title": "New Grad 2027: Technology Trainee",
+        "source": "vanshb03",
+        "id": "686e6bcb-2a28-4e52-802e-414b37e0696b",
+        "date_posted": 1796976153,
+        "company_url": "",
+        "is_visible": true
     }
 ]
