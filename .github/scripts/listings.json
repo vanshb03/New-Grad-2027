@@ -40220,5 +40220,21 @@
         "date_posted": 1796833036,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796973486,
+        "url": "https://go.vansh.nyc/1XN",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NXP Semiconductors",
+        "title": "HPC/Linux DevOps Engineer",
+        "source": "vanshb03",
+        "id": "997f0c35-30b8-48fe-90b2-891a0a50dcff",
+        "date_posted": 1796886741,
+        "company_url": "",
+        "is_visible": true
     }
 ]
