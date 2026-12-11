@@ -35323,13 +35323,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794528724,
+        "date_updated": 1796969755,
         "url": "https://go.vansh.nyc/1yb",
         "locations": [
             "Melbourne, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Associate, Application Development",
         "source": "vanshb03",
