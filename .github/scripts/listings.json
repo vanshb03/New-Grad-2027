@@ -36142,14 +36142,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794961651,
+        "date_updated": 1797029017,
         "url": "https://go.vansh.nyc/1BU",
         "locations": [
             "San Francisco, CA",
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Atoms",
         "title": "New Grad: AI Researcher",
         "source": "vanshb03",
@@ -36175,14 +36175,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794961651,
+        "date_updated": 1797029017,
         "url": "https://go.vansh.nyc/1BW",
         "locations": [
             "San Francisco, CA",
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Atoms",
         "title": "New Grad: AI Researcher",
         "source": "vanshb03",
@@ -40282,6 +40282,22 @@
         "source": "vanshb03",
         "id": "d0f210cb-8df9-446c-ab19-1339314cda64",
         "date_posted": 1797027023,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797028995,
+        "url": "https://go.vansh.nyc/1Yu",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atoms",
+        "title": "New Grad: AI Researcher",
+        "source": "vanshb03",
+        "id": "1a307590-031f-4870-87a9-9fd13aa8b1be",
+        "date_posted": 1797027602,
         "company_url": "",
         "is_visible": true
     }
