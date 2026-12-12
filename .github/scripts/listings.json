@@ -40302,14 +40302,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797032656,
+        "date_updated": 1797034304,
         "url": "https://go.vansh.nyc/1Yv",
         "locations": [
             "San Francisco, CA",
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Atoms",
         "title": "New Grad: AI Researcher",
         "source": "vanshb03",
