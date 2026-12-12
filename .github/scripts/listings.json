@@ -40333,5 +40333,21 @@
         "date_posted": 1796947200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797034593,
+        "url": "https://go.vansh.nyc/1YB",
+        "locations": [
+            "Hawthorne, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SpaceX",
+        "title": "New Grad 2027: Software Engineer New Grad - Software",
+        "source": "vanshb03",
+        "id": "7afc768c-5f3b-4b02-aa76-c73b7589aa5c",
+        "date_posted": 1797031697,
+        "company_url": "",
+        "is_visible": true
     }
 ]
