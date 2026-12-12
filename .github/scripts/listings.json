@@ -40365,5 +40365,21 @@
         "date_posted": 1796991760,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797081354,
+        "url": "https://go.vansh.nyc/1YN",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "World View Enterprises",
+        "title": "Software Engineer I",
+        "source": "vanshb03",
+        "id": "1deffe29-7d19-4433-aeef-656dec26949b",
+        "date_posted": 1797078361,
+        "company_url": "",
+        "is_visible": true
     }
 ]
