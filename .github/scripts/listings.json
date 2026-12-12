@@ -40349,5 +40349,21 @@
         "date_posted": 1797031697,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797048889,
+        "url": "https://go.vansh.nyc/1YH",
+        "locations": [
+            "Denver, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Data Theorem",
+        "title": "Application Security Analyst, ISO",
+        "source": "vanshb03",
+        "id": "3d498178-156c-44b7-8f93-20c5211879d8",
+        "date_posted": 1796991760,
+        "company_url": "",
+        "is_visible": true
     }
 ]
