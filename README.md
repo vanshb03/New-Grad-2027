@@ -46,7 +46,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Cybernetic Labs** | New Grad 2027: Forward Deployed Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1XF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Cybernetic Labs** | New Grad: Software Engineer, Product | San Francisco, CA | <a href="https://go.vansh.nyc/1XG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **BNSF Railway** | New Grad 2027: Technology Trainee | Remote | <a href="https://go.vansh.nyc/1XV?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
-| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | <a href="https://go.vansh.nyc/1Yv?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Atoms** | New Grad: AI Researcher | San Francisco, CA | <a href="https://go.vansh.nyc/1Yu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Amazon** | New Grad 2027: Systems Development Engineer | Seattle, WA | <a href="https://go.vansh.nyc/1Ys?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Allianz** | New Grad 2027: TechSTART Associate | Minneapolis, MN | <a href="https://go.vansh.nyc/1Y1?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -899,6 +898,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Dec 11 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
 | **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
