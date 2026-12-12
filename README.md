@@ -111,7 +111,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Honeywell Aerospace** | New Grad 2027: Cyber Security Full Time Employee 🛂 | Remote | <a href="https://go.vansh.nyc/1PW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Honeywell Aerospace** | New Grad 2027: Cyber Security Full Time Employee 🇺🇸 | Remote | <a href="https://go.vansh.nyc/1PX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Composio** | New Grad: Forward Deployed Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1PU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
-| **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | <a href="https://go.vansh.nyc/1PT?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Udig** | Associate Consultant, Software Engineering | Nashville, TN</br>Richmond, VA | <a href="https://go.vansh.nyc/1P7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Qualcomm** | Machine Learning Engineer | San Diego, CA | <a href="https://go.vansh.nyc/1P8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Qualcomm** | Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1OP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
@@ -904,6 +903,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
 | **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
+| **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | 🔒 | Dec 03 |
 | **L3Harris Technologies** | Associate, Software Engineer | Palm Bay, FL | 🔒 | Dec 02 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
 | **Capgemini** | Junior Data & AI Engineer | New York, NY | 🔒 | Dec 02 |
