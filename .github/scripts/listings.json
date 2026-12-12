@@ -39034,13 +39034,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796282003,
+        "date_updated": 1797038088,
         "url": "https://go.vansh.nyc/1PT",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Applied Intuition",
         "title": "New Grad 2027: Software Integration Engineer",
         "source": "vanshb03",
