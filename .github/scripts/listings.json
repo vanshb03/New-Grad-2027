@@ -40381,5 +40381,21 @@
         "date_posted": 1797078361,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797182084,
+        "url": "https://go.vansh.nyc/1Zm",
+        "locations": [
+            "H3B, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
+        "source": "vanshb03",
+        "id": "e2fcdcc5-6852-4ce1-94d7-e4e7049156ee",
+        "date_posted": 1797181934,
+        "company_url": "",
+        "is_visible": true
     }
 ]
