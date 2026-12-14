@@ -39515,13 +39515,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796661834,
+        "date_updated": 1797275568,
         "url": "https://go.vansh.nyc/1U2",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "WSP",
         "title": "Data Science",
         "source": "vanshb03",
