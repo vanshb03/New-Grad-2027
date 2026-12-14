@@ -40445,5 +40445,53 @@
         "date_posted": 1797282730,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797291448,
+        "url": "https://go.vansh.nyc/20i",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Procore Technologies",
+        "title": "Software Engineer - UIAM Permissions",
+        "source": "vanshb03",
+        "id": "ffd4fb05-a316-49d1-8537-75478567fea8",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797291448,
+        "url": "https://go.vansh.nyc/20j",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amplitude",
+        "title": "Software Engineer 1, Session Replay Infrastructure",
+        "source": "vanshb03",
+        "id": "7dec2dab-9fae-4d68-8bda-764f8d372ba7",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797291448,
+        "url": "https://go.vansh.nyc/20k",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amplitude",
+        "title": "Software Engineer 1, Session Replay",
+        "source": "vanshb03",
+        "id": "992b4e0b-c6ca-4f4f-bb92-eeb35a9e889d",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true
     }
 ]
