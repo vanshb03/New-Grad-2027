@@ -40429,5 +40429,21 @@
         "date_posted": 1797256800,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797282856,
+        "url": "https://go.vansh.nyc/206",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Wolverine Trading",
+        "title": "C++ Software Engineer",
+        "source": "vanshb03",
+        "id": "0d1d4d4d-3e83-4b0d-8e62-6e88c7aa8a41",
+        "date_posted": 1797282730,
+        "company_url": "",
+        "is_visible": true
     }
 ]
