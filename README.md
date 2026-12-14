@@ -691,7 +691,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Authentic** | New Grad 2027: Software Engineer | New York, NY | <a href="https://go.vansh.nyc/KX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 22 |
 | **Anduril** | Firmware Engineer | Costa Mesa, CA | <a href="https://go.vansh.nyc/L0?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 22 |
 | **Qualcomm** | Backend Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/KW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
-| **Howmet Aerospace** | New Grad 2027: Manufacturing Data Analyst, Training Program | <details><summary>**6 locations**</summary>Dover, NJ</br>Whitehall, MI</br>Hampton, VA</br>Morristown, TN</br>La Porte, IN</br>Wichita Falls, TX</details> | <a href="https://go.vansh.nyc/KV?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
 | **SingleStore** | Software Engineer | Remote | <a href="https://go.vansh.nyc/Ko?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **RELX** | Software Engineer | Alpharetta, GA | <a href="https://go.vansh.nyc/Km?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **RELX** | New Grad 2027: Software Engineer | Boca Raton, FL | <a href="https://go.vansh.nyc/Kn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
@@ -1320,6 +1319,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **American Express** | New Grad 2027: Analyst, Data & Analytics, Enterprise Technology Services | Charlotte, NC | 🔒 | Sep 23 |
 | **Renesas Electronics** | Electrical Engineer | Austin, TX | 🔒 | Sep 22 |
 | **Kearney and Co.** | Data Analyst 🇺🇸 | Alexandria, VA | 🔒 | Sep 22 |
+| **Howmet Aerospace** | New Grad 2027: Manufacturing Data Analyst, Training Program | <details><summary>**6 locations**</summary>Dover, NJ</br>Whitehall, MI</br>Hampton, VA</br>Morristown, TN</br>La Porte, IN</br>Wichita Falls, TX</details> | 🔒 | Sep 21 |
 | **Capgemini** | Associate Application Consultant | <details><summary>**5 locations**</summary>Nashville, TN</br>Chicago, IL</br>Bridgewater, NJ</br>New York, NY</br>Atlanta, GA</details> | 🔒 | Sep 21 |
 | **PMG** | AI & Software Engineering 🛂 | Dallas, TX | 🔒 | Sep 20 |
 | **PMG** | Data Analytics 🛂 | Dallas, TX | 🔒 | Sep 20 |
