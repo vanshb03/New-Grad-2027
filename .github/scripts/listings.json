@@ -31532,13 +31532,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793744248,
+        "date_updated": 1797281016,
         "url": "https://go.vansh.nyc/1f8",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Realm",
         "title": "New Grad: Software Engineer",
         "source": "vanshb03",
