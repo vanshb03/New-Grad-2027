@@ -40413,5 +40413,21 @@
         "date_posted": 1797258271,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797264802,
+        "url": "https://go.vansh.nyc/1ZM",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "New Grad: Quantum Software Engineer",
+        "source": "vanshb03",
+        "id": "d55c2ab3-1b89-428f-b96e-89ea62d346bc",
+        "date_posted": 1797256800,
+        "company_url": "",
+        "is_visible": true
     }
 ]
