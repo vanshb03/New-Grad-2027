@@ -44,6 +44,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Amplitude** | Software Engineer 1, Session Replay Infrastructure | Vancouver, Canada | <a href="https://go.vansh.nyc/20j?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| **Amplitude** | Software Engineer 1, Session Replay | Vancouver, Canada | <a href="https://go.vansh.nyc/20k?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Deloitte** | New Grad 2027: AI & Data, Data Modernization & Migration (DMM) | H3B, Canada | <a href="https://go.vansh.nyc/1Zm?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | **neurohire.ai** | AI Application Developer (Master's) | Toronto, Canada | <a href="https://go.vansh.nyc/1X7?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Deloitte** | New Grad 2027: Tech & Transformation, Engineering | M5H, Canada | <a href="https://go.vansh.nyc/1WT?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
