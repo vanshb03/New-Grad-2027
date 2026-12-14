@@ -22247,7 +22247,7 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023324,
+        "date_updated": 1797257518,
         "url": "https://go.vansh.nyc/KV",
         "locations": [
             "Dover, NJ",
@@ -22258,7 +22258,7 @@
             "Wichita Falls, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Howmet Aerospace",
         "title": "New Grad 2027: Manufacturing Data Analyst, Training Program",
         "source": "vanshb03",
