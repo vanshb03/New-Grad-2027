@@ -34729,13 +34729,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794426199,
+        "date_updated": 1797263047,
         "url": "https://go.vansh.nyc/1v7",
         "locations": [
             "Kansas City, MO"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Spring Venture Group",
         "title": "DevOps Engineer I",
         "source": "vanshb03",
