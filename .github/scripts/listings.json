@@ -20337,13 +20337,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793014740,
+        "date_updated": 1797277394,
         "url": "https://go.vansh.nyc/DI",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wolverine Trading",
         "title": "Entry Level C++ Software Engineer",
         "source": "vanshb03",
