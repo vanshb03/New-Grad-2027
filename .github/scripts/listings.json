@@ -40527,13 +40527,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797293556,
+        "date_updated": 1797360233,
         "url": "https://go.vansh.nyc/20C",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kafene",
         "title": "Revenue Operations Automation Engineer",
         "source": "vanshb03",
