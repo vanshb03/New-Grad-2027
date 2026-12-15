@@ -22167,13 +22167,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023324,
+        "date_updated": 1797356277,
         "url": "https://go.vansh.nyc/KQ",
         "locations": [
             "Richardson, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Texas Instruments",
         "title": "Data Engineer, Career Accelerator Program",
         "source": "vanshb03",
@@ -40592,13 +40592,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797304383,
+        "date_updated": 1797356277,
         "url": "https://go.vansh.nyc/20Z",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Super Micro Computer",
         "title": "Software Engineer - Switch Design",
         "source": "vanshb03",
