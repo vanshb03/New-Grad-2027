@@ -40493,5 +40493,53 @@
         "date_posted": 1797206400,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797293556,
+        "url": "https://go.vansh.nyc/20A",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TXSE",
+        "title": "Core Exchange Developer",
+        "source": "vanshb03",
+        "id": "390f1f5e-dd9c-4835-a52b-7682bc4ff430",
+        "date_posted": 1797291882,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797293556,
+        "url": "https://go.vansh.nyc/20B",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Google",
+        "title": "Research Engineer, Polaris",
+        "source": "vanshb03",
+        "id": "12705155-87ca-432c-9fe4-0b638ab57b73",
+        "date_posted": 1797291723,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797293556,
+        "url": "https://go.vansh.nyc/20C",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kafene",
+        "title": "Revenue Operations Automation Engineer",
+        "source": "vanshb03",
+        "id": "9d2d5155-adb5-45e8-aeb6-fc932ba2a71d",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true
     }
 ]
