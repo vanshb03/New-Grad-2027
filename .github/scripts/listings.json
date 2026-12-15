@@ -40541,5 +40541,22 @@
         "date_posted": 1797206400,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797295344,
+        "url": "https://go.vansh.nyc/20H",
+        "locations": [
+            "New York, NY",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capgemini",
+        "title": "Junior AI-Native Software Engineer",
+        "source": "vanshb03",
+        "id": "3a12f563-b58f-47da-b775-48c85251e39a",
+        "date_posted": 1797293227,
+        "company_url": "",
+        "is_visible": true
     }
 ]
