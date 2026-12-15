@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Capgemini** | Junior AI-Native Software Engineer | New York, NY</br>Atlanta, GA | <a href="https://go.vansh.nyc/20H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Wolverine Trading** | C++ Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/206?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **TXSE** | Core Exchange Developer | Dallas, TX | <a href="https://go.vansh.nyc/20A?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Procore Technologies** | Software Engineer - UIAM Permissions | Austin, TX | <a href="https://go.vansh.nyc/20i?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
