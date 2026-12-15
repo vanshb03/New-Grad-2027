@@ -40606,5 +40606,53 @@
         "date_posted": 1797303156,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797343900,
+        "url": "https://go.vansh.nyc/21f",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zaimler",
+        "title": "Software Engineer, Query Engine",
+        "source": "vanshb03",
+        "id": "df5fb8fa-02c5-41e5-9156-b8b501d729e8",
+        "date_posted": 1797238369,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797343900,
+        "url": "https://go.vansh.nyc/21g",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zaimler",
+        "title": "Infrastructure Software Engineer, Cloud Deployments",
+        "source": "vanshb03",
+        "id": "55e0c5a9-e8e0-4bf6-b2ef-acbc08ddbfbb",
+        "date_posted": 1797238006,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797343900,
+        "url": "https://go.vansh.nyc/21h",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Clera",
+        "title": "Automation Engineer, Dealership Integrations",
+        "source": "vanshb03",
+        "id": "a263e62f-9371-44c6-ab92-19d2ce7c991a",
+        "date_posted": 1797181611,
+        "company_url": "",
+        "is_visible": true
     }
 ]
