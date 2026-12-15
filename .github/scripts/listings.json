@@ -21989,13 +21989,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023323,
+        "date_updated": 1797369236,
         "url": "https://go.vansh.nyc/KF",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "OpenAI",
         "title": "New Grad 2027: Software Engineer, Applied Emerging Talent",
         "source": "vanshb03",
@@ -40700,6 +40700,22 @@
         "source": "vanshb03",
         "id": "1352af9b-c163-4ea6-b0df-bf563e086662",
         "date_posted": 1797361789,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797369209,
+        "url": "https://go.vansh.nyc/21F",
+        "locations": [
+            "High Bluff, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Tandem Diabetes Care",
+        "title": "Embedded Software Engineer I",
+        "source": "vanshb03",
+        "id": "23003d87-ae58-4b2b-88f1-b77014568d0d",
+        "date_posted": 1797369063,
         "company_url": "",
         "is_visible": true
     }
