@@ -40718,5 +40718,69 @@
         "date_posted": 1797369063,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797378289,
+        "url": "https://go.vansh.nyc/21K",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Roblox",
+        "title": "Machine Learning Engineer",
+        "source": "vanshb03",
+        "id": "f70909fc-bbbd-4867-a3a9-92b5f5797184",
+        "date_posted": 1797376728,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797378289,
+        "url": "https://go.vansh.nyc/21L",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Roblox",
+        "title": "Software Engineer, Rendering",
+        "source": "vanshb03",
+        "id": "dbdeed31-6b26-400c-81ae-f4b6f0b451fc",
+        "date_posted": 1797376786,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797378289,
+        "url": "https://go.vansh.nyc/21M",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Roblox",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "97f562e9-9a3d-4c70-b11c-c85ec6e48d96",
+        "date_posted": 1797376780,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797378289,
+        "url": "https://go.vansh.nyc/21N",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Roblox",
+        "title": "New Grad 2027: Security Software Engineer",
+        "source": "vanshb03",
+        "id": "7f378368-ba90-4ce8-bde6-000bd00fbcd8",
+        "date_posted": 1797376791,
+        "company_url": "",
+        "is_visible": true
     }
 ]
