@@ -40558,5 +40558,53 @@
         "date_posted": 1797293227,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797304383,
+        "url": "https://go.vansh.nyc/20X",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Celestica",
+        "title": "New Grad 2027: Engineer, Program/Project Mgmt",
+        "source": "vanshb03",
+        "id": "035388e0-48ab-4256-9b1c-345188676844",
+        "date_posted": 1797303241,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797304383,
+        "url": "https://go.vansh.nyc/20Y",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Celestica",
+        "title": "New Grad 2027: Software Engineer",
+        "source": "vanshb03",
+        "id": "749aab2d-ad04-40a1-a340-417ea0780a0b",
+        "date_posted": 1797303245,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797304383,
+        "url": "https://go.vansh.nyc/20Z",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Super Micro Computer",
+        "title": "Software Engineer - Switch Design",
+        "source": "vanshb03",
+        "id": "a8402bec-bad0-4e32-a6d3-3286b19505d2",
+        "date_posted": 1797303156,
+        "company_url": "",
+        "is_visible": true
     }
 ]
