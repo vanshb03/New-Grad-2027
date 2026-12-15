@@ -35564,13 +35564,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794615148,
+        "date_updated": 1797318791,
         "url": "https://go.vansh.nyc/1zn",
         "locations": [
             "San Antonio, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "UTHealth Houston",
         "title": "Clinical Business Intelligence Analyst",
         "source": "vanshb03",
