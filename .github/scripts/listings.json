@@ -39966,13 +39966,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796868900,
+        "date_updated": 1797358358,
         "url": "https://go.vansh.nyc/1WB",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pelico",
         "title": "Fullstack Software Engineer, ADK",
         "source": "vanshb03",
