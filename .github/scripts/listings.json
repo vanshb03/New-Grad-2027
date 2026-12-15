@@ -21844,14 +21844,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023323,
+        "date_updated": 1797372789,
         "url": "https://go.vansh.nyc/Kw",
         "locations": [
             "Los Angeles, CA",
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Commure",
         "title": "Software Engineer",
         "source": "vanshb03",
