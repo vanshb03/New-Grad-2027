@@ -29352,13 +29352,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793526377,
+        "date_updated": 1797367358,
         "url": "https://go.vansh.nyc/15P",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "New Grad 2027: AI Software Engineer (TikTok-PGC-OGC&Creator Strategy)",
         "source": "vanshb03",
