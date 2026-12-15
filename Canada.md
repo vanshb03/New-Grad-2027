@@ -87,7 +87,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **DoorDash** | New Grad 2027: Software Engineer | Toronto, Canada | <a href="https://go.vansh.nyc/Kd?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 20 |
 | **Qualcomm** | New Grad: Machine Learning Engineer - AI Processors | Markham, Canada | <a href="https://go.vansh.nyc/1tT?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 19 |
 | **Atlassian** | New Grad 2027: Software Engineer | Burnaby, Canada</br>Vancouver, Canada</br>Richmond, Canada | <a href="https://go.vansh.nyc/Ku?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 19 |
-| **Viggle AI** | New Grad: Full-Stack Software Engineer - AI & 3D Creator Tools | Toronto, Canada | <a href="https://go.vansh.nyc/1u7?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 16 |
 | **Capital de Recherche Tower** | New Grad: C++ Software Developer | Montreal, Canada | <a href="https://go.vansh.nyc/1ua?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 15 |
 | **Cerebras** | DevOps Engineer | Toronto, Canada | <a href="https://go.vansh.nyc/OU?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 30 |
 | **Quadient** | Software Engineer | Vancouver, Canada | <a href="https://go.vansh.nyc/vj?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 11 |
@@ -140,6 +139,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **AMD** | Software System Designer | Markham, Canada | 🔒 | Sep 28 |
 | **AMD** | Silicon Design Engineer | Markham, Canada | 🔒 | Sep 28 |
 | **Nutanix** | New Grad: Software Engineer (Master's) | Vancouver, Canada | 🔒 | Sep 25 |
+| **Viggle AI** | New Grad: Full-Stack Software Engineer - AI & 3D Creator Tools | Toronto, Canada | 🔒 | Sep 16 |
 | **Tower Research Capital** | C++ Software Developer, Rotational Program | Montreal, Canada | 🔒 | Sep 15 |
 | **General Dynamics Mission Systems** | Junior Hardware Engineering Developer, FPGA | Ottawa, Canada | 🔒 | Sep 04 |
 | **General Dynamics UK** | Junior Hardware Engineer Developer, FPGA | Ottawa, Canada | 🔒 | Sep 03 |
