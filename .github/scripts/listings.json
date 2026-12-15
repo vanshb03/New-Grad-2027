@@ -34264,13 +34264,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794376563,
+        "date_updated": 1797365624,
         "url": "https://go.vansh.nyc/1u7",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Viggle AI",
         "title": "New Grad: Full-Stack Software Engineer - AI & 3D Creator Tools",
         "source": "vanshb03",
