@@ -42,6 +42,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Tandem Diabetes Care** | Embedded Software Engineer I 🛂 | High Bluff, CA | <a href="https://go.vansh.nyc/21F?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| **Roblox** | Machine Learning Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/21K?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| **Roblox** | Software Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/21M?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| **Roblox** | New Grad 2027: Security Software Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/21N?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Peraton** | Physical Scientist/Software Developer 🇺🇸 | John C. Stennis Space Center, MS | <a href="https://go.vansh.nyc/21l?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **MiniMed** | Software Engineer 1, Mobile Apps | San Diego, CA | <a href="https://go.vansh.nyc/21n?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **L3Harris Technologies** | New Grad: Associate Software Engineer | Salt Lake City, UT | <a href="https://go.vansh.nyc/21w?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
