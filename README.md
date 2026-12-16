@@ -53,7 +53,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Impiricus** | Software Engineer | Remote</br>New York, NY</br>Atlanta, GA | <a href="https://go.vansh.nyc/21U?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Celestica** | New Grad 2027: Engineer, Program/Project Mgmt | San Jose, CA | <a href="https://go.vansh.nyc/20X?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Celestica** | New Grad 2027: Software Engineer | Austin, TX | <a href="https://go.vansh.nyc/20Y?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
-| **Capgemini** | Junior AI-Native Software Engineer | New York, NY | <a href="https://go.vansh.nyc/22s?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Capgemini** | Junior AI-Native Software Engineer | New York, NY</br>Atlanta, GA | <a href="https://go.vansh.nyc/20H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Boise Cascade** | Infrastructure Engineer I | Boise, ID | <a href="https://go.vansh.nyc/22r?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Zaimler** | Software Engineer, Query Engine | San Mateo, CA | <a href="https://go.vansh.nyc/21f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
@@ -912,6 +911,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
 | **Super Micro Computer** | Software Engineer - Switch Design | San Jose, CA | 🔒 | Dec 15 |
+| **Capgemini** | Junior AI-Native Software Engineer | New York, NY | 🔒 | Dec 15 |
 | **Kafene** | Revenue Operations Automation Engineer | Remote | 🔒 | Dec 14 |
 | **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Dec 11 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
