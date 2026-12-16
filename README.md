@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **NVIDIA** | Systems Software Engineer (Master's) | Hillsboro, OR | <a href="https://go.vansh.nyc/22f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | **Tandem Diabetes Care** | Embedded Software Engineer I 🛂 | High Bluff, CA | <a href="https://go.vansh.nyc/21F?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Roblox** | Machine Learning Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/21K?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Roblox** | Software Engineer | San Mateo, CA | <a href="https://go.vansh.nyc/21M?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
