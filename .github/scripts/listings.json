@@ -40782,5 +40782,23 @@
         "date_posted": 1797376791,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797380013,
+        "url": "https://go.vansh.nyc/21U",
+        "locations": [
+            "Remote",
+            "New York, NY",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Impiricus",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "3c222153-1f4b-4b61-8f0a-736ee05f66d1",
+        "date_posted": 1797371063,
+        "company_url": "",
+        "is_visible": true
     }
 ]
