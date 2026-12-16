@@ -25599,13 +25599,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063869,
+        "date_updated": 1797457441,
         "url": "https://go.vansh.nyc/U9",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Belvedere Trading",
         "title": "New Grad 2027: Quantitative Trader",
         "source": "vanshb03",
