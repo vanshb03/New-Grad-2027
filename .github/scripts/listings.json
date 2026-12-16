@@ -22536,14 +22536,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023324,
+        "date_updated": 1797443028,
         "url": "https://go.vansh.nyc/Lc",
         "locations": [
             "Remote",
             "Remote, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Quora",
         "title": "Software Engineer, Machine Learning Platform",
         "source": "vanshb03",
