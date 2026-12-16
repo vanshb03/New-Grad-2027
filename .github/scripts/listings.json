@@ -39628,13 +39628,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796739118,
+        "date_updated": 1797459247,
         "url": "https://go.vansh.nyc/1US",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hpe Simplivity",
         "title": "Cloud Engineer",
         "source": "vanshb03",
