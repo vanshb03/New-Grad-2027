@@ -40800,5 +40800,21 @@
         "date_posted": 1797371063,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797394516,
+        "url": "https://go.vansh.nyc/22f",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Systems Software Engineer (Master's)",
+        "source": "vanshb03",
+        "id": "968d3f47-7ae5-49e1-adee-05dd7b345fd0",
+        "date_posted": 1797394377,
+        "company_url": "",
+        "is_visible": true
     }
 ]
