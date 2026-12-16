@@ -40816,5 +40816,69 @@
         "date_posted": 1797394377,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797401639,
+        "url": "https://go.vansh.nyc/22q",
+        "locations": [
+            "Manassas, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SEACORP",
+        "title": "Software Engineer - Data Platforms",
+        "source": "vanshb03",
+        "id": "685211bc-b617-4439-af76-1eb54ba6aec1",
+        "date_posted": 1797347215,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797401639,
+        "url": "https://go.vansh.nyc/22r",
+        "locations": [
+            "Boise, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Boise Cascade",
+        "title": "Infrastructure Engineer I",
+        "source": "vanshb03",
+        "id": "d54a3b2b-e5bf-4629-9c8b-f7f16881d539",
+        "date_posted": 1797348759,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797401639,
+        "url": "https://go.vansh.nyc/22s",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capgemini",
+        "title": "Junior AI-Native Software Engineer",
+        "source": "vanshb03",
+        "id": "abac467b-d2e2-40bf-99b3-6c890490e34c",
+        "date_posted": 1797324737,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797401639,
+        "url": "https://go.vansh.nyc/22t",
+        "locations": [
+            "Fairport, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keenfinity",
+        "title": "Associate Firmware Engineer",
+        "source": "vanshb03",
+        "id": "6b55a411-c783-4031-8145-4e47078abff5",
+        "date_posted": 1797284883,
+        "company_url": "",
+        "is_visible": true
     }
 ]
