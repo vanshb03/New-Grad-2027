@@ -32824,13 +32824,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793994359,
+        "date_updated": 1797461066,
         "url": "https://go.vansh.nyc/1l1",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Fortinet",
         "title": "Software Engineer \u2013 Cloud Platform (FortiSIEM)",
         "source": "vanshb03",
