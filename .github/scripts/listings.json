@@ -40850,13 +40850,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797401639,
+        "date_updated": 1797410030,
         "url": "https://go.vansh.nyc/22s",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capgemini",
         "title": "Junior AI-Native Software Engineer",
         "source": "vanshb03",
