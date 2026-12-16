@@ -40928,5 +40928,21 @@
         "date_posted": 1797377708,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797464644,
+        "url": "https://go.vansh.nyc/238",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "McDonald's Corporation",
+        "title": "Software Engineer 1",
+        "source": "vanshb03",
+        "id": "e6a310fe-76df-4b00-bd8a-f5d1e0ce9406",
+        "date_posted": 1797462538,
+        "company_url": "",
+        "is_visible": true
     }
 ]
