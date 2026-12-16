@@ -107,7 +107,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Peraton** | New Grad 2027: Software Engineer Associate | Herndon, VA | <a href="https://go.vansh.nyc/1Vo?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **Pathward** | Software Engineer I | Remote | <a href="https://go.vansh.nyc/1V6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **Intel** | Design Verification Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1V1?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
-| **Hpe Simplivity** | Cloud Engineer | Sunnyvale, CA | <a href="https://go.vansh.nyc/1US?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **Dell Technologies** | New Grad 2027: ISG Software Engineer 1 | Hopkinton, MA | <a href="https://go.vansh.nyc/1UM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | **Vals AI** | Platform Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1TR?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | **Simility, a Paypal Service** | Software Engineer - Android | San Jose, CA</br>New York, NY | <a href="https://go.vansh.nyc/1Ui?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
@@ -916,6 +915,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Dec 11 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
+| **Hpe Simplivity** | Cloud Engineer | Sunnyvale, CA | 🔒 | Dec 08 |
 | **WSP** | Data Science | San Francisco, CA | 🔒 | Dec 07 |
 | **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
