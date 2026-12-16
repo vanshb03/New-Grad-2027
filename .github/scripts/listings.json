@@ -28120,13 +28120,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793477605,
+        "date_updated": 1797450272,
         "url": "https://go.vansh.nyc/12w",
         "locations": [
             "Detroit, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Urban Science",
         "title": "Associate Software Engineer",
         "source": "vanshb03",
@@ -40878,6 +40878,38 @@
         "source": "vanshb03",
         "id": "6b55a411-c783-4031-8145-4e47078abff5",
         "date_posted": 1797284883,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797450239,
+        "url": "https://go.vansh.nyc/22Q",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cummins",
+        "title": "Electronic Systems Engineer - Software",
+        "source": "vanshb03",
+        "id": "cafc1e7d-3e9a-4321-b793-9a5d1261b2b3",
+        "date_posted": 1797448745,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797450239,
+        "url": "https://go.vansh.nyc/22R",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "neurohire.ai",
+        "title": "AI & ML Engineer (Master's)",
+        "source": "vanshb03",
+        "id": "48fba231-cbc8-4ed6-a486-fcb0bc4972ec",
+        "date_posted": 1797448451,
         "company_url": "",
         "is_visible": true
     }
