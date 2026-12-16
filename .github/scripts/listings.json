@@ -40912,5 +40912,21 @@
         "date_posted": 1797448451,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797453833,
+        "url": "https://go.vansh.nyc/22W",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SAIC",
+        "title": "Software Engineer (Master's)",
+        "source": "vanshb03",
+        "id": "0d8ff7bf-5c72-4ef2-b8b0-bcfd7f5f85cf",
+        "date_posted": 1797377708,
+        "company_url": "",
+        "is_visible": true
     }
 ]
