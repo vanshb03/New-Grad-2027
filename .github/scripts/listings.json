@@ -40960,5 +40960,21 @@
         "date_posted": 1797369856,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797528097,
+        "url": "https://go.vansh.nyc/23D",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Symbotic",
+        "title": "New Grad: Software Engineer, Integrated Testing",
+        "source": "vanshb03",
+        "id": "cf0ca6c9-1423-48c3-b2ff-524e25dbede1",
+        "date_posted": 1797527141,
+        "company_url": "",
+        "is_visible": true
     }
 ]
