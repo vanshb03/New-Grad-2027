@@ -23921,14 +23921,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793027000,
+        "date_updated": 1797539084,
         "url": "https://go.vansh.nyc/P3",
         "locations": [
             "Ann Arbor, MI",
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Applied Intuition",
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
