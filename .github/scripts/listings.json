@@ -40976,5 +40976,37 @@
         "date_posted": 1797527141,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797537125,
+        "url": "https://go.vansh.nyc/23Q",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "EXL",
+        "title": "Junior Software Developer",
+        "source": "vanshb03",
+        "id": "17dd62c3-350d-41ac-ae2f-a26b3f2932b8",
+        "date_posted": 1797534959,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797537125,
+        "url": "https://go.vansh.nyc/23R",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Triumph Labs",
+        "title": "Data Engineer",
+        "source": "vanshb03",
+        "id": "2e95b80e-8309-408b-8633-c09a95d4517f",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true
     }
 ]
