@@ -41008,5 +41008,21 @@
         "date_posted": 1797465600,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797540722,
+        "url": "https://go.vansh.nyc/23V",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Ambiq",
+        "title": "Digital Verification Engineer",
+        "source": "vanshb03",
+        "id": "7f763b1a-7937-44cc-a917-bb0961c13b72",
+        "date_posted": 1797521984,
+        "company_url": "",
+        "is_visible": true
     }
 ]
