@@ -40944,5 +40944,21 @@
         "date_posted": 1797462538,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797487967,
+        "url": "https://go.vansh.nyc/23u",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "iManage",
+        "title": "New Grad 2027: Applied AI Engineer",
+        "source": "vanshb03",
+        "id": "bbfb600b-9090-4e22-9736-8fa1edb84df9",
+        "date_posted": 1797369856,
+        "company_url": "",
+        "is_visible": true
     }
 ]
