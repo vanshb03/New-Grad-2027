@@ -33747,13 +33747,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794336457,
+        "date_updated": 1797544459,
         "url": "https://go.vansh.nyc/1rL",
         "locations": [
             "Columbus, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cummins",
         "title": "Electronic Systems Engineer - Software",
         "source": "vanshb03",
@@ -41022,6 +41022,22 @@
         "source": "vanshb03",
         "id": "7f763b1a-7937-44cc-a917-bb0961c13b72",
         "date_posted": 1797521984,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797544295,
+        "url": "https://go.vansh.nyc/23Y",
+        "locations": [
+            "Westford, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: Software Verification Engineer",
+        "source": "vanshb03",
+        "id": "30c85667-6d18-4253-81c7-e8f23e5ecebc",
+        "date_posted": 1797544023,
         "company_url": "",
         "is_visible": true
     }
