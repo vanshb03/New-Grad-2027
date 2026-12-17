@@ -40656,13 +40656,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797349333,
+        "date_updated": 1797522267,
         "url": "https://go.vansh.nyc/21l",
         "locations": [
             "John C. Stennis Space Center, MS"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Peraton",
         "title": "Physical Scientist/Software Developer",
         "source": "vanshb03",
