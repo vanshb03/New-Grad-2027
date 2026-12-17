@@ -21392,13 +21392,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793018234,
+        "date_updated": 1797473706,
         "url": "https://go.vansh.nyc/Ik",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Recidiviz",
         "title": "Data Analyst",
         "source": "vanshb03",
