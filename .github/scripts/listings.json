@@ -21488,13 +21488,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023323,
+        "date_updated": 1797548077,
         "url": "https://go.vansh.nyc/Ka",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Scale AI",
         "title": "New Grad 2027: Software Engineer, Public Sector",
         "source": "vanshb03",
