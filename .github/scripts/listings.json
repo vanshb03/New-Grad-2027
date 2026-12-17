@@ -40576,13 +40576,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797304383,
+        "date_updated": 1797533692,
         "url": "https://go.vansh.nyc/20Y",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Celestica",
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
