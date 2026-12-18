@@ -33875,13 +33875,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794345444,
+        "date_updated": 1797629155,
         "url": "https://go.vansh.nyc/1s4",
         "locations": [
             "Costa Mesa, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Anduril",
         "title": "New Grad 2027: Information Security Engineer",
         "source": "vanshb03",
