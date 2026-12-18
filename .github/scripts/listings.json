@@ -39982,13 +39982,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796868900,
+        "date_updated": 1797557025,
         "url": "https://go.vansh.nyc/1WC",
         "locations": [
             "Starbase, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SpaceX",
         "title": "AI Software Engineer (Starship Launch Engineering)",
         "source": "vanshb03",
