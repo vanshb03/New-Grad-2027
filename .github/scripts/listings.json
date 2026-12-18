@@ -36046,13 +36046,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794950525,
+        "date_updated": 1797602134,
         "url": "https://go.vansh.nyc/1Bw",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Canonical",
         "title": "New Grad 2027: Graduate Software Engineer - Open Source and Linux",
         "source": "vanshb03",
@@ -40399,13 +40399,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797259308,
+        "date_updated": 1797602134,
         "url": "https://go.vansh.nyc/1ZD",
         "locations": [
             "Melbourne, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Forgerock",
         "title": "Site Reliability Engineer I",
         "source": "vanshb03",
@@ -41123,6 +41123,22 @@
         "source": "vanshb03",
         "id": "347a00a2-c81c-409b-b4c9-38beaecfea93",
         "date_posted": 1797582017,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797601972,
+        "url": "https://go.vansh.nyc/24I",
+        "locations": [
+            "Karnataka, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marmon Holdings",
+        "title": "Engineering Trainee",
+        "source": "vanshb03",
+        "id": "067b434c-568c-4a1e-9f57-2ab442741e4d",
+        "date_posted": 1797505929,
         "company_url": "",
         "is_visible": true
     }
