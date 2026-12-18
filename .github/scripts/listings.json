@@ -41088,5 +41088,42 @@
         "date_posted": 1797549745,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797582314,
+        "url": "https://go.vansh.nyc/24j",
+        "locations": [
+            "Victor, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Gorbel",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "8869b653-dde8-46a3-b6d8-299c045b6d27",
+        "date_posted": 1797409218,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797582314,
+        "url": "https://go.vansh.nyc/24k",
+        "locations": [
+            "Santa Clara, CA",
+            "Austin, TX",
+            "Durham, NC",
+            "Boulder, CO",
+            "Redmond, WA",
+            "Salt Lake City, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Developer Technology Engineer, AI (Master's)",
+        "source": "vanshb03",
+        "id": "347a00a2-c81c-409b-b4c9-38beaecfea93",
+        "date_posted": 1797582017,
+        "company_url": "",
+        "is_visible": true
     }
 ]
