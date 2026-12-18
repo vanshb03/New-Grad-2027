@@ -41141,5 +41141,53 @@
         "date_posted": 1797505929,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797614520,
+        "url": "https://go.vansh.nyc/24P",
+        "locations": [
+            "Long Island City, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "City of New York",
+        "title": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",
+        "source": "vanshb03",
+        "id": "4e266709-b92a-4b58-a84a-12723702e76f",
+        "date_posted": 1797507578,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797614520,
+        "url": "https://go.vansh.nyc/24Q",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nabors",
+        "title": "ACE - Software Developer (IT AI Center of Excellence)",
+        "source": "vanshb03",
+        "id": "253d372e-3166-4507-891d-485fa0b76794",
+        "date_posted": 1797470342,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797614520,
+        "url": "https://go.vansh.nyc/24R",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SpaceX",
+        "title": "Software Engineer, Human Data",
+        "source": "vanshb03",
+        "id": "aa91644f-df92-404e-bcf8-6e69cab52a4f",
+        "date_posted": 1797555843,
+        "company_url": "",
+        "is_visible": true
     }
 ]
