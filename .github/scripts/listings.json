@@ -22917,13 +22917,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793025545,
+        "date_updated": 1797636305,
         "url": "https://go.vansh.nyc/Nq",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zip",
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
