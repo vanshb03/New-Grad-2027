@@ -23773,13 +23773,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793027000,
+        "date_updated": 1797612926,
         "url": "https://go.vansh.nyc/OU",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cerebras",
         "title": "DevOps Engineer",
         "source": "vanshb03",
@@ -31692,13 +31692,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793751366,
+        "date_updated": 1797612926,
         "url": "https://go.vansh.nyc/1fP",
         "locations": [
             "Tulsa, OK"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "CCT",
         "title": "Technical Consultant",
         "source": "vanshb03",
