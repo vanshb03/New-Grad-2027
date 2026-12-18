@@ -24923,13 +24923,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063868,
+        "date_updated": 1797553495,
         "url": "https://go.vansh.nyc/Tq",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Applied Intuition",
         "title": "New Grad 2027: Embedded Software Engineer",
         "source": "vanshb03",
@@ -41054,6 +41054,22 @@
         "source": "vanshb03",
         "id": "55e4b96d-31c9-4188-b92d-7110c73fe698",
         "date_posted": 1797395756,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797553332,
+        "url": "https://go.vansh.nyc/246",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Goaly",
+        "title": "New Grad: AI Infra Engineer",
+        "source": "vanshb03",
+        "id": "cc90a462-dd44-4ccc-81f7-f20196727225",
+        "date_posted": 1797465600,
         "company_url": "",
         "is_visible": true
     }
