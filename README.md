@@ -93,7 +93,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Amazon** | New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation | North Reading, MA | <a href="https://go.vansh.nyc/1X2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Tandem Diabetes Care** | Analytics Engineer 1 🛂 | Remote | <a href="https://go.vansh.nyc/1WH?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Spatial Front** | Associate Software Developer 🇺🇸 | Washington, DC | <a href="https://go.vansh.nyc/1XL?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
-| **SpaceX** | AI Software Engineer (Starship Launch Engineering) | Starbase, TX | <a href="https://go.vansh.nyc/1WC?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **SpaceX** | Software Engineer, Thermal & Fluid Analysis | Remote | <a href="https://go.vansh.nyc/1VM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Sinclair** | Associate Engineer - Software Development | Seattle, WA | <a href="https://go.vansh.nyc/1Wn?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | **Salesforce** | New Grad 2027: AI Builder | San Francisco, CA</br>Chicago, IL</br>New York, NY | <a href="https://go.vansh.nyc/1VP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -916,6 +915,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Capgemini** | Junior AI-Native Software Engineer | New York, NY | 🔒 | Dec 15 |
 | **Kafene** | Revenue Operations Automation Engineer | Remote | 🔒 | Dec 14 |
 | **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Dec 11 |
+| **SpaceX** | AI Software Engineer (Starship Launch Engineering) | Starbase, TX | 🔒 | Dec 09 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
 | **Hpe Simplivity** | Cloud Engineer | Sunnyvale, CA | 🔒 | Dec 08 |
