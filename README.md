@@ -42,7 +42,10 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | <a href="https://go.vansh.nyc/24R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
+| **Scotiabank** | Associate AI Engineer | Dallas, TX | <a href="https://go.vansh.nyc/258?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **NVIDIA** | Developer Technology Engineer, AI (Master's) | <details><summary>**6 locations**</summary>Santa Clara, CA</br>Austin, TX</br>Durham, NC</br>Boulder, CO</br>Redmond, WA</br>Salt Lake City, UT</details> | <a href="https://go.vansh.nyc/24k?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
+| **Milliman** | Quantitative Analyst | Chicago, IL | <a href="https://go.vansh.nyc/259?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
+| **Jack Henry** | Software Engineer | <details><summary>**8 locations**</summary>Allen, TX</br>Louisville, KY</br>Birmingham, AL</br>Cedar Falls, IA</br>Charlotte, NC</br>Monett, MO</br>Springfield, MO</br>Overland Park, KS</details> | <a href="https://go.vansh.nyc/25a?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Inferact** | Member of Technical Staff, Post-Training Infrastructure | San Francisco, CA</br>Remote | <a href="https://go.vansh.nyc/254?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Canonical** | New Grad 2027: Graduate Software Engineer - Open Source and Linux | Remote | <a href="https://go.vansh.nyc/24X?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Triumph Labs** | Data Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/23R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
