@@ -41,13 +41,16 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | <a href="https://go.vansh.nyc/24R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **NVIDIA** | Developer Technology Engineer, AI (Master's) | <details><summary>**6 locations**</summary>Santa Clara, CA</br>Austin, TX</br>Durham, NC</br>Boulder, CO</br>Redmond, WA</br>Salt Lake City, UT</details> | <a href="https://go.vansh.nyc/24k?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Triumph Labs** | Data Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/23R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Symbotic** | New Grad: Software Engineer, Integrated Testing | Wilmington, MA | <a href="https://go.vansh.nyc/23D?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **NVIDIA** | New Grad 2027: Software Verification Engineer | Westford, MA | <a href="https://go.vansh.nyc/23Y?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| **Nabors** | ACE - Software Developer (IT AI Center of Excellence) | Houston, TX | <a href="https://go.vansh.nyc/24Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Marmon Holdings** | Engineering Trainee | Karnataka, IN | <a href="https://go.vansh.nyc/24I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Goaly** | New Grad: AI Infra Engineer | Palo Alto, CA | <a href="https://go.vansh.nyc/246?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **EXL** | Junior Software Developer | Remote | <a href="https://go.vansh.nyc/23Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| **City of New York** | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | Long Island City, NY | <a href="https://go.vansh.nyc/24P?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Ambiq** | Digital Verification Engineer 🛂 | Austin, TX | <a href="https://go.vansh.nyc/23V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Subsense** | Signal Processing Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/240?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | **NVIDIA** | Systems Software Engineer (Master's) | Hillsboro, OR | <a href="https://go.vansh.nyc/22f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
