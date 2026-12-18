@@ -41222,5 +41222,60 @@
         "date_posted": 1797552000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797627094,
+        "url": "https://go.vansh.nyc/258",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Scotiabank",
+        "title": "Associate AI Engineer",
+        "source": "vanshb03",
+        "id": "083e04af-20ff-4265-9866-704a9f26c837",
+        "date_posted": 1797623670,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797627094,
+        "url": "https://go.vansh.nyc/259",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Milliman",
+        "title": "Quantitative Analyst",
+        "source": "vanshb03",
+        "id": "39a5a01e-79e1-4642-acaf-d76eec1692f8",
+        "date_posted": 1797623465,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797627094,
+        "url": "https://go.vansh.nyc/25a",
+        "locations": [
+            "Allen, TX",
+            "Louisville, KY",
+            "Birmingham, AL",
+            "Cedar Falls, IA",
+            "Charlotte, NC",
+            "Monett, MO",
+            "Springfield, MO",
+            "Overland Park, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Jack Henry",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "fd053a0d-297b-49de-80c4-08518adc8524",
+        "date_posted": 1797623465,
+        "company_url": "",
+        "is_visible": true
     }
 ]
