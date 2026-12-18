@@ -41205,5 +41205,22 @@
         "date_posted": 1797616062,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797623478,
+        "url": "https://go.vansh.nyc/254",
+        "locations": [
+            "San Francisco, CA",
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Inferact",
+        "title": "Member of Technical Staff, Post-Training Infrastructure",
+        "source": "vanshb03",
+        "id": "f1b92e7a-4183-4969-b4c5-088f45b88f2a",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
