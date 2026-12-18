@@ -89,7 +89,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Qualcomm** | New Grad: Machine Learning Engineer - AI Processors | Markham, Canada | <a href="https://go.vansh.nyc/1tT?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 19 |
 | **Atlassian** | New Grad 2027: Software Engineer | Burnaby, Canada</br>Vancouver, Canada</br>Richmond, Canada | <a href="https://go.vansh.nyc/Ku?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 19 |
 | **Capital de Recherche Tower** | New Grad: C++ Software Developer | Montreal, Canada | <a href="https://go.vansh.nyc/1ua?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 15 |
-| **Cerebras** | DevOps Engineer | Toronto, Canada | <a href="https://go.vansh.nyc/OU?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 30 |
 | **Quadient** | Software Engineer | Vancouver, Canada | <a href="https://go.vansh.nyc/vj?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 11 |
 | **Tripadvisor** | Android Engineer | Ottawa, Canada | <a href="https://go.vansh.nyc/sO?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 10 |
 | **Qualcomm Canada ULC** | CPU Software Telemetry Tools Developer | Markham, Canada | <a href="https://go.vansh.nyc/qi?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
@@ -146,6 +145,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **General Dynamics Mission Systems** | Junior Hardware Engineering Developer, FPGA | Ottawa, Canada | 🔒 | Sep 04 |
 | **General Dynamics UK** | Junior Hardware Engineer Developer, FPGA | Ottawa, Canada | 🔒 | Sep 03 |
 | **Zip** | New Grad 2027: Software Engineer | Toronto, Canada | 🔒 | Sep 01 |
+| **Cerebras** | DevOps Engineer | Toronto, Canada | 🔒 | Aug 30 |
 | **Ciena** | Embedded Software Engineer | Ottawa, Canada | 🔒 | Aug 24 |
 | **Cohere** | Member of Technical Staff, MLE | <details><summary>**5 locations**</summary>San Francisco, CA</br>New York, NY</br>Toronto, Canada</br>Montreal, Canada</br>Remote</details> | 🔒 | Jan 09 |
 | **Magical** | New Grad: Junior Software Engineer, AI | San Francisco, CA</br>Toronto, Canada | 🔒 | Dec 12 |
