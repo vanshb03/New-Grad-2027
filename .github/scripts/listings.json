@@ -41277,5 +41277,37 @@
         "date_posted": 1797623465,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797632534,
+        "url": "https://go.vansh.nyc/25d",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Fortinet",
+        "title": "Software Engineer \u2013 Cloud Platform (FortiSIEM)",
+        "source": "vanshb03",
+        "id": "62a86797-fe45-4e0d-bed6-7ebc173e1481",
+        "date_posted": 1797632238,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797632534,
+        "url": "https://go.vansh.nyc/25e",
+        "locations": [
+            "Boise, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Micron Technology",
+        "title": "AI Engineer",
+        "source": "vanshb03",
+        "id": "8877b4ba-b8f2-4576-8697-8c8d7901d1b8",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true
     }
 ]
