@@ -38986,13 +38986,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796255034,
+        "date_updated": 1797575037,
         "url": "https://go.vansh.nyc/1Px",
         "locations": [
             "Needham, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "HPR (Hyannis Port Research)",
         "title": "New Grad 2027: FPGA Design & Verification Engineer 1",
         "source": "vanshb03",
