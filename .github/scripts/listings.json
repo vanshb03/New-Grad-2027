@@ -41309,5 +41309,38 @@
         "date_posted": 1797465600,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797639775,
+        "url": "https://go.vansh.nyc/25I",
+        "locations": [
+            "Remote",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TriNet",
+        "title": "Associate Front-End Developer",
+        "source": "vanshb03",
+        "id": "47b28436-8277-4b18-8046-94aee518fa63",
+        "date_posted": 1797638198,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797639775,
+        "url": "https://go.vansh.nyc/25J",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad: Software Development Engineer, Product Knowledge Store",
+        "source": "vanshb03",
+        "id": "e6a33b34-7e64-4a19-a489-22e752ce5129",
+        "date_posted": 1797637974,
+        "company_url": "",
+        "is_visible": true
     }
 ]
