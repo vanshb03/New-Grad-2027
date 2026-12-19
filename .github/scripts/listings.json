@@ -40640,13 +40640,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797343900,
+        "date_updated": 1797701181,
         "url": "https://go.vansh.nyc/21h",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clera",
         "title": "Automation Engineer, Dealership Integrations",
         "source": "vanshb03",
