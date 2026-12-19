@@ -41342,5 +41342,21 @@
         "date_posted": 1797637974,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797641491,
+        "url": "https://go.vansh.nyc/25M",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hedge Specialty",
+        "title": "New Grad: Software Engineer",
+        "source": "vanshb03",
+        "id": "ca597731-d93b-454c-a375-78478ff2ce14",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
