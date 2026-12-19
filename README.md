@@ -88,7 +88,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Keenfinity** | Associate Firmware Engineer | Fairport, NY | <a href="https://go.vansh.nyc/22t?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad: Quantum Software Engineer | Laurel, MD | <a href="https://go.vansh.nyc/1ZM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Google** | Research Engineer, Polaris | Mountain View, CA | <a href="https://go.vansh.nyc/20B?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
-| **Clera** | Automation Engineer, Dealership Integrations | San Francisco, CA | <a href="https://go.vansh.nyc/21h?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | **World View Enterprises** | Software Engineer I | Tucson, AZ | <a href="https://go.vansh.nyc/1YN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | **Susquehanna International Group (SIG)** | New Grad: Associate Linux/Windows Engineer | Bala Cynwyd, PA | <a href="https://go.vansh.nyc/1Xz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **SpaceX** | New Grad 2027: Software Engineer New Grad - Software | Hawthorne, CA | <a href="https://go.vansh.nyc/1YB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -925,6 +924,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Capgemini** | Junior AI-Native Software Engineer | New York, NY | 🔒 | Dec 15 |
 | **Kafene** | Revenue Operations Automation Engineer | Remote | 🔒 | Dec 14 |
 | **Forgerock** | Site Reliability Engineer I | Melbourne, FL | 🔒 | Dec 14 |
+| **Clera** | Automation Engineer, Dealership Integrations | San Francisco, CA | 🔒 | Dec 13 |
 | **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Dec 11 |
 | **SpaceX** | AI Software Engineer (Starship Launch Engineering) | Starbase, TX | 🔒 | Dec 09 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
