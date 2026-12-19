@@ -39724,13 +39724,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796782520,
+        "date_updated": 1797715592,
         "url": "https://go.vansh.nyc/1VA",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NewsBreak",
         "title": "New Grad: Data Infra Engineer",
         "source": "vanshb03",
