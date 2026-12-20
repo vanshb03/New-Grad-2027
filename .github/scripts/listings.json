@@ -33000,13 +33000,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794071884,
+        "date_updated": 1797755685,
         "url": "https://go.vansh.nyc/1mk",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Secfix",
         "title": "Backend Engineer, GTM Engineering",
         "source": "vanshb03",
@@ -35742,13 +35742,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794813118,
+        "date_updated": 1797755685,
         "url": "https://go.vansh.nyc/1A4",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Microsoft",
         "title": "Applied Sciences",
         "source": "vanshb03",
