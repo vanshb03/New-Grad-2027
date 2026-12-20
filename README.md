@@ -42,6 +42,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Parambil** | Forward Deployed Engineer | New York, NY | <a href="https://go.vansh.nyc/26f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| **City of New York** | Data Analyst, Data Analytics and Reporting | New York, NY | <a href="https://go.vansh.nyc/26i?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | **TriNet** | Associate Front-End Developer | Remote</br>Atlanta, GA | <a href="https://go.vansh.nyc/25I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | <a href="https://go.vansh.nyc/24R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Scotiabank** | Associate AI Engineer | Dallas, TX | <a href="https://go.vansh.nyc/258?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
@@ -160,7 +161,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Qualcomm** | Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1OP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Persimmons.ai** | New Grad: Silicon Design Engineer (AI-Driven) | San Jose, CA | <a href="https://go.vansh.nyc/1OG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **NVIDIA** | Backend Compiler Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1Ps?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
-| **NewsBreak** | New Grad: Data Infra Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1S5?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **L3Harris Technologies** | Associate, Software Engineer | Troutman, FL | <a href="https://go.vansh.nyc/1Rf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **ID.me** | Product Security Engineer | Mountain View, CA | <a href="https://go.vansh.nyc/1Re?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Honeywell Aerospace** | New Grad 2027: Information Systems, Cyber Engineer & Data Science 🛂 | Remote | <a href="https://go.vansh.nyc/1P9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
@@ -935,6 +935,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Pelico** | Fullstack Software Engineer, ADK | Boston, MA | 🔒 | Dec 03 |
 | **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | 🔒 | Dec 03 |
 | **Udig** | Associate Consultant, Software Engineering | Nashville, TN</br>Richmond, VA | 🔒 | Dec 02 |
+| **NewsBreak** | New Grad: Data Infra Engineer | Mountain View, CA | 🔒 | Dec 02 |
 | **L3Harris Technologies** | Associate, Software Engineer | Palm Bay, FL | 🔒 | Dec 02 |
 | **HPR (Hyannis Port Research)** | New Grad 2027: FPGA Design & Verification Engineer 1 | Needham, MA | 🔒 | Dec 02 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
