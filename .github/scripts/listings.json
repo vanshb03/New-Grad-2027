@@ -41360,13 +41360,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797744214,
+        "date_updated": 1797755536,
         "url": "https://go.vansh.nyc/26e",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartodds",
         "title": "Quant Developer, Quant Research & Execution",
         "source": "vanshb03",
