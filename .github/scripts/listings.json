@@ -25647,13 +25647,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063869,
+        "date_updated": 1797744377,
         "url": "https://go.vansh.nyc/Uc",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NewsBreak",
         "title": "New Grad: Applied AI Engineer, Advertising Agents",
         "source": "vanshb03",
@@ -41356,6 +41356,38 @@
         "source": "vanshb03",
         "id": "ca597731-d93b-454c-a375-78478ff2ce14",
         "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797744214,
+        "url": "https://go.vansh.nyc/26e",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartodds",
+        "title": "Quant Developer, Quant Research & Execution",
+        "source": "vanshb03",
+        "id": "b06ce29b-f8bc-4f7b-9605-4e8479db35bf",
+        "date_posted": 1797724800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797744214,
+        "url": "https://go.vansh.nyc/26f",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Parambil",
+        "title": "Forward Deployed Engineer",
+        "source": "vanshb03",
+        "id": "d743ca31-82e2-43c4-9983-a68597688fd5",
+        "date_posted": 1797724800,
         "company_url": "",
         "is_visible": true
     }
