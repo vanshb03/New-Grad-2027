@@ -39210,13 +39210,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796350415,
+        "date_updated": 1797773136,
         "url": "https://go.vansh.nyc/1S5",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NewsBreak",
         "title": "New Grad: Data Infra Engineer",
         "source": "vanshb03",
@@ -41388,6 +41388,22 @@
         "source": "vanshb03",
         "id": "d743ca31-82e2-43c4-9983-a68597688fd5",
         "date_posted": 1797724800,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797772971,
+        "url": "https://go.vansh.nyc/26i",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "City of New York",
+        "title": "Data Analyst, Data Analytics and Reporting",
+        "source": "vanshb03",
+        "id": "486b7042-b4aa-4ac3-ab8b-59c20c284d3c",
+        "date_posted": 1797680239,
         "company_url": "",
         "is_visible": true
     }
