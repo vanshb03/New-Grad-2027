@@ -41406,5 +41406,21 @@
         "date_posted": 1797680239,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797787175,
+        "url": "https://go.vansh.nyc/26q",
+        "locations": [
+            "Agoura Hills, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "Software Engineer, Compute Test",
+        "source": "vanshb03",
+        "id": "b9c41ef4-4f98-4398-b43f-da89713dbad2",
+        "date_posted": 1797704476,
+        "company_url": "",
+        "is_visible": true
     }
 ]
