@@ -41,7 +41,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
-| **Smartodds** | Quant Developer, Quant Research & Execution | Remote | <a href="https://go.vansh.nyc/26e?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **Parambil** | Forward Deployed Engineer | New York, NY | <a href="https://go.vansh.nyc/26f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **TriNet** | Associate Front-End Developer | Remote</br>Atlanta, GA | <a href="https://go.vansh.nyc/25I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | <a href="https://go.vansh.nyc/24R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
@@ -917,6 +916,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **Smartodds** | Quant Developer, Quant Research & Execution | Remote | 🔒 | Dec 20 |
 | **McDonald's Corporation** | Software Engineer 1 | Chicago, IL | 🔒 | Dec 16 |
 | **Super Micro Computer** | Software Engineer - Switch Design | San Jose, CA | 🔒 | Dec 15 |
 | **Peraton** | Physical Scientist/Software Developer 🇺🇸 | John C. Stennis Space Center, MS | 🔒 | Dec 15 |
