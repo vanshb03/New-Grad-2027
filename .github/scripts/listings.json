@@ -41534,5 +41534,58 @@
         "date_posted": 1797811200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797889950,
+        "url": "https://go.vansh.nyc/26Y",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AssetMark",
+        "title": "Junior Calculations Software Engineer",
+        "source": "vanshb03",
+        "id": "2c131348-3824-43c7-9e0c-5739ff708b94",
+        "date_posted": 1797638400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797889950,
+        "url": "https://go.vansh.nyc/26Z",
+        "locations": [
+            "Salt Lake City, UT",
+            "Austin, TX",
+            "Redmond, WA",
+            "Santa Clara, CA",
+            "Durham, NC",
+            "Boulder, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad: Developer Technology Engineer, AI (Master's)",
+        "source": "vanshb03",
+        "id": "d4d4fb52-020d-4e92-b4b6-fb35bad74bf2",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797889950,
+        "url": "https://go.vansh.nyc/270",
+        "locations": [
+            "College Station, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Texas A&M University - College Station",
+        "title": "Software Applications Developer 1",
+        "source": "vanshb03",
+        "id": "71e3b58e-a923-4eec-b4d1-00350d575c83",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true
     }
 ]
