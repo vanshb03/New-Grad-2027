@@ -36448,13 +36448,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795090862,
+        "date_updated": 1797882657,
         "url": "https://go.vansh.nyc/1CL",
         "locations": [
             "Roseville, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hpe Simplivity",
         "title": "Linux Software Engineer",
         "source": "vanshb03",
