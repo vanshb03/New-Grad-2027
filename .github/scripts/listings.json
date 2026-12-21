@@ -35596,13 +35596,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794615148,
+        "date_updated": 1797888020,
         "url": "https://go.vansh.nyc/1zp",
         "locations": [
             "Seymour, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cummins",
         "title": "New Grad 2027: Systems Engineer",
         "source": "vanshb03",
