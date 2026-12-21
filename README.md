@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Texas A&M University - College Station** | Software Applications Developer 1 | College Station, TX | <a href="https://go.vansh.nyc/270?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/26R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/26S?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Meow** | Software Engineer 🛂 | New York, NY | <a href="https://go.vansh.nyc/26V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
@@ -51,9 +52,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Actively AI** | New Grad: Applied Research Engineer | New York, NY | <a href="https://go.vansh.nyc/26A?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **Teradyne** | Software Engineer, Compute Test | Agoura Hills, CA | <a href="https://go.vansh.nyc/26q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | **City of New York** | Data Analyst, Data Analytics and Reporting | New York, NY | <a href="https://go.vansh.nyc/26i?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| **AssetMark** | Junior Calculations Software Engineer | Austin, TX | <a href="https://go.vansh.nyc/26Y?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | **TriNet** | Associate Front-End Developer | Remote</br>Atlanta, GA | <a href="https://go.vansh.nyc/25I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | <a href="https://go.vansh.nyc/24R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Scotiabank** | Associate AI Engineer | Dallas, TX | <a href="https://go.vansh.nyc/258?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
+| **NVIDIA** | New Grad: Developer Technology Engineer, AI (Master's) | <details><summary>**6 locations**</summary>Salt Lake City, UT</br>Austin, TX</br>Redmond, WA</br>Santa Clara, CA</br>Durham, NC</br>Boulder, CO</details> | <a href="https://go.vansh.nyc/26Z?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **NVIDIA** | Developer Technology Engineer, AI (Master's) | <details><summary>**6 locations**</summary>Santa Clara, CA</br>Austin, TX</br>Durham, NC</br>Boulder, CO</br>Redmond, WA</br>Salt Lake City, UT</details> | <a href="https://go.vansh.nyc/24k?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Milliman** | Quantitative Analyst | Chicago, IL | <a href="https://go.vansh.nyc/259?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Jack Henry** | Software Engineer | <details><summary>**8 locations**</summary>Allen, TX</br>Louisville, KY</br>Birmingham, AL</br>Cedar Falls, IA</br>Charlotte, NC</br>Monett, MO</br>Springfield, MO</br>Overland Park, KS</details> | <a href="https://go.vansh.nyc/25a?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
