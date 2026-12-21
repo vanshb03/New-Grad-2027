@@ -37986,13 +37986,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795639942,
+        "date_updated": 1797886382,
         "url": "https://go.vansh.nyc/1Jt",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "XPENG Motors",
         "title": "New Grad: Software Engineer - Computing Platform",
         "source": "vanshb03",
@@ -41516,6 +41516,22 @@
         "source": "vanshb03",
         "id": "478ec1de-dd96-4d25-bb57-09625da8efda",
         "date_posted": 1797881676,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797886221,
+        "url": "https://go.vansh.nyc/26V",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Meow",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "b3889f7f-67f4-4e8b-8d05-ab466e095b5b",
+        "date_posted": 1797811200,
         "company_url": "",
         "is_visible": true
     }
