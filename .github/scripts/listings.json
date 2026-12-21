@@ -41470,5 +41470,21 @@
         "date_posted": 1797868814,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797873539,
+        "url": "https://go.vansh.nyc/26I",
+        "locations": [
+            "Karnataka, IN"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Cortex by Palo Alto Networks",
+        "title": "DevOps Engineer, Prisma AIRS (NetSec)",
+        "source": "vanshb03",
+        "id": "88d255f7-c320-4977-946b-ee4ed9ac4753",
+        "date_posted": 1797871645,
+        "company_url": "",
+        "is_visible": true
     }
 ]
