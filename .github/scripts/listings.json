@@ -41438,5 +41438,37 @@
         "date_posted": 1797797603,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797871620,
+        "url": "https://go.vansh.nyc/26G",
+        "locations": [
+            "Uniondale, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ION Group",
+        "title": "New Grad 2027: Software Developer, Leadership Development Program",
+        "source": "vanshb03",
+        "id": "435ee893-0347-47f2-b2f1-31eeaf3a8a55",
+        "date_posted": 1797868814,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797871620,
+        "url": "https://go.vansh.nyc/26H",
+        "locations": [
+            "Uniondale, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ION Group",
+        "title": "New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program",
+        "source": "vanshb03",
+        "id": "31750794-de33-4ba5-a671-4f4e6c4c45ee",
+        "date_posted": 1797868814,
+        "company_url": "",
+        "is_visible": true
     }
 ]
