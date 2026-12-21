@@ -41,6 +41,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **ION Group** | New Grad 2027: Software Developer, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26G?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| **ION Group** | New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Parambil** | Forward Deployed Engineer | New York, NY | <a href="https://go.vansh.nyc/26f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **Actively AI** | New Grad: Applied Research Engineer | New York, NY | <a href="https://go.vansh.nyc/26A?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **Teradyne** | Software Engineer, Compute Test | Agoura Hills, CA | <a href="https://go.vansh.nyc/26q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
