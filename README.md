@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | --- | --- | --- | :---: | :---: |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/26R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/26S?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| **Meow** | Software Engineer 🛂 | New York, NY | <a href="https://go.vansh.nyc/26V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **ION Group** | New Grad 2027: Software Developer, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26G?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **ION Group** | New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Cortex by Palo Alto Networks** | DevOps Engineer, Prisma AIRS (NetSec) 🛂 | Karnataka, IN | <a href="https://go.vansh.nyc/26I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
@@ -191,7 +192,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Scout AI** | New Grad 2027: Software Engineer, Core Systems | Sunnyvale, CA | <a href="https://go.vansh.nyc/1K4?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | **M&T Bank** | New Grad 2027: Technology Development Program - Software Engineering (Commercial Application Development) | Buffalo, NY | <a href="https://go.vansh.nyc/1Lm?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | **M&T Bank** | New Grad 2027: Technology Development Program - Software Engineering (AI & Engineering Platforms) | Buffalo, NY | <a href="https://go.vansh.nyc/1Ln?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
-| **XPENG Motors** | New Grad: Software Engineer - Computing Platform | Santa Clara, CA | <a href="https://go.vansh.nyc/1Jt?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | **Veeva Systems** | New Grad 2027: Associate Software Engineer 🛂 | Raleigh, NC | <a href="https://go.vansh.nyc/1IJ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | **Two Sigma** | Quantitative Trader | New York, NY | <a href="https://go.vansh.nyc/1JI?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | **Parallel Web Systems** | Software Engineer - Developer Experience | Palo Alto, CA</br>San Francisco, CA</br>New York, NY | <a href="https://go.vansh.nyc/1JH?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
@@ -950,6 +950,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Raytheon Technologies** | Full Stack Software Engineer I 🇺🇸 | San Diego, CA | 🔒 | Nov 30 |
 | **Bank of Montreal** | New Grad: Software Developer | Berkeley Heights, NJ | 🔒 | Nov 28 |
 | **Адамант Про** | Junior+ Developer | Remote | 🔒 | Nov 27 |
+| **XPENG Motors** | New Grad: Software Engineer - Computing Platform | Santa Clara, CA | 🔒 | Nov 25 |
 | **Nimble Storage** | Embedded Software Developer | Spring, TX | 🔒 | Nov 25 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Ashburn, VA | 🔒 | Nov 25 |
 | **Genpact** | Developer, Enterprise Applications | Phoenix, AZ | 🔒 | Nov 25 |
