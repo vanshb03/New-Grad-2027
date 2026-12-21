@@ -13914,13 +13914,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1760650536,
+        "date_updated": 1797877182,
         "url": "https://go.vansh.nyc/vN",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Apten",
         "title": "Software Engineer (Full Stack)",
         "source": "vanshb03",
