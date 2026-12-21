@@ -41587,5 +41587,42 @@
         "date_posted": 1797811200,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797896915,
+        "url": "https://go.vansh.nyc/276",
+        "locations": [
+            "Manalapan Township, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Fit Franchise Brands",
+        "title": "AI & Systems Integration Coordinator",
+        "source": "vanshb03",
+        "id": "ae528324-661c-4d3c-adba-70bd59ef5a27",
+        "date_posted": 1797894648,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797896915,
+        "url": "https://go.vansh.nyc/277",
+        "locations": [
+            "Philadelphia, PA",
+            "Richmond, VA",
+            "Charlotte, NC",
+            "Columbus, OH",
+            "Denver, CO",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "CapTech Consulting",
+        "title": "New Grad 2027: Data Engineering Associate Consultant",
+        "source": "vanshb03",
+        "id": "78e4b0ae-ace7-48ad-9d0e-5178bb198b2a",
+        "date_posted": 1797882889,
+        "company_url": "",
+        "is_visible": true
     }
 ]
