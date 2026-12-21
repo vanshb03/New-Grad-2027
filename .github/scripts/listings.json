@@ -41422,5 +41422,21 @@
         "date_posted": 1797704476,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797816009,
+        "url": "https://go.vansh.nyc/26A",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Actively AI",
+        "title": "New Grad: Applied Research Engineer",
+        "source": "vanshb03",
+        "id": "8aaab31b-e87e-4b2f-bb7a-dab6bd09f636",
+        "date_posted": 1797797603,
+        "company_url": "",
+        "is_visible": true
     }
 ]
