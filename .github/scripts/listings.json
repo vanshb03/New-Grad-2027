@@ -25021,13 +25021,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793063868,
+        "date_updated": 1797880822,
         "url": "https://go.vansh.nyc/Tw",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ellipsis Labs",
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
