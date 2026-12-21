@@ -644,7 +644,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Fortinet** | New Grad: Verification Engineer 🛂 | Sunnyvale, CA | <a href="https://go.vansh.nyc/TT?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Fortinet** | New Grad: AI Automation Engineer 🛂 | Sunnyvale, CA | <a href="https://go.vansh.nyc/Uw?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Five Rings** | New Grad 2027: Quantitative Trader | New York, NY | <a href="https://go.vansh.nyc/Uf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
-| **Ellipsis Labs** | New Grad 2027: Software Engineer | New York, NY | <a href="https://go.vansh.nyc/Tw?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **DV Trading** | New Grad 2027: Software Engineer, DV Commodities | New York, NY | <a href="https://go.vansh.nyc/Ud?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **Chicago Trading Company** | New Grad 2027: Associate Engineer | Chicago, IL</br>New York, NY | <a href="https://go.vansh.nyc/Ut?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | **C3.ai** | New Grad: Forward Deployed Engineer - Federal 🇺🇸 | Tysons, VA | <a href="https://go.vansh.nyc/1u6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
@@ -1297,6 +1296,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Junior AI Platform Engineer | Laurel, MD | 🔒 | Oct 19 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Data Scientist; Computer Scientist; Engineer - Decision Systems | Laurel, MD | 🔒 | Oct 19 |
 | **Honeywell** | New Grad 2027: Future IT Leaders 🛂 | Atlanta, GA</br>Charlotte, NC | 🔒 | Oct 19 |
+| **Ellipsis Labs** | New Grad 2027: Software Engineer | New York, NY | 🔒 | Oct 19 |
 | **Belvedere Trading** | New Grad 2027: Quantitative Trader | Chicago, IL | 🔒 | Oct 19 |
 | **Applied Intuition** | New Grad 2027: Embedded Software Engineer | Sunnyvale, CA | 🔒 | Oct 19 |
 | **Applied Intuition** | New Grad 2027: Research Engineer (Master's) | Sunnyvale, CA | 🔒 | Oct 19 |
