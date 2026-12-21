@@ -832,7 +832,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Revionics** | New Grad: Machine Learning Engineer | Austin, TX</br>Atlanta, GA | <a href="https://go.vansh.nyc/wq?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Claim Health (X25)** | Founding Engineer | New York, NY | <a href="https://go.vansh.nyc/wb?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Anthrogen** | Member of Technical Staff 🇺🇸 | San Francisco, CA | <a href="https://go.vansh.nyc/wf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
-| **Apten** | Software Engineer (Full Stack) 🇺🇸 | San Francisco, CA | <a href="https://go.vansh.nyc/vN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 16 |
 | **Uneekor** | Software Quality Assurance Engineer | Dallas, TX | <a href="https://go.vansh.nyc/v8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 11 |
 | **Tesla** | Machine Learning Infrastructure Simulation Engineer, Optimus | Palo Alto, CA | <a href="https://go.vansh.nyc/uL?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 06 |
 | **DoorDash** | New Grad: Software Engineer I | <details><summary>**5 locations**</summary>New York, NY</br>San Francisco, CA</br>Los Angeles, CA</br>Seattle, WA</br>Sunnyvale, CA</details> | <a href="https://go.vansh.nyc/uG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 06 |
@@ -1725,6 +1724,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Google** | Software Engineer II, Early Career, Google Cloud AI Catalyst Program | Sunnyvale, CA</br>Kirkland, WA</br>Seattle, WA | 🔒 | Oct 16 |
 | **Dagster Labs** | New Grad 2025: Software Engineer | San Francisco, CA | 🔒 | Oct 16 |
 | **Corgi** | Full Stack Engineer | Atlanta, GA | 🔒 | Oct 16 |
+| **Apten** | Software Engineer (Full Stack) 🇺🇸 | San Francisco, CA | 🔒 | Oct 16 |
 | **The Boeing Company** | Entry Level Software Engineer | Oklahoma City, OK | 🔒 | Oct 14 |
 | **Tesla** | Verification Infrastructure & DevOps Engineer, AI Hardware | Austin, TX</br>Palo Alto, CA | 🔒 | Oct 14 |
 | **Tesla** | Infrastructure & DevOps Engineer, AI Hardware | Austin, TX</br>Palo Alto, CA | 🔒 | Oct 14 |
