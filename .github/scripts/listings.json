@@ -21601,13 +21601,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023323,
+        "date_updated": 1797879029,
         "url": "https://go.vansh.nyc/Kh",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Meow",
         "title": "Software Engineer",
         "source": "vanshb03",
