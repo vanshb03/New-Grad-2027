@@ -41672,5 +41672,21 @@
         "date_posted": 1797972285,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797977873,
+        "url": "https://go.vansh.nyc/27F",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad 2027: Software Development Engineer, AWS Data Services",
+        "source": "vanshb03",
+        "id": "0a0951cd-928f-4435-ab64-1fc6aafa335a",
+        "date_posted": 1797977742,
+        "company_url": "",
+        "is_visible": true
     }
 ]
