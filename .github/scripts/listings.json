@@ -31000,13 +31000,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793629207,
+        "date_updated": 1797952769,
         "url": "https://go.vansh.nyc/19f",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ambral",
         "title": "New Grad: Member of Technical Staff",
         "source": "vanshb03",
