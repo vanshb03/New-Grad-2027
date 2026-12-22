@@ -36948,13 +36948,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795206180,
+        "date_updated": 1797979841,
         "url": "https://go.vansh.nyc/1EW",
         "locations": [
             "Vandalia, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Logan A/C & Heat Services",
         "title": "Junior Business Systems & Automation Developer",
         "source": "vanshb03",
