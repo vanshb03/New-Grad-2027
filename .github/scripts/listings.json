@@ -41624,5 +41624,21 @@
         "date_posted": 1797882889,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797950841,
+        "url": "https://go.vansh.nyc/27q",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: System Software Engineer",
+        "source": "vanshb03",
+        "id": "fa747a7a-4e5d-47d4-9940-e2650be7b647",
+        "date_posted": 1797950704,
+        "company_url": "",
+        "is_visible": true
     }
 ]
