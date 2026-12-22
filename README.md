@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **NVIDIA** | New Grad 2027: System Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/27q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Texas A&M University - College Station** | Software Applications Developer 1 | College Station, TX | <a href="https://go.vansh.nyc/270?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/26R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/26S?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
