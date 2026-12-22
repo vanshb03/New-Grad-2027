@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | --- | --- | --- | :---: | :---: |
 | **United Mailing Services** | Data Analyst | Brookfield, WI | <a href="https://go.vansh.nyc/27w?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **NVIDIA** | New Grad 2027: System Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/27q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
+| **Fortinet** | Software Engineer 🛂 | Sunnyvale, CA | <a href="https://go.vansh.nyc/27z?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Texas A&M University - College Station** | Software Applications Developer 1 | College Station, TX | <a href="https://go.vansh.nyc/270?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Meow** | Software Engineer 🛂 | New York, NY | <a href="https://go.vansh.nyc/26V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **ION Group** | New Grad 2027: Software Developer, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26G?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
