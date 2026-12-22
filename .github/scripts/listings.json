@@ -41488,13 +41488,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797884229,
+        "date_updated": 1797956391,
         "url": "https://go.vansh.nyc/26R",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "tastytrade",
         "title": "Junior Software Engineer",
         "source": "vanshb03",
@@ -41504,13 +41504,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797884229,
+        "date_updated": 1797956391,
         "url": "https://go.vansh.nyc/26S",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Tastylive",
         "title": "Junior Software Engineer",
         "source": "vanshb03",
