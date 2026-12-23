@@ -21729,13 +21729,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023323,
+        "date_updated": 1798062553,
         "url": "https://go.vansh.nyc/Kp",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Akuna Capital University",
         "title": "New Grad 2027: Junior Quantitative Researcher",
         "source": "vanshb03",
