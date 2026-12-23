@@ -44,6 +44,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Lacework** | DevOps Developer | Burnaby, Canada | <a href="https://go.vansh.nyc/286?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **InstaLILY** | Software Engineer 1 | Toronto, Canada | <a href="https://go.vansh.nyc/24b?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Roblox** | Software Engineer, Rendering | Vancouver, Canada | <a href="https://go.vansh.nyc/21L?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Amplitude** | Software Engineer 1, Session Replay Infrastructure | Vancouver, Canada | <a href="https://go.vansh.nyc/20j?s=B"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
