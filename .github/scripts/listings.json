@@ -40994,13 +40994,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797537125,
+        "date_updated": 1797991803,
         "url": "https://go.vansh.nyc/23R",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Triumph Labs",
         "title": "Data Engineer",
         "source": "vanshb03",
