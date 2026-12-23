@@ -41,6 +41,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **NVIDIA** | New Grad 2027: Software Engineer, Full Stack | Santa Clara, CA | <a href="https://go.vansh.nyc/27W?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| **Zendrop** | AI-First Fullstack Developer 🛂 | West Palm Beach, FL | <a href="https://go.vansh.nyc/27V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **United Mailing Services** | Data Analyst | Brookfield, WI | <a href="https://go.vansh.nyc/27w?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **NVIDIA** | New Grad 2027: System Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/27q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Fortinet** | Software Engineer 🛂 | Sunnyvale, CA | <a href="https://go.vansh.nyc/27z?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
