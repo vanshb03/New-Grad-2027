@@ -41785,5 +41785,86 @@
         "date_posted": 1797959426,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798057031,
+        "url": "https://go.vansh.nyc/28j",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cognitiv",
+        "title": "New Grad 2027: Machine Learning Engineer, Features",
+        "source": "vanshb03",
+        "id": "51f11741-097e-4689-8c33-6ff53b1b29b6",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798057031,
+        "url": "https://go.vansh.nyc/28k",
+        "locations": [
+            "Remote"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "neurohire.ai",
+        "title": "Full Stack Developer (Master's)",
+        "source": "vanshb03",
+        "id": "b7315ddd-8f5d-4b4c-94a3-a91255f1ca7a",
+        "date_posted": 1798055645,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798057031,
+        "url": "https://go.vansh.nyc/28l",
+        "locations": [
+            "San Francisco, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Databricks",
+        "title": "New Grad: AI Forward Deployed Engineer",
+        "source": "vanshb03",
+        "id": "79f73be8-7fc0-447f-92c4-a1cd19025aa5",
+        "date_posted": 1798051363,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798057031,
+        "url": "https://go.vansh.nyc/28m",
+        "locations": [
+            "Golden, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PlanetiQ",
+        "title": "Embedded Software Engineer",
+        "source": "vanshb03",
+        "id": "db7b710c-03b9-41c3-ac88-47a945abd884",
+        "date_posted": 1798056880,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798057031,
+        "url": "https://go.vansh.nyc/28n",
+        "locations": [
+            "Golden, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PlanetiQ",
+        "title": "Full-Stack Software Engineer",
+        "source": "vanshb03",
+        "id": "f7893bc5-0b29-4605-b6f6-5af76116cd9b",
+        "date_posted": 1798056880,
+        "company_url": "",
+        "is_visible": true
     }
 ]
