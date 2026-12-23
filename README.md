@@ -72,7 +72,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Fortinet** | Software Engineer – Cloud Platform (FortiSIEM) 🛂 | Santa Clara, CA | <a href="https://go.vansh.nyc/25d?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Canonical** | New Grad 2027: Graduate Software Engineer - Open Source and Linux | Remote | <a href="https://go.vansh.nyc/24X?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Amazon** | New Grad: Software Development Engineer, Product Knowledge Store | Seattle, WA | <a href="https://go.vansh.nyc/25J?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| **Triumph Labs** | Data Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/23R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Symbotic** | New Grad: Software Engineer, Integrated Testing | Wilmington, MA | <a href="https://go.vansh.nyc/23D?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **NVIDIA** | New Grad 2027: Software Verification Engineer | Westford, MA | <a href="https://go.vansh.nyc/23Y?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Nabors** | ACE - Software Developer (IT AI Center of Excellence) | Houston, TX | <a href="https://go.vansh.nyc/24Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
@@ -925,6 +924,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **tastytrade** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Smartodds** | Quant Developer, Quant Research & Execution | Remote | 🔒 | Dec 20 |
+| **Triumph Labs** | Data Engineer | San Francisco, CA | 🔒 | Dec 17 |
 | **McDonald's Corporation** | Software Engineer 1 | Chicago, IL | 🔒 | Dec 16 |
 | **Super Micro Computer** | Software Engineer - Switch Design | San Jose, CA | 🔒 | Dec 15 |
 | **Peraton** | Physical Scientist/Software Developer 🇺🇸 | John C. Stennis Space Center, MS | 🔒 | Dec 15 |
