@@ -33307,13 +33307,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794255172,
+        "date_updated": 1798042950,
         "url": "https://go.vansh.nyc/1p5",
         "locations": [
             "Washington, DC"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "F7d8749a 72d6 407c Bf98 292ea630c73a",
         "title": "New Grad 2027: Engineer I, Software - Perception",
         "source": "vanshb03",
@@ -36640,13 +36640,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795132466,
+        "date_updated": 1798042950,
         "url": "https://go.vansh.nyc/1DD",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "neurohire.ai",
         "title": "Forward Deployed Engineer (Master's)",
         "source": "vanshb03",
