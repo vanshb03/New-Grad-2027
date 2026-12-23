@@ -48,6 +48,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Databricks** | New Grad: AI Forward Deployed Engineer | San Francisco, CA</br>New York, NY | <a href="https://go.vansh.nyc/28l?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **Cognitiv** | New Grad 2027: Machine Learning Engineer, Features | San Mateo, CA | <a href="https://go.vansh.nyc/28j?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **Zendrop** | AI-First Fullstack Developer 🛂 | West Palm Beach, FL | <a href="https://go.vansh.nyc/27V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
+| **Westinghouse Electric Company** | New Grad 2027: Business Systems and Tools Specialist, Leadership Development Program | Cranberry Township, PA | <a href="https://go.vansh.nyc/28C?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **United Mailing Services** | Data Analyst | Brookfield, WI | <a href="https://go.vansh.nyc/27w?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Teradyne** | Software Engineer | Agoura Hills, CA | <a href="https://go.vansh.nyc/28e?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **NVIDIA** | New Grad 2027: System Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/27q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
