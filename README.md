@@ -44,7 +44,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **NVIDIA** | New Grad 2027: Software Engineer, Full Stack | Santa Clara, CA | <a href="https://go.vansh.nyc/27W?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **Zendrop** | AI-First Fullstack Developer 🛂 | West Palm Beach, FL | <a href="https://go.vansh.nyc/27V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **United Mailing Services** | Data Analyst | Brookfield, WI | <a href="https://go.vansh.nyc/27w?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
+| **Teradyne** | Software Engineer | Agoura Hills, CA | <a href="https://go.vansh.nyc/28e?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **NVIDIA** | New Grad 2027: System Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/27q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
+| **HII** | Software Engineer, Associate | Benjamin Franklin Dr, MD | <a href="https://go.vansh.nyc/28d?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Fortinet** | Software Engineer 🛂 | Sunnyvale, CA | <a href="https://go.vansh.nyc/27z?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Amazon** | New Grad 2027: Software Development Engineer, AWS Data Services | Seattle, WA | <a href="https://go.vansh.nyc/27F?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Trane Technologies** | New Grad 2027: Accelerated Development Program – AI & Analytics 🛂 | Davidson, NC</br>Minneapolis, MN | <a href="https://go.vansh.nyc/27P?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
