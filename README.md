@@ -41,7 +41,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **PlanetiQ** | Embedded Software Engineer | Golden, CO | <a href="https://go.vansh.nyc/28m?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| **PlanetiQ** | Full-Stack Software Engineer | Golden, CO | <a href="https://go.vansh.nyc/28n?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **NVIDIA** | New Grad 2027: Software Engineer, Full Stack | Santa Clara, CA | <a href="https://go.vansh.nyc/27W?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| **neurohire.ai** | Full Stack Developer (Master's) | Remote | <a href="https://go.vansh.nyc/28k?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| **Databricks** | New Grad: AI Forward Deployed Engineer | San Francisco, CA</br>New York, NY | <a href="https://go.vansh.nyc/28l?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| **Cognitiv** | New Grad 2027: Machine Learning Engineer, Features | San Mateo, CA | <a href="https://go.vansh.nyc/28j?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **Zendrop** | AI-First Fullstack Developer 🛂 | West Palm Beach, FL | <a href="https://go.vansh.nyc/27V?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **United Mailing Services** | Data Analyst | Brookfield, WI | <a href="https://go.vansh.nyc/27w?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | **Teradyne** | Software Engineer | Agoura Hills, CA | <a href="https://go.vansh.nyc/28e?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
