@@ -41882,5 +41882,21 @@
         "date_posted": 1797897600,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798069745,
+        "url": "https://go.vansh.nyc/28F",
+        "locations": [
+            "Folsom, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "GPU Software Development Engineer",
+        "source": "vanshb03",
+        "id": "e40fabff-9a4b-4580-a968-ac02aa6f74da",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
