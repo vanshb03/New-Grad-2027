@@ -41705,5 +41705,37 @@
         "date_posted": 1797864852,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1797987033,
+        "url": "https://go.vansh.nyc/27V",
+        "locations": [
+            "West Palm Beach, FL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Zendrop",
+        "title": "AI-First Fullstack Developer",
+        "source": "vanshb03",
+        "id": "06652503-6c73-4fef-9d05-35eb3204f1cf",
+        "date_posted": 1797983988,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1797987033,
+        "url": "https://go.vansh.nyc/27W",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "New Grad 2027: Software Engineer, Full Stack",
+        "source": "vanshb03",
+        "id": "2b786256-e539-48a3-b09a-b397c745e4b9",
+        "date_posted": 1797986774,
+        "company_url": "",
+        "is_visible": true
     }
 ]
