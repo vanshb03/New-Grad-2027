@@ -41753,5 +41753,37 @@
         "date_posted": 1798025624,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798049831,
+        "url": "https://go.vansh.nyc/28d",
+        "locations": [
+            "Benjamin Franklin Dr, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HII",
+        "title": "Software Engineer, Associate",
+        "source": "vanshb03",
+        "id": "ef48297e-5bc4-49c8-83b4-5c2ab8bffcc7",
+        "date_posted": 1797943661,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798049831,
+        "url": "https://go.vansh.nyc/28e",
+        "locations": [
+            "Agoura Hills, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "da8f3093-a02d-47b9-b9d5-1b023f2d7b61",
+        "date_posted": 1797959426,
+        "company_url": "",
+        "is_visible": true
     }
 ]
