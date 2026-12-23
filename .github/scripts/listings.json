@@ -22284,13 +22284,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023324,
+        "date_updated": 1798040951,
         "url": "https://go.vansh.nyc/KX",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Authentic",
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
@@ -37062,13 +37062,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795219013,
+        "date_updated": 1798040951,
         "url": "https://go.vansh.nyc/1Fn",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "neurohire.ai",
         "title": "Python Developer (Master's)",
         "source": "vanshb03",
