@@ -39066,13 +39066,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796282003,
+        "date_updated": 1798078896,
         "url": "https://go.vansh.nyc/1PV",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Quora",
         "title": "New Grad: Full Stack Software Engineer",
         "source": "vanshb03",
