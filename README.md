@@ -174,7 +174,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Amazon** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | <a href="https://go.vansh.nyc/1SG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **10 NetScout** | Software Development Engineer (Master's) | – Westford, MA | <a href="https://go.vansh.nyc/1Ti?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | **Relativity Space** | Software Engineer I | Long Beach, CA | <a href="https://go.vansh.nyc/1RN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
-| **Quora** | New Grad: Full Stack Software Engineer | Remote | <a href="https://go.vansh.nyc/1PV?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **PayPal** | New Grad 2027: Machine Learning Engineer | San Jose, CA | <a href="https://go.vansh.nyc/1RZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Oracle** | Site Reliability Engineer 1 | Nashville, TN | <a href="https://go.vansh.nyc/1TG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **neurohire.ai** | Data Analyst (Master's) | Remote | <a href="https://go.vansh.nyc/1RD?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
@@ -948,6 +947,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **WSP** | Data Science | San Francisco, CA | 🔒 | Dec 07 |
 | **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
+| **Quora** | New Grad: Full Stack Software Engineer | Remote | 🔒 | Dec 03 |
 | **Pelico** | Fullstack Software Engineer, ADK | Boston, MA | 🔒 | Dec 03 |
 | **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | 🔒 | Dec 03 |
 | **Udig** | Associate Consultant, Software Engineering | Nashville, TN</br>Richmond, VA | 🔒 | Dec 02 |
