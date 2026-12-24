@@ -41898,5 +41898,21 @@
         "date_posted": 1797984000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798141556,
+        "url": "https://go.vansh.nyc/28W",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning",
+        "source": "vanshb03",
+        "id": "8482c110-98f3-4730-88a3-96768eb6e228",
+        "date_posted": 1798141404,
+        "company_url": "",
+        "is_visible": true
     }
 ]
