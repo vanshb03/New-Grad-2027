@@ -41914,5 +41914,21 @@
         "date_posted": 1798141404,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798143527,
+        "url": "https://go.vansh.nyc/28Z",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Electronic Arts",
+        "title": "New Grad 2027: Software Engineer Academy",
+        "source": "vanshb03",
+        "id": "0a7d38bd-5261-4940-a95b-d871b8dae125",
+        "date_posted": 1798140768,
+        "company_url": "",
+        "is_visible": true
     }
 ]
