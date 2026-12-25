@@ -41967,5 +41967,21 @@
         "date_posted": 1797626421,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798229850,
+        "url": "https://go.vansh.nyc/29Q",
+        "locations": [
+            "Mt Laurel Township, NJ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer - Modeling & Simulation, RMS Core (Master's)",
+        "source": "vanshb03",
+        "id": "52a51c71-f376-4709-8c23-5a24c9a28768",
+        "date_posted": 1798228596,
+        "company_url": "",
+        "is_visible": true
     }
 ]
