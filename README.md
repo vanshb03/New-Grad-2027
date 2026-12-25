@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Lockheed Martin** | Software Engineer - Modeling & Simulation, RMS Core (Master's) 🇺🇸 | Mt Laurel Township, NJ | <a href="https://go.vansh.nyc/29Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | **Amazon** | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning | Seattle, WA | <a href="https://go.vansh.nyc/28W?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | **PlanetiQ** | Embedded Software Engineer | Golden, CO | <a href="https://go.vansh.nyc/28m?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | **PlanetiQ** | Full-Stack Software Engineer | Golden, CO | <a href="https://go.vansh.nyc/28n?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
