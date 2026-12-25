@@ -37044,7 +37044,7 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795219013,
+        "date_updated": 1798159819,
         "url": "https://go.vansh.nyc/1Fm",
         "locations": [
             "Seattle, WA",
@@ -37052,7 +37052,7 @@
             "Cupertino, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Apple",
         "title": "New Grad 2027: Engineer - Evolve - An Apple Services Rotation Program",
         "source": "vanshb03",
@@ -38212,7 +38212,7 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795684907,
+        "date_updated": 1798159819,
         "url": "https://go.vansh.nyc/1Kc",
         "locations": [
             "Cupertino, CA",
@@ -38220,7 +38220,7 @@
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Apple",
         "title": "New Grad 2027: Engineer Evolve Services Rotation Program",
         "source": "vanshb03",
