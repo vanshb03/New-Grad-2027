@@ -41930,5 +41930,26 @@
         "date_posted": 1798140768,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798217183,
+        "url": "https://go.vansh.nyc/29s",
+        "locations": [
+            "Toronto, Canada",
+            "Calgary, Canada",
+            "Oakville, Canada",
+            "Ottawa, Canada",
+            "Vancouver, Canada",
+            "Halifax Regional Municipality, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BDO Canada",
+        "title": "New Grad: Business Analyst, Data & Analytics",
+        "source": "vanshb03",
+        "id": "9d1d3976-f964-4311-8617-be78953adcc7",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
