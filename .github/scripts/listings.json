@@ -42063,5 +42063,21 @@
         "date_posted": 1798282955,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798305502,
+        "url": "https://go.vansh.nyc/2aN",
+        "locations": [
+            "Agoura Hills, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "New Grad: Hardware Verification Engineer",
+        "source": "vanshb03",
+        "id": "4e3405ad-2376-4c39-bc4f-ee77b860f47c",
+        "date_posted": 1798298523,
+        "company_url": "",
+        "is_visible": true
     }
 ]
