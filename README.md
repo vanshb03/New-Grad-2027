@@ -41,6 +41,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Teradyne** | New Grad: Hardware Verification Engineer | Agoura Hills, CA | <a href="https://go.vansh.nyc/2aN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analysts 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ax?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analyst 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ay?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Software Engineer 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2az?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
