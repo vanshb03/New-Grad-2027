@@ -34579,13 +34579,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794409941,
+        "date_updated": 1798291283,
         "url": "https://go.vansh.nyc/1uE",
         "locations": [
             "Hudson, NH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "BAE Systems",
         "title": "New Grad 2027: Software Engineer",
         "source": "vanshb03",
@@ -41981,6 +41981,86 @@
         "source": "vanshb03",
         "id": "52a51c71-f376-4709-8c23-5a24c9a28768",
         "date_posted": 1798228596,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798291122,
+        "url": "https://go.vansh.nyc/2ax",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Data Analysts",
+        "source": "vanshb03",
+        "id": "73761297-cca6-4270-b775-824db8024ec5",
+        "date_posted": 1798280607,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798291122,
+        "url": "https://go.vansh.nyc/2ay",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Data Analyst",
+        "source": "vanshb03",
+        "id": "b9cdaba6-8c99-40a6-a878-c844f9053c6a",
+        "date_posted": 1798280609,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798291122,
+        "url": "https://go.vansh.nyc/2az",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "e7658413-1c44-47c6-9c52-8362b67a4b07",
+        "date_posted": 1798280609,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798291122,
+        "url": "https://go.vansh.nyc/2aA",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Huntington Ingalls Industries",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "9a815a51-7227-4316-a588-da1c8910f798",
+        "date_posted": 1798282962,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798291122,
+        "url": "https://go.vansh.nyc/2aB",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Huntington Ingalls Industries",
+        "title": "Associate Software Engineer",
+        "source": "vanshb03",
+        "id": "53dfd7e8-f3c1-4c79-90d4-82c5224f11fd",
+        "date_posted": 1798282955,
         "company_url": "",
         "is_visible": true
     }
