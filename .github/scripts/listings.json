@@ -42079,5 +42079,37 @@
         "date_posted": 1798298523,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798334199,
+        "url": "https://go.vansh.nyc/2b3",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Clera",
+        "title": "Founding Member of Technical Staff, Research Engineer, Pre-training",
+        "source": "vanshb03",
+        "id": "43c1cf5e-d82d-4d66-a00f-ccf74933bcaf",
+        "date_posted": 1798243200,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798334199,
+        "url": "https://go.vansh.nyc/2b4",
+        "locations": [
+            "Sunrise, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "OpenBots",
+        "title": "Junior AI Engineer",
+        "source": "vanshb03",
+        "id": "e834c7ea-fa90-47b3-bf3c-b6849be889e2",
+        "date_posted": 1798330520,
+        "company_url": "",
+        "is_visible": true
     }
 ]
