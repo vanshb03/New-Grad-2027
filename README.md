@@ -41,12 +41,14 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **OpenBots** | Junior AI Engineer | Sunrise, FL | <a href="https://go.vansh.nyc/2b4?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | **Teradyne** | New Grad: Hardware Verification Engineer | Agoura Hills, CA | <a href="https://go.vansh.nyc/2aN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analysts 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ax?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analyst 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ay?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Software Engineer 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2az?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Software Engineer | Annapolis Junction, MD | <a href="https://go.vansh.nyc/2aA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | <a href="https://go.vansh.nyc/2aB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| **Clera** | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA | <a href="https://go.vansh.nyc/2b3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Lockheed Martin** | Software Engineer - Modeling & Simulation, RMS Core (Master's) 🇺🇸 | Mt Laurel Township, NJ | <a href="https://go.vansh.nyc/29Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | **Amazon** | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning | Seattle, WA | <a href="https://go.vansh.nyc/28W?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | **PlanetiQ** | Embedded Software Engineer | Golden, CO | <a href="https://go.vansh.nyc/28m?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
