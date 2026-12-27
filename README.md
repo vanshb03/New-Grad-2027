@@ -46,7 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **MIT Lincoln Laboratory** | Data Analysts 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ax?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analyst 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ay?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Software Engineer 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2az?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
-| **Huntington Ingalls Industries** | Software Test Engineer, Associate | Md, MD | <a href="https://go.vansh.nyc/2bf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| **Huntington Ingalls Industries** | Software Test Engineer, Associate | Columbia, MD | <a href="https://go.vansh.nyc/2bf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Software Engineer | Annapolis Junction, MD | <a href="https://go.vansh.nyc/2aA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | <a href="https://go.vansh.nyc/2aB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Clera** | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA | <a href="https://go.vansh.nyc/2b3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
