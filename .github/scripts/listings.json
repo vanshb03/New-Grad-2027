@@ -42111,5 +42111,21 @@
         "date_posted": 1798330520,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798362967,
+        "url": "https://go.vansh.nyc/2b8",
+        "locations": [
+            "Arlington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Leader Bank",
+        "title": "AI & Automation Engineer",
+        "source": "vanshb03",
+        "id": "fd3b31b8-9815-43eb-848c-e6a4355b9a5a",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true
     }
 ]
