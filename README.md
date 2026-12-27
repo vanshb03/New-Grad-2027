@@ -97,6 +97,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Nabors** | ACE - Software Developer (IT AI Center of Excellence) | Houston, TX | <a href="https://go.vansh.nyc/24Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Micron Technology** | AI Engineer | Boise, ID | <a href="https://go.vansh.nyc/25e?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Marmon Holdings** | Engineering Trainee | Karnataka, IN | <a href="https://go.vansh.nyc/24I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| **Leader Bank** | AI & Automation Engineer | Arlington, MA | <a href="https://go.vansh.nyc/2b8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **Goaly** | New Grad: AI Infra Engineer | Palo Alto, CA | <a href="https://go.vansh.nyc/246?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **EXL** | Junior Software Developer | Remote | <a href="https://go.vansh.nyc/23Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | **City of New York** | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | Long Island City, NY | <a href="https://go.vansh.nyc/24P?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
