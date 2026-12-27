@@ -42127,5 +42127,21 @@
         "date_posted": 1797465600,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798391787,
+        "url": "https://go.vansh.nyc/2bf",
+        "locations": [
+            "Md, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Huntington Ingalls Industries",
+        "title": "Software Test Engineer, Associate",
+        "source": "vanshb03",
+        "id": "7759745a-995c-40eb-bcf4-4e63e2a90869",
+        "date_posted": 1798272000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
