@@ -38502,14 +38502,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1796026539,
+        "date_updated": 1798483777,
         "url": "https://go.vansh.nyc/1Md",
         "locations": [
             "Washington, DC",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Perplexity AI",
         "title": "Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives",
         "source": "vanshb03",
