@@ -42191,5 +42191,21 @@
         "date_posted": 1798416000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798489051,
+        "url": "https://go.vansh.nyc/2bP",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Infineon Technologies",
+        "title": "Digital Design Engineer",
+        "source": "vanshb03",
+        "id": "fac92338-8e65-4a32-852b-b5854a9f63b8",
+        "date_posted": 1798487265,
+        "company_url": "",
+        "is_visible": true
     }
 ]
