@@ -41589,13 +41589,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797896915,
+        "date_updated": 1798496300,
         "url": "https://go.vansh.nyc/276",
         "locations": [
             "Manalapan Township, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Fit Franchise Brands",
         "title": "AI & Systems Integration Coordinator",
         "source": "vanshb03",
