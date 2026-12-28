@@ -42207,5 +42207,53 @@
         "date_posted": 1798487265,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798490852,
+        "url": "https://go.vansh.nyc/2bX",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Fiery",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "7b451196-123c-4c48-a2d1-edf602b4604a",
+        "date_posted": 1798488732,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798490852,
+        "url": "https://go.vansh.nyc/2bY",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Fiery",
+        "title": "Software Engineer, Color, RIP & Imaging",
+        "source": "vanshb03",
+        "id": "b13c856b-0de1-4022-8e70-8cc619012c76",
+        "date_posted": 1798488732,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798490852,
+        "url": "https://go.vansh.nyc/2bZ",
+        "locations": [
+            "Miami, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Southern Glazer's Wine & Spirits",
+        "title": "New Grad 2027: NextGen OneTech Program, AI & Data",
+        "source": "vanshb03",
+        "id": "61403b74-5196-4591-82ee-949e1a241eb8",
+        "date_posted": 1798488655,
+        "company_url": "",
+        "is_visible": true
     }
 ]
