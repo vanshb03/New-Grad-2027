@@ -690,7 +690,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Axtria** | New Grad 2027: AI & Data Associate | Berkeley Heights, NJ | <a href="https://go.vansh.nyc/Di?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 13 |
 | **AVEVA** | New Grad 2027: Cloud Operations & Infrastructure Graduate | Lake Forest, CA</br>Scottsdale, AZ | <a href="https://go.vansh.nyc/1um?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 13 |
 | **Astera Labs** | Digital Design Engineer | San Jose, CA | <a href="https://go.vansh.nyc/Do?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 13 |
-| **Motorola Solutions** | Software Test Engineer 🇺🇸 | Los Angeles, CA | <a href="https://go.vansh.nyc/DN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 12 |
 | **Apple** | ASIC Design Engineer, Fabric/Interconnect | Austin, TX</br>Santa Clara, CA | <a href="https://go.vansh.nyc/UI?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 12 |
 | **TikTok** | New Grad 2027: Machine Learning Engineer, Conversational AI | Seattle, WA | <a href="https://go.vansh.nyc/HY?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 09 |
 | **TikTok** | New Grad 2027: Machine Learning Engineer, Conversational AI | San Jose, CA | <a href="https://go.vansh.nyc/HZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 09 |
@@ -1362,6 +1361,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Fiserv** | Android Application Framework Developer - Device Engineering | Sunnyvale, CA | 🔒 | Oct 13 |
 | **CWILL** | AI SEO R&D Trainee - Multiple Teams | Cary, NC | 🔒 | Oct 13 |
 | **CWILL** | Loyalty & Referrals R&D Trainee | Cary, NC | 🔒 | Oct 13 |
+| **Motorola Solutions** | Software Test Engineer 🇺🇸 | Los Angeles, CA | 🔒 | Oct 12 |
 | **General Motors** | New Grad 2027: Semiconductors and Compute Platforms Researcher, SoC/MCU Semiconductor Systems (Master's) | Warren, MI | 🔒 | Oct 12 |
 | **Charter Manufacturing** | New Grad 2027: Digital Rotational Analyst | Mequon, WI | 🔒 | Oct 12 |
 | **Affirm** | New Grad 2027: Software Engineer I, Instruments | Remote | 🔒 | Oct 12 |
