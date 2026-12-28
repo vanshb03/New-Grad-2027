@@ -20418,13 +20418,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793014740,
+        "date_updated": 1798453192,
         "url": "https://go.vansh.nyc/DN",
         "locations": [
             "Los Angeles, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Motorola Solutions",
         "title": "Software Test Engineer",
         "source": "vanshb03",
