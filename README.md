@@ -79,7 +79,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Texas A&M University - College Station** | Software Applications Developer 1 | College Station, TX | <a href="https://go.vansh.nyc/270?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **ION Group** | New Grad 2027: Software Developer, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26G?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **ION Group** | New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | <a href="https://go.vansh.nyc/276?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Cortex by Palo Alto Networks** | DevOps Engineer, Prisma AIRS (NetSec) 🛂 | Karnataka, IN | <a href="https://go.vansh.nyc/26I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **CapTech Consulting** | New Grad 2027: Data Engineering Associate Consultant 🛂 | <details><summary>**6 locations**</summary>Philadelphia, PA</br>Richmond, VA</br>Charlotte, NC</br>Columbus, OH</br>Denver, CO</br>Atlanta, GA</details> | <a href="https://go.vansh.nyc/277?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Parambil** | Forward Deployed Engineer | New York, NY | <a href="https://go.vansh.nyc/26f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
@@ -941,6 +940,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **tastytrade** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Meow** | Software Engineer 🛂 | New York, NY | 🔒 | Dec 21 |
+| **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | 🔒 | Dec 21 |
 | **Smartodds** | Quant Developer, Quant Research & Execution | Remote | 🔒 | Dec 20 |
 | **Triumph Labs** | Data Engineer | San Francisco, CA | 🔒 | Dec 17 |
 | **McDonald's Corporation** | Software Engineer 1 | Chicago, IL | 🔒 | Dec 16 |
