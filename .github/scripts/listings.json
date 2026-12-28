@@ -42143,5 +42143,37 @@
         "date_posted": 1798272000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798420834,
+        "url": "https://go.vansh.nyc/2bl",
+        "locations": [
+            "Richfield, OH"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Great American Insurance Group",
+        "title": "New Grad 2027: Associate Data Scientist",
+        "source": "vanshb03",
+        "id": "eaa646a7-efdb-470f-8731-7f28ec8e65ae",
+        "date_posted": 1798243200,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798420834,
+        "url": "https://go.vansh.nyc/2bm",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Manufacturers and Traders Trust",
+        "title": "New Grad 2027: Technology Development Program, Cloud Platform Engineering",
+        "source": "vanshb03",
+        "id": "27b7b441-aaa1-4320-84de-494c5a23f311",
+        "date_posted": 1798077658,
+        "company_url": "",
+        "is_visible": true
     }
 ]
