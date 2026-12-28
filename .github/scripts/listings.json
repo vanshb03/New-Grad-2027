@@ -42271,5 +42271,21 @@
         "date_posted": 1798416000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798501705,
+        "url": "https://go.vansh.nyc/2c9",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "United Airlines",
+        "title": "Junior Full Stack Developer",
+        "source": "vanshb03",
+        "id": "d907e1fc-6fce-482f-a4c4-f88b487a230b",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
