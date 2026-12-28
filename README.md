@@ -41,8 +41,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Southern Glazer's Wine & Spirits** | New Grad 2027: NextGen OneTech Program, AI & Data | Miami, FL | <a href="https://go.vansh.nyc/2bZ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **Meow** | Software Engineer 🛂 | New York, NY | <a href="https://go.vansh.nyc/2bp?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **Infineon Technologies** | Digital Design Engineer | San Jose, CA | <a href="https://go.vansh.nyc/2bP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| **Fiery** | Software Engineer | Fremont, CA | <a href="https://go.vansh.nyc/2bX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| **Fiery** | Software Engineer, Color, RIP & Imaging | Fremont, CA | <a href="https://go.vansh.nyc/2bY?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **OpenBots** | Junior AI Engineer | Sunrise, FL | <a href="https://go.vansh.nyc/2b4?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | **Teradyne** | New Grad: Hardware Verification Engineer | Agoura Hills, CA | <a href="https://go.vansh.nyc/2aN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analysts 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ax?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
