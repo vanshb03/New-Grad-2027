@@ -42255,5 +42255,21 @@
         "date_posted": 1798488655,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798493885,
+        "url": "https://go.vansh.nyc/2c1",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Symbotic",
+        "title": "New Grad: Software Engineer, Platform",
+        "source": "vanshb03",
+        "id": "5a175b12-b5ee-42b1-a705-512e4ad77c02",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
