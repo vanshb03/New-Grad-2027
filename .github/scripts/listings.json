@@ -42175,5 +42175,21 @@
         "date_posted": 1798077658,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798476375,
+        "url": "https://go.vansh.nyc/2bp",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Meow",
+        "title": "Software Engineer",
+        "source": "vanshb03",
+        "id": "c8fa5574-d3c7-472c-9798-d65e8e15c697",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true
     }
 ]
