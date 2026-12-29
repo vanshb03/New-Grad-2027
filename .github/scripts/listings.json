@@ -42319,5 +42319,21 @@
         "date_posted": 1798508777,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798564557,
+        "url": "https://go.vansh.nyc/2cu",
+        "locations": [
+            "Wake County, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State of North Carolina",
+        "title": "Cloud System Engineer",
+        "source": "vanshb03",
+        "id": "df87928a-13bc-4be1-88c9-b6c6aaa7edff",
+        "date_posted": 1798564383,
+        "company_url": "",
+        "is_visible": true
     }
 ]
