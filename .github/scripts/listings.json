@@ -42387,5 +42387,21 @@
         "date_posted": 1798502400,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798587975,
+        "url": "https://go.vansh.nyc/2cK",
+        "locations": [
+            "Bradenton, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bealls",
+        "title": "AI Specialist",
+        "source": "vanshb03",
+        "id": "74330526-7a3f-4698-ad3d-2dd530472007",
+        "date_posted": 1798585749,
+        "company_url": "",
+        "is_visible": true
     }
 ]
