@@ -42335,5 +42335,25 @@
         "date_posted": 1798564383,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798571298,
+        "url": "https://go.vansh.nyc/2cx",
+        "locations": [
+            "McLean, VA",
+            "Charleston, SC",
+            "Honolulu, HI",
+            "Panama City, FL",
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Booz Allen Hamilton",
+        "title": "New Grad 2027: Systems Engineer",
+        "source": "vanshb03",
+        "id": "600c4aa1-ee93-4379-9569-def862a466dd",
+        "date_posted": 1798479215,
+        "company_url": "",
+        "is_visible": true
     }
 ]
