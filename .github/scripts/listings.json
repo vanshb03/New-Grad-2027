@@ -22183,13 +22183,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023324,
+        "date_updated": 1798577417,
         "url": "https://go.vansh.nyc/KR",
         "locations": [
             "Boise, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clearwater Analytics",
         "title": "Quantitative Financial Analyst 1 (Master's)",
         "source": "vanshb03",
@@ -42369,6 +42369,22 @@
         "source": "vanshb03",
         "id": "09f6e9e5-fd69-492c-a6c7-a3cf778b3acc",
         "date_posted": 1798575249,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798577242,
+        "url": "https://go.vansh.nyc/2cJ",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GlobalFoundries",
+        "title": "New Grad 2027: CPU IP Design Engineer",
+        "source": "vanshb03",
+        "id": "f3e50464-79a2-4bac-bf18-f473bde852e2",
+        "date_posted": 1798502400,
         "company_url": "",
         "is_visible": true
     }
