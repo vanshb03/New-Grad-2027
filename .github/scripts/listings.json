@@ -42129,13 +42129,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798391787,
+        "date_updated": 1798561158,
         "url": "https://go.vansh.nyc/2bf",
         "locations": [
             "Columbia, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Huntington Ingalls Industries",
         "title": "Software Test Engineer, Associate",
         "source": "vanshb03",
