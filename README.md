@@ -55,7 +55,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **MIT Lincoln Laboratory** | Data Analysts 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ax?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Data Analyst 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2ay?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **MIT Lincoln Laboratory** | Software Engineer 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2az?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
-| **Huntington Ingalls Industries** | Software Test Engineer, Associate | Columbia, MD | <a href="https://go.vansh.nyc/2bf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Software Engineer | Annapolis Junction, MD | <a href="https://go.vansh.nyc/2aA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | <a href="https://go.vansh.nyc/2aB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Great American Insurance Group** | New Grad 2027: Associate Data Scientist 🛂 | Richfield, OH | <a href="https://go.vansh.nyc/2bl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
@@ -936,6 +935,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **Huntington Ingalls Industries** | Software Test Engineer, Associate | Columbia, MD | 🔒 | Dec 26 |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Meow** | Software Engineer 🛂 | New York, NY | 🔒 | Dec 21 |
