@@ -42303,5 +42303,21 @@
         "date_posted": 1798491393,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798510980,
+        "url": "https://go.vansh.nyc/2cl",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Treatspace",
+        "title": "Associate Full-Stack Product Engineer",
+        "source": "vanshb03",
+        "id": "96056d6f-7b8e-47b5-8d5f-7f6654e00dc3",
+        "date_posted": 1798508777,
+        "company_url": "",
+        "is_visible": true
     }
 ]
