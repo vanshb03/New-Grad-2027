@@ -19622,13 +19622,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792812025,
+        "date_updated": 1798503595,
         "url": "https://go.vansh.nyc/Bp",
         "locations": [
             "Tampa, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Citi",
         "title": "New Grad 2027: Technology Analyst, Application Development",
         "source": "vanshb03",
@@ -19638,13 +19638,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792812025,
+        "date_updated": 1798503595,
         "url": "https://go.vansh.nyc/Bq",
         "locations": [
             "Irving, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Citi",
         "title": "New Grad 2027: Technology Cyber Security",
         "source": "vanshb03",
@@ -40286,13 +40286,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797028995,
+        "date_updated": 1798503595,
         "url": "https://go.vansh.nyc/1Yu",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Atoms",
         "title": "New Grad: AI Researcher",
         "source": "vanshb03",
