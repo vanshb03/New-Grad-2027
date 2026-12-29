@@ -42287,5 +42287,21 @@
         "date_posted": 1798416000,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798505286,
+        "url": "https://go.vansh.nyc/2cc",
+        "locations": [
+            "Des Moines, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Wellmark",
+        "title": "Data Wrangler",
+        "source": "vanshb03",
+        "id": "537e4ff3-78fc-479a-ad63-799b39c43be6",
+        "date_posted": 1798491393,
+        "company_url": "",
+        "is_visible": true
     }
 ]
