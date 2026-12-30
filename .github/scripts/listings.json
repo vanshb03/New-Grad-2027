@@ -41605,7 +41605,7 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797896915,
+        "date_updated": 1798645669,
         "url": "https://go.vansh.nyc/277",
         "locations": [
             "Philadelphia, PA",
@@ -41616,7 +41616,7 @@
             "Atlanta, GA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "CapTech Consulting",
         "title": "New Grad 2027: Data Engineering Associate Consultant",
         "source": "vanshb03",
