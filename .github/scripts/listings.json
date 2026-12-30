@@ -42483,5 +42483,57 @@
         "date_posted": 1798551564,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798674501,
+        "url": "https://go.vansh.nyc/2dt",
+        "locations": [
+            "McLean, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MITRE",
+        "title": "Modeling and Simulation Engineer - Associate",
+        "source": "vanshb03",
+        "id": "7088629d-8e02-4a22-827d-5466b18ab8ef",
+        "date_posted": 1798672720,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798674501,
+        "url": "https://go.vansh.nyc/2du",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MITRE",
+        "title": "New Grad 2027: Intermediate Complex Systems Modeler (Master's)",
+        "source": "vanshb03",
+        "id": "5780a958-c19f-48f0-9535-e9ed2fff33f6",
+        "date_posted": 1798672717,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798674501,
+        "url": "https://go.vansh.nyc/2dv",
+        "locations": [
+            "Colorado Springs, CO",
+            "McLean, VA",
+            "Bedford, MA",
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MITRE",
+        "title": "Operations Research Analyst",
+        "source": "vanshb03",
+        "id": "49bf6c3b-60f7-4cab-8595-7ba2cd246c76",
+        "date_posted": 1798672723,
+        "company_url": "",
+        "is_visible": true
     }
 ]
