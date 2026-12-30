@@ -42467,5 +42467,21 @@
         "date_posted": 1798643599,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798656457,
+        "url": "https://go.vansh.nyc/2d9",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "UT MD Anderson Cancer Center",
+        "title": "Associate Cybersecurity Analyst",
+        "source": "vanshb03",
+        "id": "9e547055-1ab4-4508-849b-b82ba40d4edc",
+        "date_posted": 1798551564,
+        "company_url": "",
+        "is_visible": true
     }
 ]
