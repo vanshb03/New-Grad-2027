@@ -42403,5 +42403,37 @@
         "date_posted": 1798585749,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798589807,
+        "url": "https://go.vansh.nyc/2cR",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ventura Foods",
+        "title": "Associate AI Engineer",
+        "source": "vanshb03",
+        "id": "04d3139a-61f8-492b-8b87-72eac60328a5",
+        "date_posted": 1798587712,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798589807,
+        "url": "https://go.vansh.nyc/2cS",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Together AI",
+        "title": "New Grad 2027: Software Engineer",
+        "source": "vanshb03",
+        "id": "485784fc-326d-478c-b4b6-bdea28c83383",
+        "date_posted": 1798589608,
+        "company_url": "",
+        "is_visible": true
     }
 ]
