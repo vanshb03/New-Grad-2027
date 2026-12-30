@@ -43,6 +43,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | --- | --- | --- | :---: | :---: |
 | **Together AI** | New Grad 2027: Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/2cS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | **Mujin** | Robotics Software Engineer I, Integration (Master's) | Suwanee, GA | <a href="https://go.vansh.nyc/2d8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| **MITRE** | Modeling and Simulation Engineer - Associate 🇺🇸 | McLean, VA | <a href="https://go.vansh.nyc/2dt?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| **MITRE** | New Grad 2027: Intermediate Complex Systems Modeler (Master's) 🇺🇸 | McLean, VA</br>Bedford, MA | <a href="https://go.vansh.nyc/2du?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| **MITRE** | Operations Research Analyst 🇺🇸 | <details><summary>**4 locations**</summary>Colorado Springs, CO</br>McLean, VA</br>Bedford, MA</br>Huntsville, AL</details> | <a href="https://go.vansh.nyc/2dv?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | **UT MD Anderson Cancer Center** | Associate Cybersecurity Analyst | Houston, TX | <a href="https://go.vansh.nyc/2d9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer - AI-Forward | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
