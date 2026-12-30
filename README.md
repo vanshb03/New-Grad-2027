@@ -41,6 +41,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Together AI** | New Grad 2027: Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/2cS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| **Ventura Foods** | Associate AI Engineer | Irvine, CA | <a href="https://go.vansh.nyc/2cR?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer - AI-Forward | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **State of North Carolina** | Cloud System Engineer | Wake County, NC | <a href="https://go.vansh.nyc/2cu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
