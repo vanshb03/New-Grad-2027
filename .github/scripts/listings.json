@@ -42389,13 +42389,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798587975,
+        "date_updated": 1798643914,
         "url": "https://go.vansh.nyc/2cK",
         "locations": [
             "Bradenton, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bealls",
         "title": "AI Specialist",
         "source": "vanshb03",
@@ -42449,6 +42449,22 @@
         "source": "vanshb03",
         "id": "9c2c4898-d346-4da7-b011-6f121f47126f",
         "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798643754,
+        "url": "https://go.vansh.nyc/2d8",
+        "locations": [
+            "Suwanee, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mujin",
+        "title": "Robotics Software Engineer I, Integration (Master's)",
+        "source": "vanshb03",
+        "id": "f5c212f1-da74-4519-a7fd-33be57f50fb4",
+        "date_posted": 1798643599,
         "company_url": "",
         "is_visible": true
     }
