@@ -23541,13 +23541,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793025546,
+        "date_updated": 1798649363,
         "url": "https://go.vansh.nyc/O3",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Garner Health",
         "title": "New Grad 2027: Associate Applied Scientist",
         "source": "vanshb03",
