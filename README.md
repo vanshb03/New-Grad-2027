@@ -42,13 +42,13 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Together AI** | New Grad 2027: Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/2cS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| **Mujin** | Robotics Software Engineer I, Integration (Master's) | Suwanee, GA | <a href="https://go.vansh.nyc/2d8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | **Ventura Foods** | Associate AI Engineer | Irvine, CA | <a href="https://go.vansh.nyc/2cR?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer - AI-Forward | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **State of North Carolina** | Cloud System Engineer | Wake County, NC | <a href="https://go.vansh.nyc/2cu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Motorola Solutions** | Embedded Software Engineer | Allen, TX | <a href="https://go.vansh.nyc/2cY?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **GlobalFoundries** | New Grad 2027: CPU IP Design Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/2cJ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
-| **Bealls** | AI Specialist | Bradenton, FL | <a href="https://go.vansh.nyc/2cK?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Wellmark** | Data Wrangler | Des Moines, IA | <a href="https://go.vansh.nyc/2cc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **United Airlines** | Junior Full Stack Developer 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/2c9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **Symbotic** | New Grad: Software Engineer, Platform | Wilmington, MA | <a href="https://go.vansh.nyc/2c1?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
@@ -942,6 +942,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **Bealls** | AI Specialist | Bradenton, FL | 🔒 | Dec 29 |
 | **Huntington Ingalls Industries** | Software Test Engineer, Associate | Columbia, MD | 🔒 | Dec 26 |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
