@@ -37111,13 +37111,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1795221005,
+        "date_updated": 1798660178,
         "url": "https://go.vansh.nyc/1FM",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vertex Service Partners",
         "title": "Junior AI Engineer",
         "source": "vanshb03",
