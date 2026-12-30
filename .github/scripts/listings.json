@@ -42435,5 +42435,21 @@
         "date_posted": 1798589608,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798604297,
+        "url": "https://go.vansh.nyc/2cY",
+        "locations": [
+            "Allen, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola Solutions",
+        "title": "Embedded Software Engineer",
+        "source": "vanshb03",
+        "id": "9c2c4898-d346-4da7-b011-6f121f47126f",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true
     }
 ]
