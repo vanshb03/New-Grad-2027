@@ -42405,13 +42405,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798589807,
+        "date_updated": 1798651117,
         "url": "https://go.vansh.nyc/2cR",
         "locations": [
             "Irvine, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ventura Foods",
         "title": "Associate AI Engineer",
         "source": "vanshb03",
