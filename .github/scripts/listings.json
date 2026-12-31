@@ -42560,14 +42560,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798722928,
+        "date_updated": 1798734828,
         "url": "https://go.vansh.nyc/2dN",
         "locations": [
             "San Francisco, CA",
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Neon",
         "title": "New Grad 2027: AI FDE (Forward Deployed Engineer)",
         "source": "vanshb03",
