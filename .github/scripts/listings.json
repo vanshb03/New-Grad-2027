@@ -42535,5 +42535,28 @@
         "date_posted": 1798672723,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798676233,
+        "url": "https://go.vansh.nyc/2dC",
+        "locations": [
+            "Brooklyn, OH",
+            "Chicago, IL",
+            "Cleveland, OH",
+            "Remote",
+            "Pittsburgh, PA",
+            "Charlotte, NC",
+            "Columbus, OH",
+            "Amherst, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KeyBank",
+        "title": "Quantitative Analytics Associate, Capital (Master's)",
+        "source": "vanshb03",
+        "id": "c88f5a69-e887-492c-ba85-a317d97c976c",
+        "date_posted": 1798487407,
+        "company_url": "",
+        "is_visible": true
     }
 ]
