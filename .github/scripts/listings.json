@@ -19792,13 +19792,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792973552,
+        "date_updated": 1798755576,
         "url": "https://go.vansh.nyc/BJ",
         "locations": [
             "Hawthorne, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SpaceX",
         "title": "AI Software Engineer, Vehicle Engineering",
         "source": "vanshb03",
