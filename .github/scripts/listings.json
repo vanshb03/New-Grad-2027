@@ -34761,13 +34761,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794433414,
+        "date_updated": 1798681201,
         "url": "https://go.vansh.nyc/1vk",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bask",
         "title": "New Grad: Backend Engineer",
         "source": "vanshb03",
@@ -34777,13 +34777,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794433414,
+        "date_updated": 1798681201,
         "url": "https://go.vansh.nyc/1vl",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bask",
         "title": "New Grad: Product Engineer",
         "source": "vanshb03",
@@ -35051,13 +35051,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794471408,
+        "date_updated": 1798681201,
         "url": "https://go.vansh.nyc/1wf",
         "locations": [
             "Remote"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bask",
         "title": "New Grad: Frontend Engineer",
         "source": "vanshb03",
@@ -42357,13 +42357,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798575442,
+        "date_updated": 1798681201,
         "url": "https://go.vansh.nyc/2cF",
         "locations": [
             "Pittsburgh, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Treatspace",
         "title": "Associate Full-Stack Product Engineer - AI-Forward",
         "source": "vanshb03",
