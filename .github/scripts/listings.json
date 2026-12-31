@@ -22553,14 +22553,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1793023324,
+        "date_updated": 1798723089,
         "url": "https://go.vansh.nyc/Ld",
         "locations": [
             "Chicago, IL",
             "Princeton, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ZS",
         "title": "Business Technology Solutions Associate",
         "source": "vanshb03",
@@ -42556,6 +42556,23 @@
         "source": "vanshb03",
         "id": "c88f5a69-e887-492c-ba85-a317d97c976c",
         "date_posted": 1798487407,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798722928,
+        "url": "https://go.vansh.nyc/2dN",
+        "locations": [
+            "San Francisco, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Neon",
+        "title": "New Grad 2027: AI FDE (Forward Deployed Engineer)",
+        "source": "vanshb03",
+        "id": "3faa5516-6c48-4609-96bd-6d08fb829821",
+        "date_posted": 1798716865,
         "company_url": "",
         "is_visible": true
     }
