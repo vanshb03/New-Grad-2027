@@ -41143,13 +41143,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1797614520,
+        "date_updated": 1798719485,
         "url": "https://go.vansh.nyc/24P",
         "locations": [
             "Long Island City, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "City of New York",
         "title": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",
         "source": "vanshb03",
