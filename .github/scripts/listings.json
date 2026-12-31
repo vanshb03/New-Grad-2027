@@ -42575,5 +42575,21 @@
         "date_posted": 1798716865,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798742803,
+        "url": "https://go.vansh.nyc/2dS",
+        "locations": [
+            "Kansas City, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "eGourmet Solutions",
+        "title": "Junior Software Developer",
+        "source": "vanshb03",
+        "id": "65f32e63-3002-4934-8cfa-1cfb9017ee95",
+        "date_posted": 1798609494,
+        "company_url": "",
+        "is_visible": true
     }
 ]
