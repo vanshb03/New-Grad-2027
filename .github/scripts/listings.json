@@ -42591,5 +42591,21 @@
         "date_posted": 1798609494,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798764339,
+        "url": "https://go.vansh.nyc/2dX",
+        "locations": [
+            "Brooklyn, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medical Mutual of Ohio",
+        "title": "New Grad 2027: Software Developer 1",
+        "source": "vanshb03",
+        "id": "45ced95d-b0c2-4fa2-b158-f0e7c4a08f00",
+        "date_posted": 1798762355,
+        "company_url": "",
+        "is_visible": true
     }
 ]
