@@ -101,7 +101,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Teradyne** | Software Engineer, Compute Test | Agoura Hills, CA | <a href="https://go.vansh.nyc/26q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | **City of New York** | Data Analyst, Data Analytics and Reporting | New York, NY | <a href="https://go.vansh.nyc/26i?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | **AssetMark** | Junior Calculations Software Engineer | Austin, TX | <a href="https://go.vansh.nyc/26Y?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| **University of South Florida** | Statistical Data Analyst (Master's) | Tampa, FL | <a href="https://go.vansh.nyc/29u?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **TriNet** | Associate Front-End Developer | Remote</br>Atlanta, GA | <a href="https://go.vansh.nyc/25I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **SpaceX** | Software Engineer, Human Data | Palo Alto, CA | <a href="https://go.vansh.nyc/24R?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | **Scotiabank** | Associate AI Engineer | Dallas, TX | <a href="https://go.vansh.nyc/258?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
@@ -951,6 +950,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | 🔒 | Dec 21 |
 | **CapTech Consulting** | New Grad 2027: Data Engineering Associate Consultant 🛂 | <details><summary>**6 locations**</summary>Philadelphia, PA</br>Richmond, VA</br>Charlotte, NC</br>Columbus, OH</br>Denver, CO</br>Atlanta, GA</details> | 🔒 | Dec 21 |
 | **Smartodds** | Quant Developer, Quant Research & Execution | Remote | 🔒 | Dec 20 |
+| **University of South Florida** | Statistical Data Analyst (Master's) | Tampa, FL | 🔒 | Dec 18 |
 | **Triumph Labs** | Data Engineer | San Francisco, CA | 🔒 | Dec 17 |
 | **City of New York** | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | Long Island City, NY | 🔒 | Dec 17 |
 | **McDonald's Corporation** | Software Engineer 1 | Chicago, IL | 🔒 | Dec 16 |
