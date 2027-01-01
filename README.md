@@ -71,7 +71,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Huntington Ingalls Industries** | Software Engineer | Annapolis Junction, MD | <a href="https://go.vansh.nyc/2aA?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | <a href="https://go.vansh.nyc/2aB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Great American Insurance Group** | New Grad 2027: Associate Data Scientist 🛂 | Richfield, OH | <a href="https://go.vansh.nyc/2bl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
-| **Clera** | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA | <a href="https://go.vansh.nyc/2b3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | **Lockheed Martin** | Software Engineer - Modeling & Simulation, RMS Core (Master's) 🇺🇸 | Mt Laurel Township, NJ | <a href="https://go.vansh.nyc/29Q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | **Manufacturers and Traders Trust** | New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | <a href="https://go.vansh.nyc/2bm?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | **Amazon** | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning | Seattle, WA | <a href="https://go.vansh.nyc/28W?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -943,6 +942,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Treatspace** | Associate Full-Stack Product Engineer - AI-Forward | Pittsburgh, PA | 🔒 | Dec 29 |
 | **Bealls** | AI Specialist | Bradenton, FL | 🔒 | Dec 29 |
 | **Huntington Ingalls Industries** | Software Test Engineer, Associate | Columbia, MD | 🔒 | Dec 26 |
+| **Clera** | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA | 🔒 | Dec 26 |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Meow** | Software Engineer 🛂 | New York, NY | 🔒 | Dec 21 |
