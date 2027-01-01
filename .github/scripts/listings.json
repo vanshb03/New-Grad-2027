@@ -42081,13 +42081,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798334199,
+        "date_updated": 1798824015,
         "url": "https://go.vansh.nyc/2b3",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clera",
         "title": "Founding Member of Technical Staff, Research Engineer, Pre-training",
         "source": "vanshb03",
