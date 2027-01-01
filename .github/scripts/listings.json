@@ -42607,5 +42607,37 @@
         "date_posted": 1798762355,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798830989,
+        "url": "https://go.vansh.nyc/2e6",
+        "locations": [
+            "Saint Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SBM Management Services",
+        "title": "IT Security Analyst",
+        "source": "vanshb03",
+        "id": "f89adf03-5e30-41e6-9236-37116a4cfc5c",
+        "date_posted": 1798738836,
+        "company_url": "",
+        "is_visible": true
+    },
+    {
+        "date_updated": 1798830989,
+        "url": "https://go.vansh.nyc/2e7",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Advantive",
+        "title": "Software Engineer, AI Applications",
+        "source": "vanshb03",
+        "id": "c0639876-5d65-4221-b922-260a68d13354",
+        "date_posted": 1798700485,
+        "company_url": "",
+        "is_visible": true
     }
 ]
