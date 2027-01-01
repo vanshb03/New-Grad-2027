@@ -41953,13 +41953,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1798222734,
+        "date_updated": 1798838352,
         "url": "https://go.vansh.nyc/29u",
         "locations": [
             "Tampa, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "University of South Florida",
         "title": "Statistical Data Analyst (Master's)",
         "source": "vanshb03",
