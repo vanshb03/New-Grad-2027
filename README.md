@@ -42,6 +42,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Medical Mutual of Ohio** | New Grad 2027: Software Developer 1 | Brooklyn, OH | <a href="https://go.vansh.nyc/2dX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 01 |
+| **SBM Management Services** | IT Security Analyst | Saint Louis, MO | <a href="https://go.vansh.nyc/2e6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
+| **Advantive** | Software Engineer, AI Applications | Pittsburgh, PA | <a href="https://go.vansh.nyc/2e7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | **Together AI** | New Grad 2027: Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/2cS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | **Mujin** | Robotics Software Engineer I, Integration (Master's) | Suwanee, GA | <a href="https://go.vansh.nyc/2d8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | **MITRE** | Modeling and Simulation Engineer - Associate 🇺🇸 | McLean, VA | <a href="https://go.vansh.nyc/2dt?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
