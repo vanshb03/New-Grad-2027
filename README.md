@@ -41,6 +41,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
+| **Loop** | New Grad 2027: AI Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/2ee?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 02 |
+| **Loop** | New Grad 2027: AI Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/2ef?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 02 |
+| **Loop** | New Grad 2027: AI Software Engineer | New York, NY | <a href="https://go.vansh.nyc/2eg?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 02 |
 | **Medical Mutual of Ohio** | New Grad 2027: Software Developer 1 | Brooklyn, OH | <a href="https://go.vansh.nyc/2dX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 01 |
 | **SBM Management Services** | IT Security Analyst | Saint Louis, MO | <a href="https://go.vansh.nyc/2e6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | **Advantive** | Software Engineer, AI Applications | Pittsburgh, PA | <a href="https://go.vansh.nyc/2e7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
