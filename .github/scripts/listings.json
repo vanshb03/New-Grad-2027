@@ -33651,13 +33651,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794329325,
+        "date_updated": 1798909802,
         "url": "https://go.vansh.nyc/1rp",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Natoma",
         "title": "New Grad: Software Engineer",
         "source": "vanshb03",
@@ -33667,13 +33667,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794329325,
+        "date_updated": 1798909802,
         "url": "https://go.vansh.nyc/1rq",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Natoma",
         "title": "New Grad: Software Engineer",
         "source": "vanshb03",
@@ -35822,13 +35822,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1794863840,
+        "date_updated": 1798909802,
         "url": "https://go.vansh.nyc/1As",
         "locations": [
             "Patrick AFB, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Velocity Explorations",
         "title": "Software Engineer",
         "source": "vanshb03",
