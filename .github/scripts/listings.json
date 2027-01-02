@@ -42671,5 +42671,21 @@
         "date_posted": 1798907639,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798907639,
+        "url": "https://go.vansh.nyc/2eg",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Offers Sponsorship",
+        "active": true,
+        "company_name": "Loop",
+        "title": "New Grad 2027: AI Software Engineer",
+        "source": "vanshb03",
+        "id": "1b18ba29-8d7b-422b-a9db-e53907abde1d",
+        "date_posted": 1798907639,
+        "company_url": "",
+        "is_visible": true
     }
 ]
