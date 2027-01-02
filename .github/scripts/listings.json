@@ -42639,5 +42639,21 @@
         "date_posted": 1798700485,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1798907639,
+        "url": "https://go.vansh.nyc/2ee",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Offers Sponsorship",
+        "active": true,
+        "company_name": "Loop",
+        "title": "New Grad 2027: AI Software Engineer",
+        "source": "vanshb03",
+        "id": "0f0e8dbc-80ba-485a-9132-79da54ee3ec8",
+        "date_posted": 1798907639,
+        "company_url": "",
+        "is_visible": true
     }
 ]
